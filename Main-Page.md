@@ -1,1 +1,1 @@
-![Logo of SCRMS](images/image.jpeg)
+![Logo of SCRMS](images/images.jpeg)
