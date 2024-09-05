@@ -8,7 +8,7 @@
 
 ## Information Updates/Reminders
 - We are going to work on a project
-- Everyone should be able to user git, github wiki's, Discord
+- Everyone should be able to use git, github wiki's, Discord, Trello
 
 ## Decisions Needed
 - Decision about the programming language that we will use in the project.
