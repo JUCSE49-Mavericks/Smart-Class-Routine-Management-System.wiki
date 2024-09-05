@@ -1,5 +1,4 @@
 
-
 ## Date Time and Platform
 `5 September 2024` `11:20` `Discord`
 
@@ -17,5 +16,8 @@
 ## General Items
 - Allocate some of the team members to check coding standards. They should come up with at-least 2 coding standards.
 - Allocate other team members to check documentation tool(s). They should come up with at-least 1/2 tools (with brief summary of the usage, advantages and disadvantages) for source code level documentation.
+                                         
+![Agenda_1 Picture](images/Agenda_1.PNG)
+
 
 
