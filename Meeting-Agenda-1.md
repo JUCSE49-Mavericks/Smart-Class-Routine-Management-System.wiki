@@ -18,3 +18,4 @@
 - Allocate some of the team members to check coding standards. They should come up with at-least 2 coding standards.
 - Allocate other team members to check documentation tool(s). They should come up with at-least 1/2 tools (with brief summary of the usage, advantages and disadvantages) for source code level documentation.
 
+[Meeting Agenda 01_SCRMS.pdf](https://github.com/user-attachments/files/16895817/Meeting.Agenda.01_SCRMS.pdf)
