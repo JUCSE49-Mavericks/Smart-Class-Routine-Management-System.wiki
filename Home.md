@@ -1,11 +1,11 @@
-## WELCOME TO SMART CLASS ROUTINE MANAGEMENT SYSTEM 
+# WELCOME TO SMART CLASS ROUTINE MANAGEMENT SYSTEM 
 
 ![smart class routine management system](images/images.jpeg)
 
-# TEAM NAME:
-`Batch 49,` `Department of Computer Science & Engineering,` `Jahangirnagar University,` `Bangladesh`
+## TEAM NAME:
+Batch 49, Department of Computer Science & Engineering, Jahangirnagar University, Bangladesh
 
-#TEAM MEMBERS:
+## TEAM MEMBERS:
 1. Sadia Hossain (SH) - 347
 2. Umma Sumaiya Jahan (UJ) - 351
 3. Jannati Tajrimin Mitu (TM) - 358
