@@ -1,4 +1,4 @@
-# Meeting Agenda 1
+
 
 ## Date Time and Platform
 `5 September 2024` `11:20` `Discord`
