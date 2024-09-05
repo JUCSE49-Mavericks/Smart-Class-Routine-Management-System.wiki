@@ -1,1 +1,1 @@
-![Copy of Logo of SCRMS](images/Academic Calendar.JPG)Welcome To my Page!!!!
+![Copy of Logo of SCRMS](images/AcademicCalendar.JPG)Welcome To my Page!!!!
