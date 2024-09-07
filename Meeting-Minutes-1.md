@@ -21,4 +21,4 @@
 | Coding Standard 1             | TS        | 12/09/2024 |
 | Coding Standard 2             | TM        | 12/09/2024 |
 
-![Minutes_1 Picture](images/Minutes-1.PNG)
+![Minutes_1 Picture](images/minutes-1.PNG)
