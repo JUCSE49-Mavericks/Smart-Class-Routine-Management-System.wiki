@@ -1,5 +1,5 @@
 ## Date, Time and Location
-`5 August` `11:20AM - 11:45AM` `Discord`
+`5 September` `11:20AM - 11:45AM` `Discord`
 
 ## Attendees
 `Sadia Hossain(SH)` `Umma Sumaiya Jahan(UJ)` `Tajrimin Mitu(TM)` `Trisha Sarkar(TS)` `Akila Nipo(AN)` `Rubayed All Islam(RAI)`
