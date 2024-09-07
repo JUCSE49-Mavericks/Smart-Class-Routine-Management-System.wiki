@@ -8,6 +8,7 @@
 * Project: Smart Class Routine Management System
 * We will use Framework React JS for Front End and Node JS for Back End
 * We will use Programming Language JavaScript for our Project
+
 ## Actions
 {| class="wikitable"
 ! Action !! Member(s) !! Deadline
