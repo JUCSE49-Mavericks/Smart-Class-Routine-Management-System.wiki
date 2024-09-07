@@ -9,20 +9,15 @@
 * We will use Framework React JS for Front End and Node JS for Back End
 * We will use Programming Language JavaScript for our Project
 
-## Actions
-{| class="wikitable"
-|+ Actions
-! Action !! Member(s) !! Deadline
-|-
-| Documentation Tool: JSDoc || AN || 12/09/2024
-|-
-| Documentation Tool: ESDoc || SH || 12/09/2024
-|-
-| Documentation Tool: Sphinx || RAI || 12/09/2024
-|-
-| Documentation Tool: TypeDoc || UJ || 12/09/2024
-|-
-| Coding Standard 1 || TS || 12/09/2024
-|-
-| Coding Standard 2 || TM || 12/09/2024
-|}
+
+# Actions
+
+| Action                        | Member(s) | Deadline   |
+|-------------------------------|-----------|------------|
+| Documentation Tool: JSDoc     | AN        | 12/09/2024 |
+| Documentation Tool: ESDoc     | SH        | 12/09/2024 |
+| Documentation Tool: Sphinx    | RAI       | 12/09/2024 |
+| Documentation Tool: TypeDoc   | UJ        | 12/09/2024 |
+| Coding Standard 1             | TS        | 12/09/2024 |
+| Coding Standard 2             | TM        | 12/09/2024 |
+
