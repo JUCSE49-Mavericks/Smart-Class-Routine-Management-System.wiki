@@ -11,6 +11,7 @@
 
 ## Actions
 {| class="wikitable"
+|+ Actions
 ! Action !! Member(s) !! Deadline
 |-
 | Documentation Tool: JSDoc || AN || 12/09/2024
