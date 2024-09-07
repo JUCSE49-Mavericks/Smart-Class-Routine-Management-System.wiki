@@ -10,7 +10,7 @@
 * We will use Programming Language JavaScript for our Project
 
 ## Actions
-{| class="wikitable"
+{| class="table"
 |+ Actions
 ! Action !! Member(s) !! Deadline
 |-
