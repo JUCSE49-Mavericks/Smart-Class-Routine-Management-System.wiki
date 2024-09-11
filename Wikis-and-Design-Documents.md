@@ -1,79 +1,93 @@
-# Team and Title Details
+# Smart Class Routine Management System
 
-  **Team Name:**
+---
 
-  **Title: Smart Class Routine Management System**
+## Team and Title Details
 
-  **Team Members:**
+**Team Name:**  
+**Title:** *Smart Class Routine Management System*
 
-     `Sadia Hossain(SH)` 
-     `Umma Sumaiya Jahan(UJ)`
-     `Jannati Tajrimin Mitu(TM)` 
-     `Trisha Sarkar(TS)` 
-     `Akila Nipo(AN)` 
-     `Rubayed All Islam(RAI)`
+**Team Members:**
 
-# Overview of the Project
+- `Sadia Hossain (SH)`
+- `Umma Sumaiya Jahan (UJ)`
+- `Jannati Tajrimin Mitu (TM)`
+- `Trisha Sarkar (TS)`
+- `Akila Nipo (AN)`
+- `Rubayed All Islam (RAI)`
 
-  The primary purpose of developing the Smart Class Routine Management System is to streamline and enhance the process of creating, managing, and com-
-  municating class schedules within universities. The system aims to offer a
-  dynamic and automated approach to routine generation, ensuring optimal
-  resource utilization, minimizing conflicts.
+---
 
-# Project Flow Screens and Flow
-   ## Project Flow Diagram (Super User)
+## Overview of the Project
 
-![Project Flow Diagram (SuperUser)](images/Project_Flow_Diagram_SuperUser.png)
+The **Smart Class Routine Management System (SCRMS)** is designed to streamline and enhance the process of creating, managing, and communicating class schedules within universities. The system aims to offer a dynamic and automated approach to routine generation, ensuring optimal resource utilization and minimizing conflicts.
 
-  ## Project Flow Diagram (Teacher)
+---
+
+## Project Flow Screens and Flow
+
+### Project Flow Diagram (Super User)
+
+![Project Flow Diagram (Super User)](images/Project_Flow_Diagram_SuperUser.png)
+
+### Project Flow Diagram (Teacher)
 
 ![Project Flow Diagram (Teacher)](images/Project_Flow_Diagram_Teacher.png)
 
-# User Interface
+---
 
-# Usage
+## User Interface
 
-The Smart Class Routine Management System automates timetable creation for educational and corporate settings. Key features include:
+*(Include UI descriptions and images)*
 
-## Automated Scheduling
+---
+
+## Usage
+
+The **Smart Class Routine Management System** automates timetable creation for educational and corporate settings. Its key features include:
+
+### Automated Scheduling
 The system uses intelligent algorithms to automatically generate class schedules based on predefined availability and preferences for teachers, rooms, and other resources. This removes the manual burden of creating timetables and ensures that all constraints are met without conflicts, saving time and reducing errors.
 
-## Conflict Detection
+### Conflict Detection
 The system proactively identifies and prevents scheduling conflicts. It checks for overlapping classes, teacher unavailability, room double-booking, and other conflicts. Any detected issues are highlighted, allowing users to resolve them before finalizing the timetable.
 
-## Customizable Settings
+### Customizable Settings
 Users can customize various aspects of the scheduling process, such as defining time intervals between classes, setting up course priorities, and adjusting teacher or room preferences. This flexibility ensures that the generated timetable meets specific institutional requirements while being adaptable to different scenarios.
 
-## Real-Time Updates
+### Real-Time Updates
 When changes occur, such as a teacher's sudden unavailability or a room being booked for another event, the system updates the schedule in real-time. This ensures that users always have access to the most current version of the timetable without the need for manual re-adjustments.
 
-## Multi-User Access
+### Multi-User Access
 The system supports multiple user roles with different levels of access. Administrators have full control over scheduling and system settings, teachers can view and adjust their own schedules, and students can view their class timetables. This role-based access ensures that each user only interacts with the parts of the system relevant to them.
 
-## Analytics
+### Analytics
 The system provides detailed analytics to help institutions track the efficiency of their schedules. Reports can show insights such as classroom usage, resource allocation, and conflict occurrences, enabling administrators to make data-driven decisions to optimize scheduling and resource management.
 
 ---
 
-# Assets
+## Assets
 
-## Source Code
-The full source code for the Smart Class Routine Management System is available in the repository. It includes all the necessary modules, libraries, and dependencies required for running and maintaining the system. The code is well-structured and documented to allow developers to customize and extend the system as needed.
+### Source Code
+The full source code for the Smart Class Routine Management System is available in the repository. It includes all necessary modules, libraries, and dependencies required for running and maintaining the system. The code is well-structured and documented to allow developers to customize and extend the system as needed.
 
-## Database Schema
+### Database Schema
 The system includes a detailed database schema designed to efficiently manage scheduling data. It contains tables for courses, teachers, rooms, departments, sessions, and more, with clearly defined relationships between these entities to ensure data integrity and ease of use.
 
-## APIs
+### APIs
 RESTful APIs are provided to allow external systems to integrate with the Smart Class Routine Management System. These APIs enable external applications to retrieve schedules, check resource availability, and perform other operations programmatically. Detailed API documentation is available in the `/docs` directory for developers who wish to integrate with the system.
 
-## User Manual
+### User Manual
 A comprehensive user manual is available in the `/manual` directory. It provides step-by-step instructions for setting up and using the system, including installation guides, configuration tips, and troubleshooting advice. The manual is designed to be user-friendly, allowing both technical and non-technical users to get started quickly.
 
-## Screenshots
+### Screenshots
 The system includes a set of screenshots that showcase its user interface and features. These screenshots help illustrate how the platform looks in use, including views for timetable creation, conflict resolution, and analytics dashboards. They are available in the assets folder for reference.
 
-## Tests
+### Tests
 Unit and integration tests are included in the `/tests` directory. These tests ensure that the system’s components function as expected and can be run to validate any changes made during development. Running these tests helps maintain the system's reliability and prevent regressions.
 
-## Deployment Guide
+### Deployment Guide
 A detailed deployment guide is provided in the `/deployment` directory. It outlines how to deploy the Smart Class Routine Management System in various environments, such as local machines, cloud platforms, or Docker containers. The guide includes instructions for setting up dependencies, configuring environment variables, and ensuring the system runs smoothly in production.
+
+---
+
