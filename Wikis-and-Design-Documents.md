@@ -47,4 +47,4 @@ The Smart Class Routine Management System automates timetable creation for educa
 - **Deployment Guide:** Instructions for various environments (in `/deployment`).
 
 
-![](images/Project Flow Diagram (Teacher ))
+![](images/Project Flow Diagram (Teacher ).png)
