@@ -24,7 +24,7 @@
    ## Project Flow Diagram (Super User)
 
 
-# Smart Class Routine Management System
+
 
 ## Usage
 The Smart Class Routine Management System automates timetable creation for educational and corporate settings. Key features include:
