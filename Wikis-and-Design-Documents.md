@@ -1,7 +1,11 @@
 # Team and Title Details
+
   Team Name:
+
   Title: Smart Class Routine Management System
+
   Team Members:
+
      `Sadia Hossain(SH)` 
      `Umma Sumaiya Jahan(UJ)`
      `Jannati Tajrimin Mitu(TM)` 
