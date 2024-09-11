@@ -2,7 +2,7 @@
 
   **Team Name:**
 
- ** Title:** **Smart Class Routine Management System**
+ ** Title: Smart Class Routine Management System**
 
   **Team Members:**
 
