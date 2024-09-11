@@ -23,7 +23,11 @@
 # Project Flow Screens and Flow
    ## Project Flow Diagram (Super User)
 
+![Project Flow Diagram (SuperUser)](images/Project_Flow_Diagram_SuperUser.png)
 
+  ## Project Flow Diagram (Teacher)
+
+![Project Flow Diagram (Teacher)](images/Project_Flow_Diagram_Teacher.png)
 
 
 ## Usage
@@ -47,4 +51,3 @@ The Smart Class Routine Management System automates timetable creation for educa
 - **Deployment Guide:** Instructions for various environments (in `/deployment`).
 
 
-![](images/Project_Flow_Diagram_SuperUser.png)
