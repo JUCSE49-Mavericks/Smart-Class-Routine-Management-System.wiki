@@ -2,7 +2,7 @@
 
   **Team Name:**
 
- ** Title: Smart Class Routine Management System**
+  **Title: Smart Class Routine Management System**
 
   **Team Members:**
 
@@ -29,6 +29,7 @@
 
 ![Project Flow Diagram (Teacher)](images/Project_Flow_Diagram_Teacher.png)
 
+# User Interface
 
 ## Usage
 The Smart Class Routine Management System automates timetable creation for educational and corporate settings. Key features include:
