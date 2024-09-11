@@ -1,4 +1,7 @@
 # Welcome to Rubayed's Page
 
-![Logo of SCRMS](images/Rubayed.jpg)
+![Rubayed Image](images/Rubayed.jpg)
 
+<p align="center">
+  <img src="images/Rubayed.jpg" alt="Rubayed Image">
+</p>
