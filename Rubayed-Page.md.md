@@ -1,2 +1,4 @@
-![Logo of SCRMS](images/images.jpeg)
+# Welcome to Rubayed's Page
+
+![Logo of SCRMS](images/Rubayed.jpg)
 
