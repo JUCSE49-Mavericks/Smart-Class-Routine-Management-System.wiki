@@ -31,7 +31,7 @@
 
 # User Interface
 
-## Usage
+# Usage
 The Smart Class Routine Management System automates timetable creation for educational and corporate settings. Key features include:
 
 - **Automated Scheduling:** Generates class routines based on availability and preferences.
@@ -41,7 +41,7 @@ The Smart Class Routine Management System automates timetable creation for educa
 - **Multi-User Access:** Provides different access levels for administrators, teachers, and students.
 - **Analytics:** Offers insights into schedule usage and conflicts.
 
-## Assets
+# Assets
 
 - **Source Code:** Available in the repository.
 - **Database Schema:** Detailed structure for managing schedules.
