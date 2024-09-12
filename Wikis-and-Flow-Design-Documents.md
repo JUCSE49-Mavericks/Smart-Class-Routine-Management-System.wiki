@@ -90,6 +90,8 @@ The **Smart Class Routine Management System (SCRMS)** is designed to streamline 
 
 ![Update Teacher Profile Image](images/update_Teacher_Profile.png)
 
+![This is an img](images/staff_login.jpg)
+
 
 ---
 
