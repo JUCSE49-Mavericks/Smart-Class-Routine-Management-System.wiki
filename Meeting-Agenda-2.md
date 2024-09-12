@@ -17,6 +17,8 @@
 - Allocate some members to research and decide on 'Architectural Design Pattern'.
 
 
+<img src="images/meetingminutes_02.png" alt="smart class routine management system">
+
                                          
 
 
