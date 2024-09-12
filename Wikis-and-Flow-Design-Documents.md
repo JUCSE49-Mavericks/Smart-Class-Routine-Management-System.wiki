@@ -90,8 +90,6 @@ The **Smart Class Routine Management System (SCRMS)** is designed to streamline 
 
 ![Update Teacher Profile Image](images/update_Teacher_Profile.png)
 
-![This is an img](images/staff login.jpg)
-
 
 ---
 
@@ -142,6 +140,23 @@ The system provides detailed analytics to help institutions track the efficiency
 - `View class routine.`
 - `View academic calendar`
 - `Download syllabus and view student information.`
+
+### `3. Student`
+-`View class routine`
+-`View academic calendar`
+-`View syllabus.`
+
+`4. Staff`
+`- View class routine`
+`-View academic calendar.`
+
+`5. Exam Committee`
+`- Monitor class progress.`
+`- View academic calendar`
+`-View syllabus`
+`-View class routine.`
+
+
 
 ---
 # Database Schema
