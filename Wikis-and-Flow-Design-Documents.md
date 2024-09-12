@@ -172,6 +172,82 @@ The schema defines tables for courses, their associated chapters, objectives, le
 
 ## Entities Overview
 
+### `Department`
+Stores department details like name, description, and contact information.
+
+- `dept_id: INT (Primary Key, Auto Increment)` – Unique identifier for the department.
+- `Dept_Name: VARCHAR(255)` – Name of the department.
+- `Descript: TEXT` – Description of the department.
+- `Phone: VARCHAR(15)` – Contact phone number of the department.
+- `Fax: VARCHAR(15)` – Fax number of the department.
+- `Email: VARCHAR(255)` – Email of the department.
+
+### `Teacher`
+Contains teacher records, including designation, department, and contact details.
+
+- `teacher_id: INT (Primary Key, Auto Increment)` – Unique identifier for the teacher.
+- `Name: VARCHAR(255)` – Full name of the teacher.
+- `Designation: ENUM('Professor', 'Associate Professor', 'Assistant Professor', 'Lecturer')` – Designation of the teacher.
+- `dept_id: INT (Foreign Key)` – Reference to `Department` table.
+- `Abvr: VARCHAR(10)` – Abbreviation for the teacher’s name.
+- `Email: VARCHAR(255)` – Email of the teacher.
+- `Password: VARCHAR(255)` – Encrypted password for login.
+- `Phone: VARCHAR(15)` – Contact phone number of the teacher.
+
+### `Staff`
+Holds staff information such as role, department, and contact details.
+
+- `staff_id: INT (Primary Key, Auto Increment)` – Unique identifier for the staff.
+- `Name: VARCHAR(255)` – Full name of the staff.
+- `Role: ENUM('Admin', 'Support')` – Role of the staff member.
+- `dept_id: INT (Foreign Key)` – Reference to `Department` table.
+- `Email: VARCHAR(255)` – Email of the staff.
+- `Password: VARCHAR(255)` – Encrypted password for login.
+- `Phone: VARCHAR(15)` – Contact phone number of the staff.
+
+### `Room`
+Stores information on rooms, such as room number, type, and capacity.
+
+- `room_id: INT (Primary Key, Auto Increment)` – Unique identifier for the room.
+- `Room_no: VARCHAR(10)` – Room number.
+- `Room_type: ENUM('Classroom', 'Laboratory', 'Office')` – Type of the room.
+- `Capacity: INT` – Seating capacity of the room.
+- `dept_id: INT (Foreign Key)` – Reference to `Department` table.
+
+### `Session`
+Defines academic sessions associated with departments.
+
+- `session_id: INT (Primary Key, Auto Increment)` – Unique identifier for the session.
+- `dept_id: INT (Foreign Key)` – Reference to `Department` table.
+- `Session_name: VARCHAR(255)` – Name of the session.
+
+### `ExamYear`
+Holds details of exam years, including the associated session, level, and semester.
+
+- `exam_year_id: INT (Primary Key, Auto Increment)` – Unique identifier for the exam year.
+- `session_id: INT (Foreign Key)` – Reference to `Session` table.
+- `Education_level: ENUM('Undergraduate', 'Postgraduate')` – Education level for the exam year.
+- `Exam_year: VARCHAR(4)` – Year of the exam.
+- `Year: INT` – Academic year.
+- `Semester: ENUM('Spring', 'Summer', 'Fall')` – Semester for the exam year.
+- `Start_date: DATE` – Starting date of the semester.
+- `End_date: DATE` – Ending date of the semester.
+
+### `Student`
+Contains student records, including session, roll numbers, and contact details.
+
+- `student_id: INT (Primary Key, Auto Increment)` – Unique identifier for the student.
+- `Name: VARCHAR(255)` – Full name of the student.
+- `Gender: ENUM('Male', 'Female', 'Other')` – Gender of the student.
+- `session_id: INT (Foreign Key)` – Reference to `Session` table.
+- `Class_roll: VARCHAR(10)` – Class roll number of the student.
+- `Exam_roll: VARCHAR(10)` – Exam roll number of the student.
+- `Registration_no: VARCHAR(20)` – Registration number of the student.
+- `Email: VARCHAR(255)` – Email of the student.
+- `Password: VARCHAR(255)` – Encrypted password for login.
+- `Phone: VARCHAR(15)` – Contact phone number of the student.
+
+
 ### `Course`
 Stores course details such as course code, credit, title, and type.
 
