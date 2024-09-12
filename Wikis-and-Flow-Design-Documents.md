@@ -100,9 +100,27 @@ The **Smart Class Routine Management System (SCRMS)** is designed to streamline 
 
 ### User Interface for Staff Dashboard
 ![This is staff dashboard](images/staff_dashboard.jpg)
-
+---
 ### User Interface for Generating Routine
-![This is the interface of SuperUser for uploading files before generating routine](images/uploading_preferences.png)
+![This is the interface of Super User for uploading files before generating routine](images/uploading_preferences.png)
+---
+---
+### User Interface of a Super User
+![A Super User can add/edit/delete any schedule.](images/view_routine_as_super_user.png)
+---
+---
+### User Interface of a Teacher for Viewing Routine
+![This is the how the the teacher's UI will look when he views the routine. The integration of public holidays with the routine is evident here.](images/view_routine_as_user_1.png)
+---
+
+---
+### User Interface of a Teacher for Viewing Routine(Combined with Public Holidays)
+![A teacher's UI for viewing calendar also supports showing the list of public holidays.](images/view_routine_as_user_2.png)
+---
+
+---
+### User Interface of a Teacher for Viewing Routine(Combined with Public Holidays)
+![A teacher's UI for viewing calendar also supports showing the list of public holidays.](images/view_routine_as_user_2.png)
 ---
 
 ## Usage
