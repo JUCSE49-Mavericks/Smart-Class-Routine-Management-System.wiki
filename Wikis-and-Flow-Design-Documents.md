@@ -40,6 +40,10 @@ The **Smart Class Routine Management System (SCRMS)** is designed to streamline 
 
 ### Welcome Page of Smart Class Routine Management System (SCRMS)
 
+### User Interface for Staff Dashboard
+![This is staff dashboard](images/staff_dashboard.jpg)
+
+
 ![Welcome Page](images/WelcomePage.png)
 
 ### Super User Registration
@@ -97,7 +101,8 @@ The **Smart Class Routine Management System (SCRMS)** is designed to streamline 
 ### User Interface for Staff Dashboard
 ![This is staff dashboard](images/staff_dashboard.jpg)
 
-
+### User Interface for Generating Routine
+![This is the interface of SuperUser for uploading files before generating routine](images/uploading_preferences.png)
 ---
 
 ## Usage
