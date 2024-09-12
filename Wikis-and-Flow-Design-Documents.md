@@ -99,27 +99,12 @@ The system provides detailed analytics to help institutions track the efficiency
 
 
 ### `2. Teacher`
-- `Login and view class routine.`
-- `View academic calendar, classroom representatives (CR), room, and staff information.`
-- `Update own profile.`
+-  View class routine.`
+- `View academic calendar`
 - `Download syllabus and view student information.`
-- **Main Feature**: `Manage scheduled classes` (confirm class, cancel class, reschedule class).
 
-### `3. Student`
-- `View class routine.`
-- `View academic calendar.`
-- `View syllabus.`
 
-### `4. Staff`
-- `View class routine.`
-- `View academic calendar.`
 
-### `5. Exam Committee`
-- `Monitor class progress.`
-- `View academic calendar.`
-- `View syllabus.`
-- `View class routine.`
----
 
 
 ### Database Schema
