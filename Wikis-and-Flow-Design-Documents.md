@@ -54,6 +54,22 @@ The **Smart Class Routine Management System (SCRMS)** is designed to streamline 
 
 ![Super User Dashboard](images/SS_SU_Dashboard_Rubayed.png)
 
+### File Upload
+
+![File Upload](images/SS_File_Upload_Rubayed.png)
+
+### Department Dashboard
+
+![Department Dashboard](images/SS_Department_Dashboar_Rubayed.png)
+
+### Department Dashboard Cont..
+
+![Department Dashboard (Super User)](images/SS_Department_Dashboard1_Rubayed.png)
+
+### Department Dashboard Cont..
+
+![Department Dashboard](images/SS_Department_Dashboard2_Rubayed.png)
+
 ### This interface is for Student Login
 
 ![Student Login](images/Student_Login.png)
