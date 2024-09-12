@@ -1,5 +1,5 @@
 # Docusaurus Image
 
-![logo of Docusaurus](images/docusaurus.png)
+![logo of Docusaurus](images/docusaurus.PNG)
 
 
