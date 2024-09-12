@@ -314,6 +314,38 @@ Stores details of holidays, including the event name and duration.
 
 The `Smart Class Routine Management System (SCRMS)` exposes several RESTful APIs to handle various operations, including department management, teacher assignment, class routine generation, syllabus upload, and more. Some of the key APIs are listed below:
 
+## `Department Management`
+- **`GET /departments`**: Retrieve a list of all departments.
+  - **Response**: JSON array of department objects containing `dept_id`, `Dept_Name`, `Descript`, `Phone`, `Fax`, `Email`.
+  
+- **`POST /departments`**: Add a new department.
+  - **Request Body**: JSON object containing `Dept_Name`, `Descript`, `Phone`, `Fax`, `Email`.
+  - **Response**: Success message and the newly created `dept_id`.
+
+- **`PUT /departments/{dept_id}`**: Update department information.
+  - **Request Body**: JSON object containing updated `Dept_Name`, `Descript`, `Phone`, `Fax`, `Email`.
+  - **Response**: Success message indicating the department was updated.
+
+- **`DELETE /departments/{dept_id}`**: Delete a department.
+  - **Response**: Success message indicating the department was deleted.
+
+## `Teacher Management`
+- **`GET /teachers`**: Retrieve all teachers in a department.
+  - **Response**: JSON array of teacher objects containing `teacher_id`, `Name`, `Designation`, `dept_id`, `Abvr`, `Email`, `Phone`.
+
+- **`POST /teachers`**: Add a new teacher.
+  - **Request Body**: JSON object containing `Name`, `Designation`, `dept_id`, `Abvr`, `Email`, `Password`, `Phone`.
+  - **Response**: Success message and the newly created `teacher_id`.
+
+- **`PUT /teachers/{teacher_id}`**: Update teacher information.
+  - **Request Body**: JSON object containing updated `Name`, `Designation`, `dept_id`, `Abvr`, `Email`, `Phone`.
+  - **Response**: Success message indicating the teacher was updated.
+
+- **`DELETE /teachers/{teacher_id}`**: Remove a teacher.
+  - **Response**: Success message indicating the teacher was removed.
+
+
+
 ## `Class Routine Generation`
 - **`POST /routine/generate`**: Generate the class routine for a department.
 - **`PUT /routine/update`**: Update an existing class routine entry for a department, teacher, or specific class.
