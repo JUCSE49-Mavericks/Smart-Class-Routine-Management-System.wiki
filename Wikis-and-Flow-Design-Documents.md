@@ -90,9 +90,41 @@ The system provides detailed analytics to help institutions track the efficiency
 ---
 
 ## Assets
+## Key Features by User Role
 
-### Source Code
-The full source code for the Smart Class Routine Management System is available in the repository. It includes all necessary modules, libraries, and dependencies required for running and maintaining the system. The code is well-structured and documented to allow developers to customize and extend the system as needed.
+### **1. Super User**
+- **Registration and login.**
+- **View Department Dashboard.**
+- **Manage Teachers**: Add new teachers, update department chairman.
+- **Manage Sessions**: Add or update session and exam year.
+- **Upload syllabus files** for each exam year.
+- **Upload academic calendar.**
+- **Assign course teachers.**
+- **Manage room, staff, and student information.**
+- **Generate class routines** and integrate them with the university's academic calendar.
+- **Add make-up classes** after the semester.
+
+### **2. Teacher**
+- **Login and view class routine.**
+- View academic calendar, classroom representatives (CR), room, and staff information.
+- Update own profile.
+- Download syllabus and view student information.
+- **Main Feature**: Manage scheduled classes (confirm class, cancel class, reschedule class).
+
+### **3. Student**
+- View class routine.
+- View academic calendar.
+- View syllabus.
+
+### **4. Staff**
+- View class routine.
+- View academic calendar.
+
+### **5. Exam Committee**
+- Monitor class progress.
+- View academic calendar.
+- View syllabus.
+- View class routine.
 
 ### Database Schema
 The system includes a detailed database schema designed to efficiently manage scheduling data. It contains tables for courses, teachers, rooms, departments, sessions, and more, with clearly defined relationships between these entities to ensure data integrity and ease of use.
