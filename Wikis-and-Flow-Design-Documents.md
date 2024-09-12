@@ -4,7 +4,7 @@
 
 ## Team and Title Details
 
-**Team Name:**  
+**Team Name:**  ## JU-Team-Maverics
 **Title:** *Smart Class Routine Management System*
 
 **Team Members:**
