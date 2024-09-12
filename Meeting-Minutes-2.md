@@ -17,7 +17,7 @@
 
 | Action                           | Member(s)      | Deadline   |
 |----------------------------------|----------------|------------|
-| Architectural Pattern            |AN, SH, TS ,RAI | 15/09/2024 |
+| Architectural Design Pattern     |AN, SH, TS ,RAI | 15/09/2024 |
 
 
 
