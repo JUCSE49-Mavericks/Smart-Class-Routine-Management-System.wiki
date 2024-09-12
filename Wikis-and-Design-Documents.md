@@ -38,7 +38,7 @@ The **Smart Class Routine Management System (SCRMS)** is designed to streamline 
 
 ## User Interface
 
-*(Include UI descriptions and images)*
+![Home Page](images/home.PNG)
 
 ---
 
