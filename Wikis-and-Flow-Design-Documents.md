@@ -103,12 +103,77 @@ The system provides detailed analytics to help institutions track the efficiency
 - `View academic calendar`
 - `Download syllabus and view student information.`
 
+---
+# Database Schema
+
+The schema defines tables for courses, their associated chapters, objectives, learning outcomes, and recommended books. It also outlines tables for holidays and related event details.
+
+## Entities Overview
+
+### `Course`
+Stores course details such as course code, credit, title, and type.
+
+- `course_id: INT (Primary Key, Auto Increment)` – Unique identifier for the course.
+- `exam_year_id: INT (Foreign Key)` – Reference to `ExamYear` table.
+- `course_code: VARCHAR(10)` – Course code.
+- `course_credit: INT` – Credit hours for the course.
+- `course_title: VARCHAR(255)` – Title of the course.
+- `course_type: ENUM('Theory', 'Lab')` – Type of course.
+- `contact_hour: INT` – Contact hours for the course.
+- `rationale: TEXT` – The rationale behind the course.
+
+### `PrerequisiteCourse`
+Stores prerequisite courses for each course.
+
+- `prc_id: INT (Primary Key, Auto Increment)` – Unique identifier for prerequisite course.
+- `course_id: INT (Foreign Key)` – Reference to `Course` table.
+- `prerequisite: VARCHAR(255)` – Prerequisite course title.
+
+### `CourseChapter`
+Stores chapters related to a specific course.
+
+- `chapter_id: INT (Primary Key, Auto Increment)` – Unique identifier for the chapter.
+- `course_id: INT (Foreign Key)` – Reference to `Course` table.
+- `chapter: VARCHAR(255)` – Chapter title.
+
+### `CourseObjective`
+Stores objectives for each course.
+
+- `co_id: INT (Primary Key, Auto Increment)` – Unique identifier for the course objective.
+- `course_id: INT (Foreign Key)` – Reference to `Course` table.
+- `objective: TEXT` – Course objectives.
+
+### `StudentLearningOutcome`
+Stores the expected learning outcomes for each course.
+
+- `slo_id: INT (Primary Key, Auto Increment)` – Unique identifier for the learning outcome.
+- `course_id: INT (Foreign Key)` – Reference to `Course` table.
+- `outcome: TEXT` – Student learning outcomes.
+
+### `RecommendedBook`
+Stores recommended books for each course.
+
+- `book_id: INT (Primary Key, Auto Increment)` – Unique identifier for the book.
+- `course_id: INT (Foreign Key)` – Reference to `Course` table.
+- `book_title: VARCHAR(255)` – Title of the recommended book.
+- `writer: VARCHAR(255)` – Author of the book.
+- `edition: INT` – Edition of the book.
+- `publisher: VARCHAR(255)` – Publisher of the book.
+- `publish_year: VARCHAR(255)` – Year of publication.
+
+### `Holidays`
+Stores details of holidays, including the event name and duration.
+
+- `holiday_id: INT (Primary Key, Auto Increment)` – Unique identifier for the holiday.
+- `event_name: VARCHAR(255)` – Name of the holiday event.
+- `start_date: DATE` – Starting date of the holiday.
+- `end_date: DATE` – Ending date of the holiday.
+- `num_days: INT` – Number of days for the holiday.
+---
 
 
 
 
-### Database Schema
-The system includes a detailed database schema designed to efficiently manage scheduling data. It contains tables for courses, teachers, rooms, departments, sessions, and more, with clearly defined relationships between these entities to ensure data integrity and ease of use.
 
 ### APIs
 RESTful APIs are provided to allow external systems to integrate with the Smart Class Routine Management System. These APIs enable external applications to retrieve schedules, check resource availability, and perform other operations programmatically. Detailed API documentation is available in the `/docs` directory for developers who wish to integrate with the system.
