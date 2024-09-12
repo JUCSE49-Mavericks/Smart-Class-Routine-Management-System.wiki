@@ -6,7 +6,7 @@
 `Rubayed All Islam` `Akila Nipo`
 
 ## Information Updates/Reminders
-
+ Architectural Pattern
 
 ## Decisions Needed
 
