@@ -46,6 +46,10 @@ The **Smart Class Routine Management System (SCRMS)** is designed to streamline 
 
 ![Student Login](images/Student_Login.png)
 
+### This interface is for Student Dashboard
+
+![Student Login](images/Student_Dashboard.png)
+
 ### User Interface Image of Changing Chairman
 
 ![Change-Chairman image](images/Change_Chairman.png)
