@@ -6,14 +6,15 @@
 `Rubayed All Islam` `Akila Nipo`
 
 ## Information Updates/Reminders
- Documentation Tool(Revision)
+- Documentation Tool(Revision)
 
- Coding Standard(Revision)
+- Coding Standard(Revision)
 
- Architectural Design Pattern
+- Architectural Design Pattern
 
 ## Decisions Needed
-
+- Allocate some of the team members to research on 'Documentation Tool' and 'Coding Standard'.
+- Allocate some members to research and decide on 'Architectural Design Pattern'.
 
 
                                          
