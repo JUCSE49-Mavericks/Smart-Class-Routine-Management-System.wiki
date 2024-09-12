@@ -134,10 +134,10 @@ The system provides detailed analytics to help institutions track the efficiency
 
 
 ### `2. Teacher`
-- Login.
-- Update own profile.
-- **Main Feature**: Manage scheduled classes (confirm class, cancel class, reschedule class).
--  View class routine.`
+- `Login.`
+- `Update own profile.`
+- `**Main Feature**:` Manage scheduled classes (confirm class, cancel class, reschedule class).
+- `View class routine.`
 - `View academic calendar`
 - `Download syllabus and view student information.`
 
