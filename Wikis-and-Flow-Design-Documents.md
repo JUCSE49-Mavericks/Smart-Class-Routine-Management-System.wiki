@@ -38,9 +38,21 @@ The **Smart Class Routine Management System (SCRMS)** is designed to streamline 
 
 ## User Interface
 
-### User Interface Image of Home page 
+### Welcome Page of Smart Class Routine Management System (SCRMS)
 
-![Home Page](images/home.PNG)
+![Welcome Page](images/WelcomePage.png)
+
+### Super User Registration
+
+![Generate Super User Registration Link](images/Generate_SU_Register_link.png)
+
+### Super User Generation Link Received
+
+![Super User Registration Link Received](images/SU_Register_Link_in_Email.png)
+
+### Super User Dashboard
+
+![Super User Dashboard](images/SS_SU_Dashboard_Rubayed.png)
 
 ### This interface is for Student Login
 
