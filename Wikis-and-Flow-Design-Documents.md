@@ -126,8 +126,6 @@ The **Smart Class Routine Management System (SCRMS)** is designed to streamline 
 ### Filtering Syllabus
 ![This is how the teacher's UI will look when he wants to filter syllabus.](images/filter_syllabus_UI(2).png)
 ---
-### View Filtered Syllabus
-![This is how the teacher's UI will look when he wants to filter syllabus.](images/Filter_Syllabus_cont.(1).png)
 ---
 ### Uploading List of Holidays
 ![This is how the Super User's UI will look when he uploads the list of holidays.](images/upload_holidays.png)
