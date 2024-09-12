@@ -100,13 +100,11 @@ The **Smart Class Routine Management System (SCRMS)** is designed to streamline 
 ![This is staff dashboard](images/staff_dashboard.jpg)
 
 ### User Interface For Session Dashboard
-![This is the interface of Session Dashboard](images/SS_Session_Dashboard.png)
-
+![Session Dashboard](images/SS_Session_Dashboard.png)
 ---
 
 ### User Interface For Teacher Dashboard(Edit Mode)
-![This is the interface of Teacher Dashboard](images/SS_Teacher_Dashboard.png)
-
+![Teacher Dashboard](images/SS_Teacher_Dashboard.png)
 
 ### User Interface for Generating Routine
 ![This is the interface of Super User for uploading files before generating routine](images/uploading_preferences.png)
