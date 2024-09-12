@@ -7,7 +7,9 @@
 
 ## Information Updates/Reminders
  Documentation Tool(Revision)
+
  Coding Standard(Revsion)
+
  Architectural Design Pattern
 
 ## Decisions Needed
