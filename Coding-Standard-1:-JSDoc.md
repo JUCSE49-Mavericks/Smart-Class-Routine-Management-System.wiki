@@ -1,2 +1,0 @@
-# Coding Standard: JSDoc
-Rubayed
