@@ -6,7 +6,9 @@
 `Rubayed All Islam` `Akila Nipo`
 
 ## Information Updates/Reminders
- Architectural Pattern
+ Documentation Tool(Revision)
+ Coding Standard(Revsion)
+ Architectural Design Pattern
 
 ## Decisions Needed
 
