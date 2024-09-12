@@ -6,7 +6,10 @@
 
 ## Decisions
 * Project: Smart Class Routine Management System
-* We will discuss about architectural pattern
+
+* We will revise our discussions about Documentation Tool and Coding Standard
+
+* We will discuss about Architectural Design Pattern
 
 
 
