@@ -42,4 +42,4 @@
     </tr>
   </tbody>
 </table>
-![minutes-1]
+<img src="images/minutes-1.PNG" alt="smart class routine management system">
