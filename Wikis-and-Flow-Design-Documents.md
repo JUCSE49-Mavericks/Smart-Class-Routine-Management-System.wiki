@@ -106,7 +106,7 @@ The **Smart Class Routine Management System (SCRMS)** is designed to streamline 
 ---
 ---
 ### User Interface For Session Dashboard
-![This is the interface of Session Dashboard where we can add new session and also unser the new session we can add new student](images/Session_Dashboard.png)
+![This is the interface of Session Dashboard where we can add new session and also user the new session we can add new student](images/Session_Dashboard.png)
 ---
 ---
 ### User Interface For Teacher Dashboard(Edit Mode)
