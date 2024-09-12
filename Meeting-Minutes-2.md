@@ -1,7 +1,20 @@
 ## Date, Time and Location
-  `12 September 2024` `11:10AM -` `Discord`
-## Attendees
-  `Akila Nipo(AN)` `Trisha Sarkar(TS)` `Sadia Hossain(SH)` `Rubayed All Islam(RAI)` `Jannati Tajrimin Mitu(TM)` `Umma Sumaiya Jahan(UJ)`
-## Decisions
+`12 September` `01:00PM - 02:00AM` `Discord`
 
-## Actions
+## Attendees
+`Sadia Hossain(SH)` `Umma Sumaiya Jahan(UJ)` `Tajrimin Mitu(TM)` `Trisha Sarkar(TS)` `Akila Nipo(AN)` `Rubayed All Islam(RAI)`
+
+## Decisions
+* Project: Smart Class Routine Management System
+* We will discuss about architectural pattern
+
+
+
+# Actions
+
+| Action                           | Member(s)      | Deadline   |
+|----------------------------------|----------------|------------|
+| Architectural Pattern            |AN, SH, TS ,RAI | 15/09/2024 |
+
+
+
