@@ -172,11 +172,20 @@ Stores details of holidays, including the event name and duration.
 ---
 
 
+# APIs
 
+The `Smart Class Routine Management System (SCRMS)` exposes several RESTful APIs to handle various operations, including department management, teacher assignment, class routine generation, syllabus upload, and more. Some of the key APIs are listed below:
 
+## Class Routine Generation
+- **`POST /routine/generate`**: Generate the class routine for a department.
+- **`PUT /routine/update`**: Update an existing class routine entry for a department, teacher, or specific class.
+- **`GET /routine/view`**: View the class routine for a specific teacher or student.
+- **`POST /routine/makeup`**: Add a make-up class to the routine.
 
-### APIs
-RESTful APIs are provided to allow external systems to integrate with the Smart Class Routine Management System. These APIs enable external applications to retrieve schedules, check resource availability, and perform other operations programmatically. Detailed API documentation is available in the `/docs` directory for developers who wish to integrate with the system.
+## Syllabus Upload
+- **`POST /syllabus/upload`**: Upload a syllabus XML file for an exam year.
+- **`GET /syllabus/download/{exam_year_id}`**: Download the syllabus for a specific exam year.
+---
 
 ### User Manual
 A comprehensive user manual is available in the `/manual` directory. It provides step-by-step instructions for setting up and using the system, including installation guides, configuration tips, and troubleshooting advice. The manual is designed to be user-friendly, allowing both technical and non-technical users to get started quickly.
