@@ -8,7 +8,7 @@
 ## Information Updates/Reminders
  Documentation Tool(Revision)
 
- Coding Standard(Revsion)
+ Coding Standard(Revision)
 
  Architectural Design Pattern
 
