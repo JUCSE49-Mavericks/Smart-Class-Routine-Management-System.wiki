@@ -20,26 +20,15 @@
   <li>We will use <strong>JavaScript</strong> as the programming language for our project.</li>
 </ul>
 
-<h2>Actions</h2>
-<table border="1" cellpadding="5" cellspacing="0">
-  <thead>
-    <tr>
-      <th>Action</th>
-      <th>Member(s)</th>
-      <th>Deadline</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Documentation Tool</td>
-      <td>AN, SH, TS</td>
-      <td>12/09/2024</td>
-    </tr>
-    <tr>
-      <td>Coding Standard</td>
-      <td>RAI, TM, UJ</td>
-      <td>12/09/2024</td>
-    </tr>
-  </tbody>
-</table>
+
+# Actions
+
+| Action                        | Member(s) | Deadline   |
+|-------------------------------|-----------|------------|
+| Documentation Tool: JSDoc     | AN        | 12/09/2024 |
+| Documentation Tool: ESDoc     | SH        | 12/09/2024 |
+| Documentation Tool: Sphinx    | RAI       | 12/09/2024 |
+| Documentation Tool: TypeDoc   | UJ        | 12/09/2024 |
+| Coding Standard 1             | TS        | 12/09/2024 |
+| Coding Standard 2             | TM        | 12/09/2024 |
 <img src="images/minutes-1.PNG" alt="smart class routine management system">
