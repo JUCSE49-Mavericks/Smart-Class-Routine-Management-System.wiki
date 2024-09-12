@@ -31,4 +31,4 @@
 | Documentation Tool: TypeDoc   | UJ        | 12/09/2024 |
 | Coding Standard 1             | TS        | 12/09/2024 |
 | Coding Standard 2             | TM        | 12/09/2024 |
-<img src="images/minutes-1.PNG" alt="smart class routine management system">
+<img src="images/meetingminutes_01.png" alt="smart class routine management system">
