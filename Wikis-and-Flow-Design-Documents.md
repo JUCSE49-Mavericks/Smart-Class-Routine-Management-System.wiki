@@ -121,13 +121,13 @@ The system provides detailed analytics to help institutions track the efficiency
 ## Key Features by User Role
 
 ### `1. Super User`
-- Registration and login.
-- View Department Dashboard.
-- Manage Teachers: Add new teachers, update department chairman.
-- Manage Sessions: Add or update session and exam year.
-- Assign course teachers.
-- Manage room, staff, and student information.
-- Add make-up classes after the semester.
+- `Registration and login.`
+- `View Department Dashboard.`
+- `Manage Teachers:` Add new teachers, update department chairman.
+- `Manage Sessions:` Add or update session and exam year.
+- `Assign course teachers.`
+- `Manage room, staff, and student information.`
+- `Add make-up classes` after the semester.
 - `Upload syllabus files` for each exam year.
 - `Upload academic calendar.`
 - `Generate class routines` and integrate them with the university's academic calendar.
