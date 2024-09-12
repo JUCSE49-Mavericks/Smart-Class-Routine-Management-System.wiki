@@ -42,3 +42,4 @@
     </tr>
   </tbody>
 </table>
+![minutes-1](https://github.com/user-attachments/assets/0ed745ad-1bd7-4cdc-b4de-d988dc3b0044)
