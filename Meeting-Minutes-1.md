@@ -17,4 +17,4 @@
 | Documentation Tool            |AN, SH, TS | 12/09/2024 |
 | Coding Standard               |RAI, TM,UJ | 12/09/2024 |
 
-![Minutes_1 Picture](images/minutes-1.PNG)
+![Minutes_1 Picture](images/meetingminutes_01.PNG)
