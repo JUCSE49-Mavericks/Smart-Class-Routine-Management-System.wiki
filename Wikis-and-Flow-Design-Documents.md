@@ -146,11 +146,11 @@ The system provides detailed analytics to help institutions track the efficiency
 -`View academic calendar`
 -`View syllabus.`
 
-`4. Staff`
+### `4. Staff`
 `- View class routine`
 `-View academic calendar.`
 
-`5. Exam Committee`
+### `5. Exam Committee`
 `- Monitor class progress.`
 `- View academic calendar`
 `-View syllabus`
