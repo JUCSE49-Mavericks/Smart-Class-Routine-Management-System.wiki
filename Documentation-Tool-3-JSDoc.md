@@ -1,4 +1,5 @@
-## `Author`: Akila Nipo
+---
+## `Author`: ### Akila Nipo
 
 ---
 
