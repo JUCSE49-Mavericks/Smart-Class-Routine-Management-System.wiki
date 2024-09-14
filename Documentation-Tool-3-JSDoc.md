@@ -21,17 +21,17 @@ JSDoc comments are written above functions, methods, classes, or any other code 
 - **`Documenting a Function`**
 
      JSDoc allows you to document functions, including their parameters, return types, and a description of what the function does. Here's an example:
-![check](images/Docusaurus/check.PNG)
+![check](images/JSDoc/sum.png)
 
 - **`React Hooks`**
 
      We can document our hooks so that other developers can get more information regarding the returns in our hooks.
-![check](images/Docusaurus/check.PNG)
+![check](images/JSDoc/nodejs.png)
 
 - **`Fetch Data from an API`**
 
      The example shows how to use the fetchData function to fetch data from an `API` and handle both successful responses and errors.
-![check](images/Docusaurus/check.PNG)
+![check](images/JSDoc/reactHook.png)
 
 ---
 
@@ -54,12 +54,12 @@ To install JSDoc, one can choose between global and local installation:
 - **`Global Installation`**
 
 To install JSDoc globally on local machine, use the following command. This allows you to run JSDoc from any directory.
-![check](images/Docusaurus/check.PNG)
+![check](images/JSDoc/global_installation.png)
 
 - **`Local Installation`**
 
 To install JSDoc locally within  project, use this command. This ensures it's only available in the project where it's installed.
-![check](images/Docusaurus/check.PNG)
+![check](images/JSDoc/local_installation.png)
 
 ---
 
@@ -67,15 +67,15 @@ To install JSDoc locally within  project, use this command. This ensures it's on
 
 Once installed, you can generate documentation by running JSDocs on your source files. 
 
-  <p>For more: <a href="https://youtu.be/Nqv6UkTROak?si=JFzXwwpsNYIk7u4j" target="_self">Click</a>.</p>
+  <p>For more: <a href="https://youtu.be/Nqv6UkTROak?si=JFzXwwpsNYIk7u4j" target="_target">Click</a>.</p>
 
 - **`For Single File`**
 
-  ![check](images/Docusaurus/check.PNG)
+  ![check](images/JSDoc/lsingle_file_generation.png)
 
 - **`For All Files in a Directory`**
 
-![check](images/Docusaurus/check.PNG)
+![check](images/JSDoc/all_files_generation.png)
 
 _The generated documentation will be placed in an `out` folder by default. Open index.html inside this folder to view the documentation in your web browser._
 
