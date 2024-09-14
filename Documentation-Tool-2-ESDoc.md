@@ -26,20 +26,25 @@ Tags and Types:
 ## Installation:
 _How to install EsDoc:_
 
-To install EsDoc globally, run:
+### To install EsDoc globally, run:
 ![Global Install](images/globalinstall.png)
+---
 
-To install EsDoc locally in your project:
+### To install EsDoc locally in your project:
 ![Local install](images/localinstall.png)
+---
 
-Configure EsDoc:
+### Configure EsDoc:
 ![Configure](images/configureEsDoc.png)
+---
 
-Run EsDoc:
+### Run EsDoc:
 ![Run EsDoc](images/runEsDoc.png)
+---
 
-Alternative Plugin For EsDoc:
+### Alternative Plugin For EsDoc:
 ![Alter Plugin]( images/alterpluginEsDoc.png)
+---
 
 ## Usage:
 ## Advantages and Disadvantages:
