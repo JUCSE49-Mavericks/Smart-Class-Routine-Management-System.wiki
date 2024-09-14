@@ -13,9 +13,15 @@ Docusaurus is a static-site generator. It builds a single-page application with 
 
  ### Requirements
 
-    [Node.js](https://nodejs.org/en/download/) version 18.0 or above (which can be checked by running node -v). You can use [nvm](https://github.com/nvm-sh/nvm) for managing multiple Node versions on a single machine installed.
-When installing Node.js, you are recommended to check all checkboxes related to dependencies.
-
+   <details>
+  <summary>Node.js Installation and Version Requirements</summary>
+  
+  <p>
+    Ensure that you have Node.js version 18.0 or above installed. You can check your current version by running:
+  </p>
+  
+  ```bash
+  node -v
 
 
 
