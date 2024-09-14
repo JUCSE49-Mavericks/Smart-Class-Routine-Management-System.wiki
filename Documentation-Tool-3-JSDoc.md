@@ -18,7 +18,7 @@ JSDoc is a documentation generator for JavaScript code.It provides a structured 
 JSDoc comments are written above functions, methods, classes, or any other code blocks you want to document. They start with ` /** ` and end with ` */ `.
 
 ---
-    - **`Documenting a Function`**
+- **`Documenting a Function`**
 
      JSDoc allows you to document functions, including their parameters, return types, and a description of what the function does. Here's an example:
 
