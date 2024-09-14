@@ -1,8 +1,11 @@
 ## Author
+
    `Akila Nipo`
 ---
 ## `JSDoc Documentation`
+
 ![check](images/Docusaurus/check.PNG)
+
 ---
 ## `Introduction`
 JSDoc is a documentation generator for JavaScript codE.It provides a structured way to document code and generate API documentation. It helps developers understand how to use and integrate various parts of the codebase through descriptive comments and examples. JSDoc can be used for documenting functions, parameters, return values, components, and custom types, improving code readability and maintainability.
