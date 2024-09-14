@@ -10,7 +10,7 @@ Akila Nipo
 
 ---
 ## `Introduction`
-JSDoc is a documentation generator for JavaScript codE.It provides a structured way to document code and generate API documentation. It helps developers understand how to use and integrate various parts of the codebase through descriptive comments and examples. JSDoc can be used for documenting functions, parameters, return values, components, and custom types, improving code readability and maintainability.
+JSDoc is a documentation generator for JavaScript code.It provides a structured way to document code and generate API documentation. It helps developers understand how to use and integrate various parts of the codebase through descriptive comments and examples. JSDoc can be used for documenting functions, parameters, return values, components, and custom types, improving code readability and maintainability.
 
 ---
 
@@ -24,6 +24,7 @@ JSDoc comments are written above functions, methods, classes, or any other code 
 ![check](images/Docusaurus/check.PNG)
 
 - **`React Hooks`**
+
      We can document our hooks so that other developers can get more information regarding the returns in our hooks.
 ![check](images/Docusaurus/check.PNG)
 
@@ -50,12 +51,12 @@ JSDoc comments are written above functions, methods, classes, or any other code 
 
 To install JSDoc, one can choose between global and local installation:
 
--**`Global Installation`**
+- **`Global Installation`**
 
 To install JSDoc globally on local machine, use the following command. This allows you to run JSDoc from any directory.
 ![check](images/Docusaurus/check.PNG)
 
--**`Local Installation`**
+- **`Local Installation`**
 
 To install JSDoc locally within  project, use this command. This ensures it's only available in the project where it's installed.
 ![check](images/Docusaurus/check.PNG)
@@ -68,11 +69,11 @@ Once installed, you can generate documentation by running JSDocs on your source 
 
   <p>For more: <a href="https://youtu.be/Nqv6UkTROak?si=JFzXwwpsNYIk7u4j" target="_self">Click</a>.</p>
 
--**`For Single File`**
+- **`For Single File`**
 
   ![check](images/Docusaurus/check.PNG)
 
--**`For All Files in a Directory`**
+- **`For All Files in a Directory`**
 
 ![check](images/Docusaurus/check.PNG)
 
@@ -85,15 +86,23 @@ _The generated documentation will be placed in an `out` folder by default. Open 
 **`Advantages`**
 
 - **Improved Code Readability**: JSDocs enhances code understanding through inline documentation, including descriptions, parameter details, and return values.
+
 - **Automatic Documentation Generation**: Converts JSDoc comments into structured HTML documentation automatically.
+
 - **Integration with TypeScript**: Facilitates conversion from JavaScript to TypeScript by documenting custom types and interfaces.
+
 - **Code Examples**: Allows inclusion of code snippets to demonstrate usage, which speeds up the learning curve for other developers.
+
 - **Deprecated Code Handling**: Flags deprecated code, guiding developers to newer alternatives.
+
+---
 
 **`Disadvantages`**
 
 - **Documentation Maintenance**: Requires ongoing updates to comments to ensure they remain accurate as code evolves.
+
 - **Overhead for Small Projects**: For small projects, the overhead of adding JSDoc comments might be unnecessary.
+
 - **Local Installation Complexity**: Running JSDocs locally requires specific commands or script setups, which can be cumbersome compared to global installation.
 
 In summary, JSDocs is a powerful tool for generating comprehensive API documentation and improving code clarity, with some trade-offs related to maintenance and setup complexity.
