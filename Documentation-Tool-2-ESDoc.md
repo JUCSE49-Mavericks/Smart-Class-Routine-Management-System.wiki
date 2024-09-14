@@ -106,6 +106,8 @@ Tool Integration: EsDoc might have compatibility issues with some modern tools a
 
 # Compare between EsDoc, JsDoc and Docusaurus:
 
+![Comparison](  images/comparison.png)
+
 
 
 
