@@ -67,8 +67,6 @@ Savar, Dhaka, Bangladesh
 </div>
 
 
----
-
 ## User Story: Generate Routine
 
 ### As a superuser, I want to generate a routine for a department so that the department’s classes can be scheduled efficiently, accounting for teacher preferences, available time slots, and room availability.
