@@ -1,8 +1,8 @@
-# Title Page
+
 
 <center>
 
-![JU Logo](Figures/JU_LOGO.png)
+![JU Logo](images/SRS/JU_Logo.png)
 
 ## Jahangirnagar University
 
