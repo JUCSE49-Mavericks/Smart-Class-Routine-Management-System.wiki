@@ -3,7 +3,7 @@
 
 ## Docusaurus Documentation
 
-![logo of Docusaurus](images/docusaurus.PNG)
+![logo of docusaurus](images/Docusaurus/docusaurus.PNG)
 
 ## Introduction
 
