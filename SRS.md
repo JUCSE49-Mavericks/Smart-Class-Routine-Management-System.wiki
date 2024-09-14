@@ -61,7 +61,13 @@ Department of Computer Science and Engineering
 Jahangirnagar University  
 Savar, Dhaka, Bangladesh
 
+
+---
+
 </div>
+
+
+---
 
 ## User Story: Generate Routine
 
@@ -112,5 +118,92 @@ Savar, Dhaka, Bangladesh
 
 ##### Generating the Routine:
 - The user clicks "Generate Routine." The system processes all the inputs, creates the class schedule, and displays it for review.
+
+---
+
+
+### **Failure:**
+
+#### Department Selection Failure:
+- **Message**: "Department selection failed. Please try again."
+
+#### Number of Slots Not Defined:
+- **Message**: "Number of class slots is missing. Please define the number of slots to proceed."
+
+#### Slot Duration and Break Time Not Defined:
+- **Message**: "Class duration or break time not specified. Please provide the duration for each slot and the break time."
+
+#### Start and End Time Not Specified:
+- **Message**: "Start and end times of the day are missing. Please set the working hours to proceed."
+
+#### Lunch Break Not Scheduled:
+- **Message**: "Lunch break time not provided. Please specify when the break will occur."
+
+#### Class Count Not Specified for Courses:
+- **Message**: "Class count per week is not specified for one or more courses. Please review and provide the necessary input."
+
+#### Class Duration for Specific Courses Not Defined:
+- **Message**: "Combined slot duration for a specific course is not provided. Please select how many slots the class will take."
+
+#### Regular Classroom Count Not Selected:
+- **Message**: "Number of regular classrooms available in the department is not selected."
+
+#### Specialized Classroom Category Not Selected:
+- **Message**: "Category of specialized classroom not selected. Please select the type and number of specialized rooms."
+
+#### Room Type Not Specified for Courses:
+- **Message**: "Room type for one or more courses is missing. Please specify if the course requires a regular or specialized room."
+
+#### Teacher Preferences Not Recorded:
+- **Message**: "Teacher preferences for time slots or days are incomplete. Please select preferred times and days for each teacher."
+
+#### Routine Generation Failure:
+- **Message**: "Failed to generate the routine due to incomplete or conflicting inputs. Please review the inputs and try again."
+
+---
+
+## User Story: Filter Syllabus (Teacher)
+
+### As a teacher, I want to fetch the syllabus for the courses I teach so that I can easily access and review the course details, including learning objectives, chapters, and other criteria.
+
+### Confirmation:
+
+#### **Success:**
+
+##### Redirecting to the Syllabus Filtering Interface:
+- Upon logging in, the teacher can redirect to the syllabus filtering interface from the navigation bar.
+
+##### Session and Course Retrieval:
+- Based on the teacher's login information, the system automatically retrieves their associated department and presents a list of available sessions and courses for selection.
+
+##### Selecting the Session (Batch):
+- The teacher selects the session or batch (e.g., 2019-2020) from the list provided.
+  - The system then displays the available courses for that session.
+
+##### Selecting Single or Multiple Courses:
+- The teacher is presented with a list of courses relevant to the selected session.
+  - He/She can select either a single course or multiple courses (e.g., "CSE 403", "CSE 404") from the list.
+
+##### Selecting Syllabus Portions to View:
+- After selecting the courses, the teacher is given the option to filter specific portions of the syllabus. Options include:
+  - Student Learning Outcomes
+  - Recommended Books
+  - Chapters
+  - Course Credit
+  - Contact Hours
+  - Course Title
+- The teacher selects one or multiple portions they want to view.
+
+##### Fetching the Syllabus:
+- After making the necessary selections, the teacher clicks the "Fetch Syllabus" button.
+  - The system retrieves and displays the syllabus based on the selected courses and portions in either a consolidated or separate view.
+
+##### Displaying the Filtered Syllabus:
+- The filtered syllabus appears on the screen, showing all the requested details, either for multiple courses or separately for each course.
+  - The teacher can view each course’s learning objectives, chapters, required readings, contact hours, and more.
+
+##### Downloading the Syllabus:
+- The teacher is given the option to download the syllabus for the selected courses.
+  - The system provides an option to download either separate files for each course or a merged document containing the syllabus for all selected courses.
 
 ---
