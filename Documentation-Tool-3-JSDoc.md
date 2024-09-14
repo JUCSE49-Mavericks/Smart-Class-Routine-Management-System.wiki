@@ -114,45 +114,45 @@ In summary, JSDocs is a powerful tool for generating comprehensive API documenta
 
 ---
 
-## Comparative Analysis: JSDoc vs. ESDoc vs. Docusaurus
+## `Comparative Analysis: JSDoc vs. ESDoc vs. Docusaurus`
 
-### Purpose
+### **Purpose**
 
 - **JSDoc**: Generates API documentation from code comments.
 - **ESDoc**: Focuses on modern JavaScript documentation with strong ES6+ support.
 - **Docusaurus**: Creates content-rich documentation websites (guides, manuals).
 
-### Ease of Setup
+### **Ease of Setup**
 
 - **JSDoc**: Easy to install and configure.
 - **ESDoc**: Moderate setup with additional configuration for advanced features.
 - **Docusaurus**: Moderate to complex, involves setting up a static site generator and configuring a documentation site.
 
-### Documentation Type
+### **Documentation Type**
 
 - **JSDoc**: Technical/API documentation from code comments.
 - **ESDoc**: Detailed API documentation with support for modern JavaScript features.
 - **Docusaurus**: Manual and content-driven documentation, not based on code comments.
 
-### Support for Modern JavaScript Features
+### **Support for Modern JavaScript Features**
 
 - **JSDoc**: Basic support, extendable with plugins.
 - **ESDoc**: Strong support for ES6+ features like async/await and decorators.
 - **Docusaurus**: Not applicable, focuses on content rather than code features.
 
-### Community and Ecosystem
+### **Community and Ecosystem**
 
 - **JSDoc**: Large community, extensive resources, and plugins.
 - **ESDoc**: Smaller community, less active development.
 - **Docusaurus**: Growing community, strong support within the React ecosystem.
 
-### Customization and Extensibility
+### **Customization and Extensibility**
 
 - **JSDoc**: Customizable with templates and plugins.
 - **ESDoc**: Less customizable, more out-of-the-box functionality.
 - **Docusaurus**: Highly customizable with React components.
 
-### Maintenance and Updates
+### **Maintenance and Updates**
 
 - **JSDoc**: Regular updates and active maintenance.
 - **ESDoc**: Less frequent updates, slower development.
