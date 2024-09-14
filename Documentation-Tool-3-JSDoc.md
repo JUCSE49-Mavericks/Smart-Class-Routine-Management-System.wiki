@@ -2,6 +2,7 @@
 ## `Author`
    Akila Nipo
 ---
+---
 ## `JSDoc Documentation`
 
 ![check](images/Docusaurus/check.PNG)
