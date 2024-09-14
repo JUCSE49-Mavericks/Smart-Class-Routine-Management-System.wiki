@@ -30,7 +30,9 @@ Docusaurus is a static-site generator. It builds a single-page application with 
   **Image project uploaded here**
 
 `npx create-docusaurus@latest my-website classic`: This command uses npx to create a new Docusaurus site in a directory named my-website using the **classic** template.
+
 `cd my-website`: Navigates into the newly created project directory.
+
 `npm install`: Installs all the dependencies for the project.
 
 ### Start the development Server
