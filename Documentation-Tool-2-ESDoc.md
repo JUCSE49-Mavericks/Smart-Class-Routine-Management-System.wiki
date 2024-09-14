@@ -49,9 +49,12 @@ _How to install EsDoc:_
 ## Usage:
 
 _ Brief Description For EsDoc:_
+
 [EsDoc Description](https://esdoc.org/)
+---
 
 _View Document:_
+
 ![View Document](images/viewdocument.png)
 
 
