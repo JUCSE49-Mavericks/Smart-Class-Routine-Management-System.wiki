@@ -31,7 +31,7 @@ The example shows how to use the fetchData function to fetch data from an `API` 
 
 ---
 
-##Tags and Types
+## Tags and Types
 
 | **Tag**        | **Description**                                                                                                   |
 |----------------|-------------------------------------------------------------------------------------------------------------------|
