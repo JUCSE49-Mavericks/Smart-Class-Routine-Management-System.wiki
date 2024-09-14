@@ -1,6 +1,6 @@
 <div align="center">
 
-### ![JU Logo](images/SRS/JU_LOGO.png)
+### ![JU Logo](images/SRS/JU_Logo.png)
 
 ## Jahangirnagar University
 
