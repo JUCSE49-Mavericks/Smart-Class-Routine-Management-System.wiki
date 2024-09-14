@@ -1,8 +1,6 @@
+<div align="center">
 
-
-<center>
-
-![JU Logo](images/SRS/JU_Logo.png)
+### ![JU Logo](Figures/JU_LOGO.png)
 
 ## Jahangirnagar University
 
@@ -26,14 +24,36 @@ Jahangirnagar University
 
 ### Submitted By:
 
-| Full Name               | Roll No. |
-|-------------------------|----------|
-| SADIA HOSSAIN           | 347      |
-| UMMA SUMAIYA JAHAN      | 351      |
-| JANNATI TAJRIMIN MITU   | 358      |
-| TRISHA SARKAR           | 359      |
-| AKILA NIPO              | 368      |
-| RUBAYED ALL ISLAM       | 370      |
+<table>
+    <tr>
+        <th>Full Name</th>
+        <th>Roll No.</th>
+    </tr>
+    <tr>
+        <td>SADIA HOSSAIN</td>
+        <td>347</td>
+    </tr>
+    <tr>
+        <td>UMMA SUMAIYA JAHAN</td>
+        <td>351</td>
+    </tr>
+    <tr>
+        <td>JANNATI TAJRIMIN MITU</td>
+        <td>358</td>
+    </tr>
+    <tr>
+        <td>TRISHA SARKAR</td>
+        <td>359</td>
+    </tr>
+    <tr>
+        <td>AKILA NIPO</td>
+        <td>368</td>
+    </tr>
+    <tr>
+        <td>RUBAYED ALL ISLAM</td>
+        <td>370</td>
+    </tr>
+</table>
 
 ---
 
@@ -41,4 +61,4 @@ Department of Computer Science and Engineering
 Jahangirnagar University  
 Savar, Dhaka, Bangladesh
 
-</center>
+</div>
