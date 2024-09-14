@@ -61,6 +61,7 @@ Once installed, you can generate documentation by running JSDocs on your source 
 _The generated documentation will be placed in an `out` folder by default. Open index.html inside this folder to view the documentation in your web browser._
 ---
 ## Advantages & Disadvantages
+
 ## Advantages
 
 - **Improved Code Readability**: JSDocs enhances code understanding through inline documentation, including descriptions, parameter details, and return values.
