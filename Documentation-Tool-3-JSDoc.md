@@ -20,16 +20,16 @@ JSDoc comments are written above functions, methods, classes, or any other code 
 ---
 - **`Documenting a Function`**
 
-JSDoc allows you to document functions, including their parameters, return types, and a description of what the function does. Here's an example:
+     JSDoc allows you to document functions, including their parameters, return types, and a description of what the function does. Here's an example:
 ![check](images/Docusaurus/check.PNG)
 
-### `React Hooks`
-We can document our hooks so that other developers can get more information regarding the returns in our hooks.
+- **`React Hooks`**
+     We can document our hooks so that other developers can get more information regarding the returns in our hooks.
 ![check](images/Docusaurus/check.PNG)
 
-### `Fetch Data from an API`
+- **`Fetch Data from an API`**
 
-The example shows how to use the fetchData function to fetch data from an `API` and handle both successful responses and errors.
+     The example shows how to use the fetchData function to fetch data from an `API` and handle both successful responses and errors.
 ![check](images/Docusaurus/check.PNG)
 
 ---
