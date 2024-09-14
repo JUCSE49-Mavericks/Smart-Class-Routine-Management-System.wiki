@@ -1,2 +1,2 @@
 # Coding Standard: JSDoc
-### Author: [Rubayed All Islam](Rubayed Page)
+### Author: [Rubayed All Islam](Rubayed-Page)
