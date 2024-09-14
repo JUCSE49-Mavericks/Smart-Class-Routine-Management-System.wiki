@@ -1,6 +1,5 @@
 ---
 ## Author
-
    `Akila Nipo`
 ---
 ## `JSDoc Documentation`
