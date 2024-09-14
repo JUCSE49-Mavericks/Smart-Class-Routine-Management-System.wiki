@@ -67,7 +67,7 @@ Savar, Dhaka, Bangladesh
 </div>
 
 
-## User Story: Generate Routine
+## 10.1 User Story: Generate Routine
 
 ### As a superuser, I want to generate a routine for a department so that the department’s classes can be scheduled efficiently, accounting for teacher preferences, available time slots, and room availability.
 
@@ -160,7 +160,7 @@ Savar, Dhaka, Bangladesh
 
 ---
 
-## User Story: Filter Syllabus (Teacher)
+## 10.2 User Story: Filter Syllabus (Teacher)
 
 ### As a teacher, I want to fetch the syllabus for the courses I teach so that I can easily access and review the course details, including learning objectives, chapters, and other criteria.
 
@@ -246,7 +246,7 @@ Savar, Dhaka, Bangladesh
 
 ---
 
-### **Filter Syllabus (Student):**
+## 10.3 User Story: Filter Syllabus (Teacher)
 
 **As a student, I want to view and download the syllabus for my academic year so that I can easily access the course details, learning objectives, and required chapters for all courses in that year.**
 
