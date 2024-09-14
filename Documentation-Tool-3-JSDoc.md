@@ -18,23 +18,23 @@ JSDoc is a documentation generator for JavaScript code.It provides a structured 
 JSDoc comments are written above functions, methods, classes, or any other code blocks you want to document. They start with ` /** ` and end with ` */ `.
 
 ---
-- **`Documenting a Function`**
+    - **`Documenting a Function`**
 
      JSDoc allows you to document functions, including their parameters, return types, and a description of what the function does. Here's an example:
 
      ![check](images/JSDoc/sum.png)
 
-- **`React Hooks`**
+     - **`React Hooks`**
 
      We can document our hooks so that other developers can get more information regarding the returns in our hooks.
      
-     ![check](images/JSDoc/nodejs.png)
+     ![check](images/JSDoc/reactHook.png)
 
-- **`Fetch Data from an API`**
+     - **`Fetch Data from an API`**
 
      The example shows how to use the fetchData function to fetch data from an `API` and handle both successful responses and errors.
 
-     ![check](images/JSDoc/reactHook.png)
+     ![check](images/JSDoc/nodejs.png)
 
 ---
 
@@ -111,3 +111,51 @@ _The generated documentation will be placed in an `out` folder by default. Open 
 - **Local Installation Complexity**: Running JSDocs locally requires specific commands or script setups, which can be cumbersome compared to global installation.
 
 In summary, JSDocs is a powerful tool for generating comprehensive API documentation and improving code clarity, with some trade-offs related to maintenance and setup complexity.
+
+---
+
+## Comparative Analysis: JSDoc vs. ESDoc vs. Docusaurus
+
+### Purpose
+
+- **JSDoc**: Generates API documentation from code comments.
+- **ESDoc**: Focuses on modern JavaScript documentation with strong ES6+ support.
+- **Docusaurus**: Creates content-rich documentation websites (guides, manuals).
+
+### Ease of Setup
+
+- **JSDoc**: Easy to install and configure.
+- **ESDoc**: Moderate setup with additional configuration for advanced features.
+- **Docusaurus**: Moderate to complex, involves setting up a static site generator and configuring a documentation site.
+
+### Documentation Type
+
+- **JSDoc**: Technical/API documentation from code comments.
+- **ESDoc**: Detailed API documentation with support for modern JavaScript features.
+- **Docusaurus**: Manual and content-driven documentation, not based on code comments.
+
+### Support for Modern JavaScript Features
+
+- **JSDoc**: Basic support, extendable with plugins.
+- **ESDoc**: Strong support for ES6+ features like async/await and decorators.
+- **Docusaurus**: Not applicable, focuses on content rather than code features.
+
+### Community and Ecosystem
+
+- **JSDoc**: Large community, extensive resources, and plugins.
+- **ESDoc**: Smaller community, less active development.
+- **Docusaurus**: Growing community, strong support within the React ecosystem.
+
+### Customization and Extensibility
+
+- **JSDoc**: Customizable with templates and plugins.
+- **ESDoc**: Less customizable, more out-of-the-box functionality.
+- **Docusaurus**: Highly customizable with React components.
+
+### Maintenance and Updates
+
+- **JSDoc**: Regular updates and active maintenance.
+- **ESDoc**: Less frequent updates, slower development.
+- **Docusaurus**: Regular updates and maintenance, especially in the React ecosystem.
+
+---
