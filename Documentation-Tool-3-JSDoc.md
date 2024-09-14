@@ -95,7 +95,7 @@ _The generated documentation will be placed in an `out` folder by default. Open 
 
 - **Deprecated Code Handling**: Flags deprecated code, guiding developers to newer alternatives.
 
----
+
 
 **`Disadvantages`**
 
