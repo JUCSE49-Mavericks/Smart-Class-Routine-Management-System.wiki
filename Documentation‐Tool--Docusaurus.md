@@ -24,10 +24,10 @@ Docusaurus is a static-site generator. It builds a single-page application with 
   * **node -v**
   *  **npm -v**
 
-** Image version uploaded here**
+![version]( images/Docusaurus/version.PNG)
 
 ### Create a new Docusaurus Project
-  **Image project uploaded here**
+  ![Project](images/Docusaurus/project.PNG)
 
 `npx create-docusaurus@latest my-website classic`: This command uses npx to create a new Docusaurus site in a directory named my-website using the **classic** template.
 
@@ -38,25 +38,25 @@ Docusaurus is a static-site generator. It builds a single-page application with 
 ### Start the development Server
   After installing start the development server with:
 
- **Image development will be uploaded here**
+ ![development](images/Docusaurus/development.PNG)
 
 ### Building the project
   To build the static files for deployment, run
 
-** Image run will be uploaded here**
+![Run](images/Docusaurus/run.PNG)
 
 ### Updating your Docusaurus version
   Manually change the version number in package.json to the desired version. Note that all @docusaurus/-namespaced packages should be using the same version.
  
-**Image update upload here**
+![update](images/Docusaurus/update.PNG)
 
 Then, in the directory containing package.json, run your package manager's install command:
 
-**Image dir upload here**
+![dir]( images/Docusaurus/dir.PNG)
 
 To check that the update occurred successfully, run:
 
-**Image check upload here**
+![check](images/Docusaurus/check.PNG)
 
   <p>Click : <a href="https://www.youtube.com/watch?v=nE_8kRRnwZg" target="_self">Video Link</a>.</p>
 
@@ -68,11 +68,16 @@ The `docusaurus.config.js` file is run in Node.js and should export either:
 * a **config object**
 * a **function** that creates the config object
 
-** Info image upload here**
+![info](images/Docusaurus/info.PNG)
 
 Docusaurus gives us the ability to declare its configuration in various **equivalent ways**, and all the following config examples lead to the exact same result:
 
-**Images 1 to 6 will be uploaded here**
+![1]( images/Docusaurus/1.PNG)
+![2]( images/Docusaurus/2.PNG)
+![3]( images/Docusaurus/3.PNG)
+![4]( images/Docusaurus/4.PNG)
+![5]( images/Docusaurus/5.PNG)
+![6]( images/Docusaurus/6.PNG)
 
 ### What goes into a `docusaurus.config.js?`
   <p>Click : <a href="https://docusaurus.io/docs/configuration" target="_self">here</a>.</p>
