@@ -6,7 +6,7 @@ Akila Nipo
 
 ## `JSDoc Documentation`
 
-![check](images/Docusaurus/check.PNG)
+![check](images/JSDoc/JSDoc_logo2.png)
 
 ---
 ## `Introduction`
