@@ -7,7 +7,7 @@
 
 ## Introduction
 
- What is Docusaurus?
+ **What is Docusaurus?**
 
 Docusaurus is a static-site generator. It builds a single-page application with fast client-side navigation, leveraging the full power of React to make your site interactive. It provides out-of-the-box documentation features but can be used to create any kind of site (personal website, product, blog, marketing landing pages, etc).
 
@@ -25,7 +25,7 @@ Docusaurus is a static-site generator. It builds a single-page application with 
   ```bash
   node -v
   npm -v
-
+ </details>
 ** Image version uploaded here**
 
 ### Create a new Docusaurus Project
