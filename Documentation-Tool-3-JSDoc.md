@@ -19,6 +19,7 @@ JSDoc comments are written above functions, methods, classes, or any other code 
 
 ---
 - **`Documenting a Function`**
+
 JSDoc allows you to document functions, including their parameters, return types, and a description of what the function does. Here's an example:
 ![check](images/Docusaurus/check.PNG)
 
