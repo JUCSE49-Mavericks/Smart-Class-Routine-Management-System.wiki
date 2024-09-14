@@ -24,13 +24,13 @@ JSDoc comments are written above functions, methods, classes, or any other code 
 
      ![check](images/JSDoc/sum.png)
 
-     - **`React Hooks`**
+- **`React Hooks`**
 
      We can document our hooks so that other developers can get more information regarding the returns in our hooks.
      
      ![check](images/JSDoc/reactHook.png)
 
-     - **`Fetch Data from an API`**
+- **`Fetch Data from an API`**
 
      The example shows how to use the fetchData function to fetch data from an `API` and handle both successful responses and errors.
 
