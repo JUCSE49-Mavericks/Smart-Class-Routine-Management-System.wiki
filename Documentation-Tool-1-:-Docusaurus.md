@@ -11,17 +11,139 @@
 
 Docusaurus is a static-site generator. It builds a single-page application with fast client-side navigation, leveraging the full power of React to make your site interactive. It provides out-of-the-box documentation features but can be used to create any kind of site (personal website, product, blog, marketing landing pages, etc).
 
- ### Requirements
+## Installation
 
+ ### Prerequisites
+   
    <details>
   <summary>Node.js Installation and Version Requirements</summary>
   
   <p>
-    Ensure that you have Node.js version 18.0 or above installed. You can check your current version by running:
+    Ensure that you have Node.js version 18.0 or above and npm installed. You can check your current version by running:
   </p>
   
   ```bash
   node -v
+  npm -v
 
+** Image version uploaded here**
+
+### Create a new Docusaurus Project
+  **Image project uploaded here**
+
+`npx create-docusaurus@latest my-website classic`: This command uses npx to create a new Docusaurus site in a directory named my-website using the **classic** template.
+`cd my-website`: Navigates into the newly created project directory.
+`npm install`: Installs all the dependencies for the project.
+
+### Start the development Server
+  After installing start the development server with:
+
+ **Image development will be uploaded here**
+
+### Building the project
+  To build the static files for deployment, run
+
+** Image run will be uploaded here**
+
+### Updating your Docusaurus version
+  Manually change the version number in package.json to the desired version. Note that all @docusaurus/-namespaced packages should be using the same version.
+ 
+**Image update upload here**
+
+Then, in the directory containing package.json, run your package manager's install command:
+
+**Image dir upload here**
+
+To check that the update occurred successfully, run:
+
+**Image check upload here**
+
+  <p>Click : <a href="https://www.youtube.com/watch?v=nE_8kRRnwZg" target="_self">Video Link</a>.</p>
+
+
+## Syntax to declare `docusaurus.config.js`
+
+The `docusaurus.config.js` file is run in Node.js and should export either:
+
+* a **config object**
+* a **function** that creates the config object
+
+** Info image upload here**
+
+Docusaurus gives us the ability to declare its configuration in various **equivalent ways**, and all the following config examples lead to the exact same result:
+
+**Images 1 to 6 will be uploaded here**
+
+### What goes into a `docusaurus.config.js?`
+  <p>Click : <a href="https://docusaurus.io/docs/configuration" target="_self">here</a>.</p>
+
+## TypeScript Support
+
+<p>Click : <a href="https://docusaurus.io/docs/typescript-support" target="_self">here </a>.</p>
+
+## Advantages of Docusaurus
+
+**Feature-Rich:** Docusaurus offers a wide range of features out of the box, such as versioning, multi-language support, theming, and plugin systems. This makes it suitable for creating complex documentation websites, not just API documentation.
+
+**Customizable and Extensible:** It allows extensive customization with React components, allowing you to create custom pages and dynamic content easily.
+Markdown Support: Docusaurus uses Markdown for creating documentation, which is easy to write and read. It also supports MDX, allowing React components within Markdown files for more interactive documentation.
+
+**Versioning: **Docusaurus supports documentation versioning, making it easy to maintain different versions of your project documentation, which is particularly useful for libraries or frameworks with multiple versions.
+
+**Built-in Search: **It comes with a built-in search functionality (powered by Algolia) that can be easily integrated into the documentation site, enhancing the user experience.
+
+**Static Site Generation:** Docusaurus generates a static website that can be deployed anywhere, making it fast and easy to host on services like GitHub Pages, Netlify, or Vercel.
+
+**Multi-language Support:** Built-in support for internationalization (i18n) to create documentation in multiple languages.
+Community and Ecosystem: Being backed by Facebook, Docusaurus has a strong community and ecosystem with regular updates and a variety of plugins and themes.
+
+## Disadvantages of Docusaurus 
+
+* **Steeper Learning Curve**
+
+   * Requires React knowledge for advanced customizations.
+   * Complex configuration can be overwhelming for beginners.
+* **Manual API Documentation**
+
+   * Does not automatically generate documentation from code comments.
+   * No built-in code parsing like JSDoc or ESDoc.
+* **Overkill for Small Projects**
+
+   * Can be too complex for simple documentation needs.
+   * Higher setup and maintenance time compared to simpler tools.
+* **Performance Considerations**
+
+   * Long build times for large documentation sites.
+   * Static content requires a rebuild for updates.
+* **Dependency on JavaScript Ecosystem**
+
+   * Requires Node.js to run.
+   * Potential for dependency conflicts or version issues.
+* **Limited Built-in Advanced Features**:
+
+   * Advanced features may require plugins or custom code.
+   * Not a CMS, so lacks features like WYSIWYG editors and content workflows.
+* **SEO and Accessibility**
+
+   * Static nature can limit dynamic SEO optimizations.
+   * Accessibility requires extra effort, especially with custom components.
+
+## Comparison with JSdoc & ESdoc
+
+* **Purpose:** Docusaurus is for full documentation websites; JSDoc and ESDoc are for API documentation from code comments.
+
+* **Content Focus:** Docusaurus requires manual content creation; JSDoc and ESDoc auto-generate documentation.
+
+* **Ease of Use:** Docusaurus has a steeper learning curve; JSDoc and ESDoc are simpler to set up.
+
+* **Customization:** Docusaurus is highly customizable with React; JSDoc has limited customization, while ESDoc offers more flexibility.
+
+* **Output:** Docusaurus creates full static websites; JSDoc generates simple HTML pages, and ESDoc provides more visually detailed output.
+
+* **Automatic Documentation:** Docusaurus does not auto-generate documentation; JSDoc and ESDoc do.
+
+* **Use Cases:** Docusaurus is ideal for comprehensive documentation sites; JSDoc and ESDoc are better for API documentation.
+
+* **Pros and Cons:** Docusaurus is feature-rich but complex; JSDoc is simple but limited, while ESDoc enhances JSDoc with modern JS support.
 
 
