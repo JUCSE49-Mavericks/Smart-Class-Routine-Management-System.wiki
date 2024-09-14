@@ -43,7 +43,7 @@ The example shows how to use the fetchData function to fetch data from an `API` 
 
 ---
 
-## Installation
+## `Installation`
 
 To install JSDoc, one can choose between global and local installation:
 
