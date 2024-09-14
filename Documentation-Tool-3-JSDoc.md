@@ -16,15 +16,15 @@ JSDoc is a documentation generator for JavaScript codE.It provides a structured 
 JSDoc comments are written above functions, methods, classes, or any other code blocks you want to document. They start with ` /** ` and end with ` */ `.
 
 ---
-- ### `Documenting a Function`
+### `Documenting a Function`
 JSDoc allows you to document functions, including their parameters, return types, and a description of what the function does. Here's an example:
 ![check](images/Docusaurus/check.PNG)
 
-- ### `React Hooks`
+### `React Hooks`
 We can document our hooks so that other developers can get more information regarding the returns in our hooks.
 ![check](images/Docusaurus/check.PNG)
 
-- ### `Fetch Data from an API`
+### `Fetch Data from an API`
 
 The example shows how to use the fetchData function to fetch data from an `API` and handle both successful responses and errors.
 ![check](images/Docusaurus/check.PNG)
@@ -47,12 +47,12 @@ The example shows how to use the fetchData function to fetch data from an `API` 
 
 To install JSDoc, one can choose between global and local installation:
 
-- **`Global Installation`**
+-**`Global Installation`**
 
 To install JSDoc globally on local machine, use the following command. This allows you to run JSDoc from any directory.
 ![check](images/Docusaurus/check.PNG)
 
-- **`Local Installation`**
+-**`Local Installation`**
 
 To install JSDoc locally within  project, use this command. This ensures it's only available in the project where it's installed.
 ![check](images/Docusaurus/check.PNG)
@@ -65,11 +65,11 @@ Once installed, you can generate documentation by running JSDocs on your source 
 
   <p>For more: <a href="https://youtu.be/Nqv6UkTROak?si=JFzXwwpsNYIk7u4j" target="_self">Click</a>.</p>
 
-- **`For Single File`**
+-**`For Single File`**
 
   ![check](images/Docusaurus/check.PNG)
 
-- **`For All Files in a Directory`**
+-**`For All Files in a Directory`**
 
 ![check](images/Docusaurus/check.PNG)
 
@@ -79,7 +79,7 @@ _The generated documentation will be placed in an `out` folder by default. Open 
 
 ## Advantages & Disadvantages
 
-## Advantages
+##**`Advantages`**
 
 - **Improved Code Readability**: JSDocs enhances code understanding through inline documentation, including descriptions, parameter details, and return values.
 - **Automatic Documentation Generation**: Converts JSDoc comments into structured HTML documentation automatically.
@@ -87,11 +87,10 @@ _The generated documentation will be placed in an `out` folder by default. Open 
 - **Code Examples**: Allows inclusion of code snippets to demonstrate usage, which speeds up the learning curve for other developers.
 - **Deprecated Code Handling**: Flags deprecated code, guiding developers to newer alternatives.
 
-## Disadvantages
+##**`Disadvantages`**
 
 - **Documentation Maintenance**: Requires ongoing updates to comments to ensure they remain accurate as code evolves.
 - **Overhead for Small Projects**: For small projects, the overhead of adding JSDoc comments might be unnecessary.
 - **Local Installation Complexity**: Running JSDocs locally requires specific commands or script setups, which can be cumbersome compared to global installation.
 
 In summary, JSDocs is a powerful tool for generating comprehensive API documentation and improving code clarity, with some trade-offs related to maintenance and setup complexity.
----
