@@ -1,4 +1,3 @@
----
 ## `Author`
    Akila Nipo
 ---
@@ -60,7 +59,7 @@ To install JSDoc locally within  project, use this command. This ensures it's on
 
 ---
 
-## Usage
+## `Usage`
 
 Once installed, you can generate documentation by running JSDocs on your source files. 
 
@@ -78,9 +77,9 @@ _The generated documentation will be placed in an `out` folder by default. Open 
 
 ---
 
-## Advantages & Disadvantages
+## `Advantages & Disadvantages`
 
-##**`Advantages`**
+**`Advantages`**
 
 - **Improved Code Readability**: JSDocs enhances code understanding through inline documentation, including descriptions, parameter details, and return values.
 - **Automatic Documentation Generation**: Converts JSDoc comments into structured HTML documentation automatically.
@@ -88,7 +87,7 @@ _The generated documentation will be placed in an `out` folder by default. Open 
 - **Code Examples**: Allows inclusion of code snippets to demonstrate usage, which speeds up the learning curve for other developers.
 - **Deprecated Code Handling**: Flags deprecated code, guiding developers to newer alternatives.
 
-##**`Disadvantages`**
+**`Disadvantages`**
 
 - **Documentation Maintenance**: Requires ongoing updates to comments to ensure they remain accurate as code evolves.
 - **Overhead for Small Projects**: For small projects, the overhead of adding JSDoc comments might be unnecessary.
