@@ -1,5 +1,5 @@
 ---
-## `Author`:
+## `Author`
 Akila Nipo
 
 ---
