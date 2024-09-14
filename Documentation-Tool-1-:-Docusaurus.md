@@ -15,17 +15,16 @@ Docusaurus is a static-site generator. It builds a single-page application with 
 
  ### Prerequisites
    
-   <details>
   <summary>Node.js Installation and Version Requirements</summary>
   
   <p>
-    Ensure that you have Node.js version 18.0 or above and npm installed. You can check your current version by running:
+    Ensure that you have **Node.js version 18.0 or above and npm installed**. You can check your current version by running:
   </p>
   
   ```bash
   node -v
   npm -v
- </details>
+
 ** Image version uploaded here**
 
 ### Create a new Docusaurus Project
