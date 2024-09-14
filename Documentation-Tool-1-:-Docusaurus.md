@@ -88,9 +88,9 @@ Docusaurus gives us the ability to declare its configuration in various **equiva
 **Customizable and Extensible:** It allows extensive customization with React components, allowing you to create custom pages and dynamic content easily.
 Markdown Support: Docusaurus uses Markdown for creating documentation, which is easy to write and read. It also supports MDX, allowing React components within Markdown files for more interactive documentation.
 
-**Versioning: **Docusaurus supports documentation versioning, making it easy to maintain different versions of your project documentation, which is particularly useful for libraries or frameworks with multiple versions.
+**Versioning:** Docusaurus supports documentation versioning, making it easy to maintain different versions of your project documentation, which is particularly useful for libraries or frameworks with multiple versions.
 
-**Built-in Search: **It comes with a built-in search functionality (powered by Algolia) that can be easily integrated into the documentation site, enhancing the user experience.
+**Built-in Search:** It comes with a built-in search functionality (powered by Algolia) that can be easily integrated into the documentation site, enhancing the user experience.
 
 **Static Site Generation:** Docusaurus generates a static website that can be deployed anywhere, making it fast and easy to host on services like GitHub Pages, Netlify, or Vercel.
 
