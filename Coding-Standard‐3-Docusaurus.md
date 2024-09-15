@@ -123,3 +123,37 @@ To create a new Docusaurus site, use the following steps:
 <p align="center">
   <img src="images/coding_standard_docusaurus/10.png" alt="image 10">
 </p>
+
+- `npx create-docusaurus@latest` installs Docusaurus.
+- `my-site` is the name of the project.
+- `classic` is the preset template for the Docusaurus site.
+- `npm start` starts the development server.
+
+
+## Step 3: Open the Local Development Server
+
+After running the `npm start` command, open the browser and go to http://localhost:3000. This opens a live Docusaurus development environment.
+
+# Tools Used in Docusaurus Installation Process
+
+## Bash
+
+- **Bash** is a Unix shell and command-line interface used primarily in Linux and macOS systems. It allows users to execute commands and run scripts.
+- In the Docusaurus setup, commands like `npx create-docusaurus@latest` and `npm start` are executed in the Bash shell or similar command-line interfaces (CLI).
+
+## JavaScript
+
+- **JavaScript** is a programming language primarily used to create interactive and dynamic web content.
+- Docusaurus is built using React.js, a JavaScript library for building user interfaces. Therefore, JavaScript is heavily used in the coding and customization of Docusaurus components.
+- For example, a JavaScript function in Docusaurus might look like this:
+<p align="center">
+  <img src="images/coding_standard_docusaurus/11.png" alt="image 11">
+</p>
+
+## Markdown
+
+- **Markdown** is a lightweight markup language used for formatting text. It is used to write the documentation in Docusaurus.
+- It converts simple, plain text into formatted HTML elements. For example:
+<p align="center">
+  <img src="images/coding_standard_docusaurus/12.png" alt="image 12">
+</p>
