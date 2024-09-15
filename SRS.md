@@ -1245,7 +1245,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ---
 
-## User Story: Approve Rescheduling Class (Administrator)
+## 9.15 User Story: Approve Rescheduling Class (Administrator)
 
 **As an administrator,** I want to approve or reject class rescheduling requests so that I can manage the class schedule efficiently, and if a scheduling conflict arises, the system automatically proposes an alternative time.
 
@@ -1296,3 +1296,76 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 7. **Schedule Update Failure:**
    - **Message:** "Unable to update the class schedule with the new time. Please contact the system administrator."
+
+--
+
+### 9.16 User Story: View Personalized Dashboard
+
+**As a teacher/student/staff/superuser,**  
+I want to view a personalized dashboard so that I can easily access the information relevant to my role, such as my daily class schedule, any updates, and notifications related to my responsibilities within the system.
+
+#### **Confirmation:**
+
+**Success:**
+
+1. **Logging in:**
+   - Upon logging in with valid credentials, the system directs the user to their personalized dashboard.
+   
+2. **Displaying Personalized Information:**
+   
+    - **Teacher:**
+     - Sees their assigned class schedule for the day.
+     - Notices any rescheduled or canceled classes.
+     - Receives updates about upcoming classes or any changes made by the superuser.
+     - Can view their preferred teaching slots or modify their preferences.
+     - Can view their profile and edit it.
+   
+    - **Student:**
+     - Sees their daily class schedule.
+     - Receives notifications about rescheduled or canceled classes.
+     - Can view their Profile.
+     - Views class representative information (name, contact details).
+   
+    - **Staff:**
+     - Accesses schedules of classes they are assigned to support (e.g., room availability, setup requirements).
+     - Receives notifications about room changes, canceled classes, or rescheduled sessions.
+     -Can view their profile.
+   
+    - **Superuser:**
+     - Sees an overview of department-wide schedules.
+     - Gets notified of pending reschedule requests.
+     - Can quickly access options to generate a routine or update existing schedules.
+
+3. **Dynamic Schedule Updates:**
+   - The system dynamically updates the dashboard when there are changes to user roles, class schedules, room allocations, or rescheduling requests.
+   
+   
+4. **Quick Access to Actions:**
+   - **Teacher:** Options to request class rescheduling.
+   - **Superuser:** Buttons to generate a new routine, view requests, and assign teachers to courses.
+   - **Staff:** Access to room schedules and class support assignments.
+   - **Student:** A view of updated class schedules and the ability to check class representative details.
+
+6. **Dashboard Layout:**
+   - The layout adapts to each role’s requirements:
+     - **Teachers** and **students** see a timetable.
+     - **Superuser** sees an overview with department-level scheduling tools.
+     - **Staff** sees room assignments and required setup details.
+
+7. **Access to Detailed Views:**
+   - Users can click on specific days or sessions in their schedule to see more detailed information (e.g., class duration, room number, teacher, etc.).
+
+**Failure:**
+
+1. **Login Failure:**
+   - Message: "Unable to log in. Please check your credentials and try again."
+
+2. **Dashboard Retrieval Error:**
+   - Message: "Failed to load your dashboard. Please refresh the page or try again later."
+
+3. **Dashboard Access Failure:** "Unable to load the dashboard. Please check your connection or try again later."
+
+4. **Incomplete Dashboard Information:** Message: 
+   - Some sections of the dashboard are unavailable. Please contact the administrator."
+
+--
