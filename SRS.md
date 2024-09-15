@@ -440,40 +440,40 @@ The functional requirements of the project include:
 
 ## **Failure:**
 
-## 1.Department Selection Failure:
+### 1.Department Selection Failure:
 - **Message**: "Department selection failed. Please try again."
 
-## 2.Number of Slots Not Defined:
+### 2.Number of Slots Not Defined:
 - **Message**: "Number of class slots is missing. Please define the number of slots to proceed."
 
-## 3.Slot Duration and Break Time Not Defined:
+### 3.Slot Duration and Break Time Not Defined:
 - **Message**: "Class duration or break time not specified. Please provide the duration for each slot and the break time."
 
-## 4.Start and End Time Not Specified:
+### 4.Start and End Time Not Specified:
 - **Message**: "Start and end times of the day are missing. Please set the working hours to proceed."
 
-## 5.Lunch Break Not Scheduled:
+##3 5.Lunch Break Not Scheduled:
 - **Message**: "Lunch break time not provided. Please specify when the break will occur."
 
-## 6.Class Count Not Specified for Courses:
+### 6.Class Count Not Specified for Courses:
 - **Message**: "Class count per week is not specified for one or more courses. Please review and provide the necessary input."
 
-## 7.Class Duration for Specific Courses Not Defined:
+### 7.Class Duration for Specific Courses Not Defined:
 - **Message**: "Combined slot duration for a specific course is not provided. Please select how many slots the class will take."
 
-## 8.Regular Classroom Count Not Selected:
+### 8.Regular Classroom Count Not Selected:
 - **Message**: "Number of regular classrooms available in the department is not selected."
 
-## 9.Specialized Classroom Category Not Selected:
+### 9.Specialized Classroom Category Not Selected:
 - **Message**: "Category of specialized classroom not selected. Please select the type and number of specialized rooms."
 
-## 10.Room Type Not Specified for Courses:
+### 10.Room Type Not Specified for Courses:
 - **Message**: "Room type for one or more courses is missing. Please specify if the course requires a regular or specialized room."
 
-## 11.Teacher Preferences Not Recorded:
+### 11.Teacher Preferences Not Recorded:
 - **Message**: "Teacher preferences for time slots or days are incomplete. Please select preferred times and days for each teacher."
 
-## 12.Routine Generation Failure:
+### 12.Routine Generation Failure:
 - **Message**: "Failed to generate the routine due to incomplete or conflicting inputs. Please review the inputs and try again."
 
 ---
@@ -527,37 +527,37 @@ The functional requirements of the project include:
 
 ## **Failure -**
 
-1. **Redirect Failure:**
+### 1.Redirect Failure:
    - **Message:** "Unable to redirect to the syllabus filtering interface. Please try again later."
 
    <br>
 
-2. **Session Selection Error:**
+### 2. Session Selection Error:
    - **Message:** "No sessions found for your department. Please verify your session or contact the administrator."
 
    <br>
 
-3. **Course Selection Failure:**
+### 3. Course Selection Failure:
    - **Message:** "No courses available for the selected session. Please check your session or contact the administrator."
 
    <br>
 
-4. **Syllabus Portion Selection Error:**
+### 4. Syllabus Portion Selection Error:
    - **Message:** "You must select at least one portion of the syllabus to proceed."
 
    <br>
 
-5. **Syllabus Fetch Failure:**
+### 5. Syllabus Fetch Failure:
    - **Message:** "Failed to retrieve syllabus. Please check your selection and try again."
 
    <br>
 
-6. **Display Failure:**
+### 6. Display Failure:
    - **Message:** "Unable to display the syllabus. Please try again later."
 
    <br>
 
-7. **Download Failure:**
+### 7. Download Failure:
    - **Message:** "Failed to download the syllabus. Please try again later."
 
    <br>
