@@ -384,7 +384,7 @@ The functional requirements of the project include:
 
 
 ---
-
+# 9. User Story
 
 ## 9.1 User Story: SuperUser Registration:
 
@@ -504,7 +504,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 **As a user, I want to reset my password if I forget it, so that I can regain access to the system. I should have the option to choose how I want to reset my password: via email reset link or OTP sent to email or phone.**
 
-**Confirmation:**
+### Confirmation:
 
 **Success -**
 
@@ -597,6 +597,8 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 4. **Access Denied:**
    - Message: "You do not have permission to reset the password for this user account."
+
+---
 
 ## 9.4 User Story: Generate Routine
 
@@ -873,7 +875,88 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ---
 
-## 9.7 User Story: Update Class Representative Information (Administrator)
+## 9.7 **Scheduling Class:**
+
+**As a Teacher, I want to schedule my class so that I may be able to confirm, cancel, and reschedule my class.**
+
+### Confirmation:
+
+**Success -**
+
+1. **Selecting the Date:**
+   - The teacher selects the exact date to confirm, cancel, or reschedule the class.
+
+2. **Viewing Unconducted Classes:**
+   - Only the classes of the teacher that are not conducted will be shown in the list.
+
+3. **Confirming the Class:**
+   - If the class is confirmed before a threshold time, a notification will be sent to the student profiles associated with that session. Additionally, the staff of the classroom will be notified.
+
+4. **Confirmation Process:**
+   - To confirm a previously scheduled class, the teacher presses the "Class Confirm" button from the list. A notification is sent to the student profiles and the staff of the classroom.
+
+5. **Rescheduling the Class:**
+   - If the teacher presses the "Reschedule" button, a popup window will appear with a form. The form includes:
+     - A dropdown menu to select the class to reschedule.
+     - A list of free time slots based on the best choices determined by the system’s algorithm.
+
+**Failure -**
+
+1. **Confirmation Reminder:**
+   - Message: "The class has not been confirmed before the threshold time. Please confirm it as soon as possible."
+   - Reason: The class was not confirmed in time, leading to a reminder notification to the teacher.
+
+2. **Cancellation Deadline:**
+   - Message: "Cancellation request cannot be processed after the allowed time (e.g., after 9:00 PM the previous day)."
+   - Reason: The teacher is attempting to cancel the class past the allowed deadline.
+
+3. **Cancellation Request:**
+   - Message: "Cancellation request sent to the exam committee representative. Approval is required for the class to be canceled."
+   - Reason: The cancellation request is pending approval from the exam committee representative.
+
+4. **Cancellation Denial:**
+   - Message: "Cancellation request was not approved by the exam committee representative. The class remains scheduled."
+   - Reason: The request for cancellation was not approved, and the class remains unchanged.
+
+5. **Rescheduling Slot Availability:**
+   - Message: "The selected time slot for rescheduling is not available. Please choose an alternate slot from the suggestions."
+   - Reason: The chosen time slot for rescheduling is unavailable, prompting the system to suggest other options.
+
+---
+
+## 9.8 Assign Course Teacher:**
+
+**As a Super User, I want to assign one or more teachers for each of the courses in an exam year so that the courses have assigned teachers.**
+
+### Confirmation:
+
+**Success -**
+
+1. **Prerequisite Check:**
+   - The prerequisite for assigning course teachers is that the courses need to be uploaded for the exam year.
+
+2. **Uploading the CSV File:**
+   - The Super User navigates to the ExamYear page of a particular session.
+   - The Super User uploads a CSV file containing the course and the assigned course teacher.
+
+3. **Successful File Upload:**
+   - If the file uploading process is successful:
+     - The update will reflect across the system.
+     - The courses will have assigned course teachers.
+
+**Failure -**
+
+1. **Incorrect CSV Format:**
+   - If the format of the CSV file doesn’t match the format of the table `AssignedCourseTeacher` in the database:
+     - An error will pop up asking to provide the correct format of the CSV file.
+
+2. **File Upload Failure:**
+   - If the file uploading process fails for any reason:
+     - An error message will be displayed indicating the failure of the file upload.
+
+---
+
+## 9.9 User Story: Update Class Representative Information (Administrator)
 
 **As a administrator, I want to update the class representative (CR) information for particular batches so that students and teachers can easily contact their CRs for updates or assistance.**
 
