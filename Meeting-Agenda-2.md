@@ -1,6 +1,6 @@
 
 ## Date Time and Platform
-`15 September 2024` `11:05` `Discord`
+`15 September 2024` `09:30 PM` `Discord`
 
 ## Meeting Chair and Note Taker
 `Rubayed All Islam` `Akila Nipo`
