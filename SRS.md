@@ -283,7 +283,7 @@ The Class Routine Management System serves distinct user classes, each with spec
 
 # 5. Assumptions
 
-5.1. The system may be unavailable if the internet server is down.
+## 5.1. The system may be unavailable if the internet server is down.
 
 5.2. Users, including teachers, students, staff, and Class Representatives, are assumed to have a basic level of digital literacy and familiarity with web-based applications, allowing them to navigate the system's features and functionalities.
 
@@ -291,9 +291,9 @@ The Class Routine Management System serves distinct user classes, each with spec
 
 5.4. Users are assumed to actively engage with the system, regularly checking notifications, accessing dashboards, etc. Low user engagement may limit the system's effectiveness in achieving its intended goals.
 
-## 5.5. We assume that the system has enough memory to handle large files.
+5.5. We assume that the system has enough memory to handle large files.
 
-## 5.6. We assume that if a teacher joins or leaves for higher studies in the middle of a course, the system should update the course-related information as soon as possible.
+5.6. We assume that if a teacher joins or leaves for higher studies in the middle of a course, the system should update the course-related information as soon as possible.
 
 5.7. We assume that there are enough classrooms in the departments to manage any scheduling conflicts in the routine.
 
