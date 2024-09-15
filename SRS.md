@@ -107,6 +107,30 @@ Savar, Dhaka, Bangladesh
 ---
 
 
+# 6. Risk Definitions
+
+## 6.1 Technical Risks
+Challenges related to system scalability may lead to performance degradation, especially during peak times.
+
+## 6.2 Data Security Risks
+Handling sensitive data like teacher and student information poses risks related to data breaches and unauthorized access.
+
+## 6.3 Regulatory Risks
+Non-compliance with data privacy laws and security standards can result in legal consequences and damage the institution's reputation.
+
+## 6.4 Performance Risks
+Delays in routine generation or slow interface response times could impact user experience, leading to dissatisfaction among super users and teachers.
+
+## 6.5 Time Risks
+Tight development schedules with set deadlines for core features and testing phases could lead to rushed implementations, increasing the chances of bugs and system failures.
+
+## 6.6 Resource Risks
+Limited availability of skilled developers and infrastructure resources could constrain the project’s ability to meet performance and scalability requirements.
+
+Understanding these risks is essential to implementing mitigation strategies, such as rigorous testing, regular backups, and ensuring compliance with security standards to safeguard the project’s success.
+
+
+
 ## 10.1 User Story: Generate Routine
 
 ### As a superuser, I want to generate a routine for a department so that the department’s classes can be scheduled efficiently, accounting for teacher preferences, available time slots, and room availability.
