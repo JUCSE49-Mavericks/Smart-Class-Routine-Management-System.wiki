@@ -177,4 +177,6 @@ After running the `npm start` command, open the browser and go to http://localho
 2. [https://docusaurus.io/docs/category/getting-started](https://docusaurus.io/docs/category/getting-started)
 3. [https://docusaurus.io/blog/tags](https://docusaurus.io/blog/tags)
 4. [https://docusaurus.io/docs/versioning](https://docusaurus.io/docs/versioning)
-
+5. [https://docusaurus.io/docs/create-doc](https://docusaurus.io/docs/create-doc)
+6. [https://docusaurus.io/docs/next/styling-layout](https://docusaurus.io/docs/next/styling-layout)
+7. [https://docusaurus.io/docs/deployment](https://docusaurus.io/docs/deployment)
