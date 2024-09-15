@@ -68,41 +68,108 @@ Savar, Dhaka, Bangladesh
 
 
 
-## 2.OVERALL DESCRIPTION
+# 1. INTRODUCTION
+
+Recognizing the significance of efficient routine management, our **Smart Class Routine Management System** aims to revolutionize the way schedules are managed. It focuses on a dynamic routine management system that automates the scheduling process. From educational institutions to corporate environments, creating schedules and managing time is crucial. Constructing a department's class timetable demands substantial effort and precision, as the arrangement must align with the preferences of all users. Traditionally, this process involves manual efforts and consumes a significant amount of time. The laborious and challenging task of manually creating class timetables, which involves considerations such as teacher allocations, course timings, and avoiding conflicts, becomes significantly easier.
+
+## 1.1 Purpose
+
+The primary purpose of developing the Class Routine Management System is to streamline and enhance the process of creating, managing, and communicating class schedules within universities. The system aims to offer a dynamic and automated approach to routine generation, ensuring optimal resource utilization and minimizing conflicts.
+
+## 1.2 Intended Audience
+
+The target audience for this SRS includes a range of stakeholders involved in different aspects of the software development process and system utilization:
+
+1. **Developers:** Responsible for coding and implementing the system's features and functionalities.
+2. **Testers:** Professionals verifying the system's behavior against the specified requirements.
+3. **Project Managers:** Individuals overseeing the project's planning and execution.
+4. **System Administrators:** Individuals responsible for maintaining and managing the system's database and overall functionality.
+5. **Teachers:** Educational professionals who will interact with the system for communication, scheduling, and management.
+6. **Students:** Users who will access the system to view class schedules, academic calendar, and receive class-related notifications.
+7. **Staff:** Users who can view the academic calendar and class schedules.
+8. **QA/QC Engineers:** Responsible for ensuring product quality.
+9. **Business Analysts (BA):** Responsible for understanding and defining business requirements.
+10. **Stakeholders:**
+    - **Leadership Teams:** Assess the system's alignment with strategic objectives.
+    - **Sales and Marketing:** Promote the system's benefits and features.
+11. **Investors:** Evaluate the system's potential for market success and financial returns.
+
+## 1.3 Intended Use
+
+The intended audience comprises various roles, each utilizing the system to enhance their specific responsibilities and contribute to the institution's effective functioning:
+
+1. **Developers:** Use the SRS to understand functional and non-functional requirements and maintain necessary quality standards.
+2. **Testers:** Understand expected system behavior, develop test cases, and ensure features are working as intended.
+3. **Project Managers:** Oversee development, align project goals, and ensure the final product meets defined requirements.
+4. **System Administrators:** Make informed decisions regarding system adoption, customization, and workflow integration.
+5. **Teachers:** Manage class schedules and communication with students, enhancing teaching efficiency.
+6. **Students:** Access class schedules and notifications, maximizing academic success.
+7. **Staff:** Support institutional operations by coordinating with faculty through the system.
+8. **QA/QC Engineers:** Create test plans and validate functionality to meet required specifications.
+9. **Business Analysts (BA):** Analyze user needs and refine system requirements to align with strategic goals.
+10. **Stakeholders:**
+    - **Leadership Teams:** Assess the system's alignment with institutional objectives.
+    - **Sales and Marketing:** Market and promote the system effectively.
+11. **Investors:** Evaluate the system's viability and potential market impact for investment decisions.
+
+## 1.4 Product Scope
+
+The Class Routine Management System is a comprehensive software solution designed to make scheduling and managing class routines within universities easier. This system encompasses a wide range of features, including user registration, personalized dashboards, notifications, and rescheduling requests.
+
+### Key Features:
+1. Eliminate manual scheduling efforts, reducing time and resources for routine creation and adjustments.
+2. Send notifications to each type of user, ensuring they receive relevant information.
+3. Ensure efficient allocation of teachers, classrooms, and courses for a well-organized, conflict-free routine.
+
+### Objectives:
+1. Develop a smart routine management system that automates scheduling based on provided data.
+2. Provide a user-friendly interface accessible to teachers, students, staff, exam committees, and administrators.
+3. Facilitate timely notifications for class schedules, changes, and updates.
+4. Enable teachers to confirm, cancel, and request rescheduling of classes.
+5. Provide administrators with tools to review and resolve scheduling conflicts.
+6. Implement secure user registration, login, and logout functionalities.
+7. Allow modifications to teacher, student, staff, and department information for accurate record-keeping.
+8. Provide access to the syllabus and academic calendar.
+9. Generate class routines for each semester using an algorithm, integrating the university's academic calendar.
+10. Allow exam committee representatives to monitor class progress, approve cancellations, and rescheduling requests for their sessions.
+
+
+
+## 2 OVERALL DESCRIPTION
 
 ### 2.1 User Classes and Characteristics
 
 In this academic scheduling system, user classes are designed to meet the specific roles and needs of teachers, students, superusers, exam committee members, and staff. Each class has distinct responsibilities and interactions with the system.
 
-#### Superusers
+#### 2.1.1 Superusers
 **Characteristics:**
 - **Generate Routine:** Superusers generate class schedules for departments, considering teacher preferences, time slots, and room availability.
 - **Manage Room Assignments:** Superusers handle room assignments, ensuring that rooms are appropriately allocated for theory and lab classes.
 - **Review and Approve Requests:** Superusers review and approve requests for class rescheduling and other administrative tasks.
 - **Maintain System Integrity:** Superusers oversee system operations and ensure the overall functionality and accuracy of the scheduling process.
 
-#### Teachers
+#### 2.1.2 Teachers
 **Characteristics:**
 - **Access and Manage Courses:** Teachers view and manage the courses they are assigned to, including updating course details and accessing the syllabus.
 - **View and Filter Syllabus:** Teachers can view and filter the syllabus for their courses, selecting specific portions they want to review or display.
 - **Download and Print:** Teachers can download or print the syllabus and other relevant documents for their records.
 - **Update Profile:** Teachers maintain their profiles, ensuring that their personal and professional information is current.
 
-#### Students
+#### 2.1.3 Students
 **Characteristics:**
 - **View Class Routine:** Students access their class schedules and receive notifications of any changes or updates to their routine.
 - **Access and View Syllabus:** Students view the syllabus for their courses, including learning objectives, chapters, and other relevant details based on their academic year.
 - **Download Syllabus:** Students have the option to download the syllabus for their entire academic year or specific courses as a PDF for future reference.
 - **Manage Profile:** Students keep their profiles updated with accurate information, including contact details and academic status.
 
-#### Exam Committee Members
+#### 2.1.4 Exam Committee Members
 **Characteristics:**
 - **Schedule Exams:** Exam committee members schedule exams for various courses, ensuring alignment with the academic calendar and available resources.
 - **Manage Exam Information:** They handle and update exam details, including dates, times, and venues.
 - **Review Requests:** Committee members review requests related to exam schedules and adjustments.
 - **Coordinate with Teachers:** They communicate with teachers to finalize exam arrangements and ensure smooth execution.
 
-#### Staff
+#### 2.1.5 Staff
 **Characteristics:**
 - **Support Routine Generation:** Staff assist with the routine generation process by providing necessary information and handling administrative tasks.
 - **Update Information:** They manage and update the data related to rooms, schedules, and other logistical details.
@@ -111,23 +178,23 @@ In this academic scheduling system, user classes are designed to meet the specif
 
 ---
 
-### User Needs
+### 2.2 User Needs
 
 The Class Routine Management System serves distinct user classes, each with specific characteristics and roles within the universities. These user classes encompass a wide range of responsibilities, from routine management to decision-making.
 
-1. **Teachers:**
+2.2.1. **Teachers:**
    - **Needs:** Confirm, cancel, and reschedule previously scheduled classes. View academic calendar and syllabus. Download syllabus as a PDF file.
 
-2. **Students:**
+2.2.2. **Students:**
    - **Needs:** Receive confirmed class schedules, including class timings for the next day. View academic calendar and syllabus.
 
-3. **Staff:**
+2.2.3. **Staff:**
    - **Needs:** Receive confirmed class schedules, including timings for the next day, for the classrooms they are responsible for.
 
-4. **Exam Committee:**
+2.2.4. **Exam Committee:**
    - **Needs:** Real-time course progress monitoring. Schedule makeup classes if course progress is unsatisfactory. Declare exam dates.
 
-5. **System Admins:**
+2.2.5. **System Admins:**
    - **Needs:** Upload teacher, student, department, session, and exam year information. Upload syllabus. Generate class routine and integrate it with the university's academic calendar to generate class schedules for one semester. Update all system information.
 
 
