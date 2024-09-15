@@ -1044,7 +1044,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ---
 
-# 9.8 User Story: View Class Representative Information (Student)
+# 9.10 User Story: View Class Representative Information (Student)
 
 **As a student, I want to view the contact details of the class representative for my courses so that I can easily reach out to them for assistance and updates.**
 
@@ -1113,7 +1113,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
    - **Message:** "Failed to download the Class Representative details. Please try again later."
 
 
-# 9.9 User Story: View Academic Calendar
+# 9.11 User Story: View Academic Calendar
 
 ## As a user, I want to view academic calendar, so that I can know about different scheduled academic activities.
 
@@ -1156,7 +1156,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ---
 
-# 9.10 User Story: View Class Routine
+# 9.12 User Story: View Class Routine
 
 ## As a user, I want to view class routine, so that I can get class schedule.
 
