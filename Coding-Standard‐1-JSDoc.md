@@ -1,4 +1,4 @@
-### Author: `[Rubayed All Islam](Rubayed-Page)`
+### Author: [Rubayed All Islam](Rubayed-Page)
 
 ---
 ## Getting Started with JSDoc 3
