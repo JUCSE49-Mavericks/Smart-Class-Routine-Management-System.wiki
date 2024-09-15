@@ -1,12 +1,12 @@
 ### Author: [Rubayed All Islam](Rubayed-Page)
 
 ---
-### Getting Started with JSDoc 3
+## Getting Started with JSDoc 3
 
-#### Overview
+### Overview
 JSDoc 3 is an API documentation generator for JavaScript. It creates an HTML documentation site based on the comments you add to your code. This documentation helps to describe the API of your JavaScript application or library.
 
-#### Adding Documentation Comments
+### Adding Documentation Comments
 
 To add documentation comments to your JavaScript code, follow these steps:
 
@@ -43,7 +43,7 @@ To add documentation comments to your JavaScript code, follow these steps:
    }
    ```
 
-#### Generating Documentation
+### Generating Documentation
 
 After commenting your code, you can generate the documentation website using JSDoc 3.
 
@@ -66,7 +66,7 @@ After commenting your code, you can generate the documentation website using JSD
 3. **View the Documentation:**
    Open the generated HTML files in the `out/` directory using a web browser to view your documentation.
 
-#### Customizing Templates
+### Customizing Templates
 
 By default, JSDoc uses the built-in "default" template. However, you can customize this template or create a new one:
 
@@ -74,7 +74,7 @@ By default, JSDoc uses the built-in "default" template. However, you can customi
 - **Create a New Template:** Create a custom template by following the JSDoc template guidelines and set it in the JSDoc configuration.
 
 ---
-### Using Namepaths with JSDoc
+## Using Namepaths with JSDoc
 
 Namepaths in JSDoc are used to uniquely identify and refer to different parts of your code, such as methods, properties, and nested functions. They help in disambiguating between various members of classes, objects, and functions.
 
@@ -234,7 +234,7 @@ In the above example, you use quotes and backslashes to handle special character
 
 ---
 
-### Command-Line Arguments for JSDoc
+## Command-Line Arguments for JSDoc
 
 JSDoc can be run with various command-line options to customize how documentation is generated. Here's a breakdown of the available options and their usage:
 
@@ -325,7 +325,7 @@ You can also include a Markdown file or a file named "README" to add content to 
 
 ---
 
-JSDoc is highly configurable through the use of configuration files. These files can be in JSON format or as a CommonJS module. Here’s a summary of how to configure JSDoc:
+## Configuring JSDoc with a configuration file
 
 ### Configuration File Formats
 1. **JSON File**
@@ -464,7 +464,7 @@ For more advanced configurations, refer to the JSDoc documentation and examples 
 
 ---
 
-To configure JSDoc's default template, you need to adjust specific options in your JSDoc configuration file. Here’s a guide on how to customize different aspects of the default template:
+## Configuring JSDoc's default template
 
 ### 1. Generating Pretty-Printed Source Files
 
@@ -583,7 +583,7 @@ This will apply the specified customizations to your JSDoc documentation.
 
 ---
 
-### Block and Inline Tag
+## Block and Inline Tag
 
 JSDoc is a popular tool for generating documentation for JavaScript code. Here's a summary of how to use block and inline tags effectively in JSDoc comments:
 
@@ -661,7 +661,7 @@ Shoe.prototype.setLaceType = function(color, type) {
 
 ---
 
-### JSDoc Plugins: Overview and Creation
+## JSDoc Plugins: Overview and Creation
 
 #### Creating and Enabling a Plugin
 
@@ -786,6 +786,8 @@ This approach enhances the user experience compared to directly throwing errors.
 
 Here's an overview of how to enable and configure the JSDoc Markdown plugin:
 
+## Using the Markdown plugin
+
 ### Overview
 
 JSDoc includes a Markdown plugin that converts Markdown-formatted text to HTML. This plugin is available in JSDoc 3.2.2 and later versions, using the `marked` Markdown parser.
@@ -889,7 +891,7 @@ Feel free to modify the configurations as needed to suit your project’s requir
 
 ---
 
-### Tutorials in JSDoc
+## Tutorials in JSDoc
 
 JSDoc allows you to include detailed tutorials alongside your API documentation. This feature is useful for providing guides, "getting started" instructions, or step-by-step processes for implementing features.
 
@@ -999,7 +1001,7 @@ By following these guidelines, you can enhance your API documentation with detai
 
 ---
 
-### Including a Package File in JSDoc Documentation
+## Including a Package File in JSDoc Documentation
 
 Incorporating information from your project's `package.json` file into JSDoc documentation can be helpful for displaying details like the project's name and version number. JSDoc can automatically use information from this file when generating documentation.
 
@@ -1036,7 +1038,7 @@ By using these methods, you ensure that your project's metadata is accurately re
 
 ---
 
-### Including a README File in JSDoc Documentation
+## Including a README File in JSDoc Documentation
 
 Including a README file in your JSDoc documentation can be a great way to provide an overview or additional information about your project. JSDoc can integrate content from a README file into the generated documentation.
 
@@ -1073,7 +1075,7 @@ By including a README file, you enhance the documentation with important context
 
 ---
 
-### License Information for JSDoc
+## License Information for JSDoc
 
 JSDoc is distributed under the Apache License, Version 2.0. This license allows both commercial and non-commercial use, provided that all conditions of the license are met.
 
@@ -1093,9 +1095,7 @@ By adhering to these licensing terms, you ensure that you comply with the legal 
 
 ---
 
-Certainly! Here’s the revised reference section with the topics and links included:
-
-### Reference Section for JSDoc
+## Reference Section for JSDoc
 
 **Official Documentation and Resources:**
 
@@ -1147,5 +1147,3 @@ Certainly! Here’s the revised reference section with the topics and links incl
    - See `LICENSE.md` in the JSDoc GitHub Repository for details on third-party software licenses.
 
 Feel free to adjust the links if necessary or let me know if there's anything else you need!
-
-
