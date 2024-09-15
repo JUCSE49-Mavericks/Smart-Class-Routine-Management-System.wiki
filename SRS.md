@@ -276,23 +276,35 @@ The Class Routine Management System serves distinct user classes, each with spec
 ---
 
 
-## 5. Assumptions
+## Assumptions
 
+<font size="5">
+1. The system may be unavailable if the internet server is down.
+</font>
 
-5.1. The system may be unavailable if the internet server is down.
+<font size="5">
+2. Users, including teachers, students, staff, and Class Representatives, are assumed to have a basic level of digital literacy and familiarity with web-based applications, allowing them to navigate the system's features and functionalities.
+</font>
 
-5.2. Users, including teachers, students, staff, and Class Representatives, are assumed to have a basic level of digital literacy and familiarity with web-based applications, allowing them to navigate the system's features and functionalities.
+<font size="5">
+3. It is assumed that system administrators and relevant personnel will update the system's database promptly to reflect changes in course schedules, teacher assignments, and classroom availability. Delays in data updates may lead to inconsistencies in the generated routines.
+</font>
 
-5.3. It is assumed that system administrators and relevant personnel will update the system's database promptly to reflect changes in course schedules, teacher assignments, and classroom availability. Delays in data updates may lead to inconsistencies in the generated routines.
+<font size="5">
+4. Users are assumed to actively engage with the system, regularly checking notifications, accessing dashboards, etc. Low user engagement may limit the system's effectiveness in achieving its intended goals.
+</font>
 
-5.4. Users are assumed to actively engage with the system, regularly checking notifications, accessing dashboards, etc. Low user engagement may limit the system's effectiveness in achieving its intended goals.
+<font size="5">
+5. We assume that the system has enough memory to handle large files.
+</font>
 
-5.5. We assume that the system has enough memory to handle large files.
+<font size="5">
+6. We assume that if a teacher joins or leaves for higher studies in the middle of a course, the system should update the course-related information as soon as possible.
+</font>
 
-5.6. We assume that if a teacher joins or leaves for higher studies in the middle of a course, the system should update the course-related information as soon as possible.
-
-5.7. We assume that there are enough classrooms in the departments to manage any scheduling conflicts in the routine.
-
+<font size="5">
+7. We assume that there are enough classrooms in the departments to manage any scheduling conflicts in the routine.
+</font>
 
 ---
 
