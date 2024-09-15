@@ -867,7 +867,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ---
 
-## 9.8 Assign Course Teacher:**
+## 9.8 Assign Course Teacher:
 
 **As a Super User, I want to assign one or more teachers for each of the courses in an exam year so that the courses have assigned teachers.**
 
@@ -901,29 +901,23 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ## 9.9 User Story: Update Class Representative Information (Administrator)
 
-**As a administrator, I want to update the class representative (CR) information for particular batches so that students and teachers can easily contact their CRs for updates or assistance.**
+**As an administrator, I want to update the class representative (CR) information for particular batches so that students and teachers can easily contact their CRs for updates or assistance.**
 
 ### **Confirmation:**
 
-### **Success -**
+**Success -**
 
-### 1. **Redirecting to the CR Update Interface:**
+1. **Redirecting to the CR Update Interface:**
    - Upon logging in, the administrator can access the "Update Class Representative Information" option from the navigation bar.
 
-   <br>
-
-### 2. **Batch and Current CR Retrieval:**
-   - The system automatically retrieves the list of batches(courses) assigned to the teacher based on their login.
+2. **Batch and Current CR Retrieval:**
+   - The system automatically retrieves the list of batches (courses) assigned to the administrator based on their login.
    - It also displays the current class representative's information for each batch (e.g., name, contact number, email).
 
-   <br>
-
-### 3. **Selecting a Batch:**
+3. **Selecting a Batch:**
    - The administrator selects the batch for which they want to update the class representative details from a list of their assigned batches.
 
-   <br>
-
-### 4. **Updating CR Information:**
+4. **Updating CR Information:**
    - The administrator is presented with fields to update or input the following information about the new class representative:
      - Name
      - Contact Number
@@ -931,130 +925,85 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
      - Student ID
      - Any additional notes (optional)
 
-   <br>
-
-### 5. **Submitting the Updates:**
+5. **Submitting the Updates:**
    - After filling in the updated information, the administrator clicks the "Submit" button to save the changes.
-   - The system updates the class representative information for the selected batch.
+   - The system updates the class representative information for the selected course.
 
-   <br>
-
-### 6. **Confirmation of Success:**
+6. **Confirmation of Success:**
    - A message confirming successful update appears: "Class Representative details have been successfully updated."
 
-   <br>
-
-### 7. **Notification to Class:**
+7. **Notification to Class:**
    - The system optionally sends a notification or email to the entire class with the updated class representative information.
 
-   <br>
+**Failure -**
 
-### **Failure -**
-
-### 1. **Redirect Failure:**
+1. **Redirect Failure:**
    - **Message:** "Unable to access the Class Representative Update interface. Please try again later."
 
-   <br>
+2. **Course Retrieval Error:**
+   - **Message:** "Failed to retrieve your courses. Please log in again or contact the administrator."
 
-### 2. **Batch Retrieval Error:**
-   - **Message:** "Failed to retrieve your batch. Please log in again or contact the administrator."
-
-   <br>
-
-### 3. **CR Selection Failure:**
+3. **CR Selection Failure:**
    - **Message:** "Unable to retrieve the current Class Representative information. Please try again later."
 
-   <br>
-
-### 4. **Incomplete Information Error:**
+4. **Incomplete Information Error:**
    - **Message:** "All fields must be filled out to update the Class Representative information."
 
-   <br>
-
-### 5. **Update Failure:**
+5. **Update Failure:**
    - **Message:** "Failed to update Class Representative details. Please check your input and try again."
 
-   <br>
-
-### 6. **Notification Failure:**
+6. **Notification Failure:**
    - **Message:** "Failed to send notification to the class. Please contact the administrator."
-
-   <br>
-
-
-
-
 
 ---
 
-# 9.10 User Story: View Class Representative Information (Student and Teacher)
+## 9.10 User Story: View Class Representative Information (Student and Teacher)
 
 **As a student or teacher, I want to view the contact details of the class representative for my batch and courses so that I can easily reach out to them for assistance and updates.**
 
-## **Confirmation:**
+### **Confirmation:**
 
-## **Success -**
+**Success -**
 
-### 1. **Redirecting to the CR View Interface:**
-   - Upon logging in, the student can access the "View Class Representative Information" option from the navigation bar.
+1. **Redirecting to the CR View Interface:**
+   - Upon logging in, the student or teacher can access the "View Class Representative Information" option from the navigation bar.
 
-   <br>
-
-### 2. **Batch and CR Information Retrieval:**
-   - The system automatically retrieves the list of batches and courses the student is enrolled in, based on their login information.
+2. **Batch and CR Information Retrieval:**
+   - The system automatically retrieves the list of batches and courses the student or teacher is associated with, based on their login information.
    - For each batch, the class representative's details (name, contact number, email) are displayed.
 
-   <br>
+3. **Selecting a Batch:**
+   - The student or teacher selects a specific batch from the list to view the detailed class representative information for that batch.
 
-### 3. **Selecting a Batch:**
-   - The student selects a specific batch from the list to view the detailed class representative information for that batch.
-
-   <br>
-
-### 4. **Displaying CR Information:**
-   - After selecting a course, the class representative’s information for that course is displayed, including:
+4. **Displaying CR Information:**
+   - After selecting a batch, the class representative’s information for that batch is displayed, including:
      - Name
      - Contact Number
      - Email Address
      - Office Hours or Availability (if applicable)
 
-   <br>
+5. **Option to Download CR Information:**
+   - The student or teacher is given the option to download the class representative’s contact details in PDF or CSV format for easy reference.
 
-### 5. **Option to Download CR Information:**
-   - The student is given the option to download the class representative’s contact details in PDF or CSV format for easy reference.
-
-   <br>
-
-### 6. **Confirmation of Success:**
+6. **Confirmation of Success:**
    - A confirmation message appears: "Class Representative information displayed successfully."
 
-   <br>
+**Failure -**
 
-## **Failure -**
-
-### 1. **Redirect Failure:**
+1. **Redirect Failure:**
    - **Message:** "Unable to access the Class Representative Information interface. Please try again later."
 
-   <br>
-
-### 2. **Course Retrieval Error:**
+2. **Course Retrieval Error:**
    - **Message:** "Failed to retrieve your batch/course. Please log in again or contact the administrator."
 
-   <br>
+3. **CR Information Retrieval Failure:**
+   - **Message:** "Failed to retrieve Class Representative information for the selected batch. Please try again later."
 
-### 3. **CR Information Retrieval Failure:**
-   - **Message:** "Failed to retrieve Class Representative information for the selected course. Please try again later."
-
-   <br>
-
-### 4. **Display Failure:**
+4. **Display Failure:**
    - **Message:** "Unable to display the Class Representative information. Please try again later."
 
-   <br>
-
-### 5. **Download Failure:**
+5. **Download Failure:**
    - **Message:** "Failed to download the Class Representative details. Please try again later."
-
 
 # 9.11 User Story: View Academic Calendar
 
