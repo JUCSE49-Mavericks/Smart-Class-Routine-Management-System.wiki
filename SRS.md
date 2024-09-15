@@ -620,7 +620,7 @@ The functional requirements of the project include:
 
 ## **Failure -**
 
-1. **Redirect Failure:**
+### 1. **Redirect Failure:**
    - **Message:** "Unable to redirect to the syllabus filtering interface. Please try again later."
 
    <br>
