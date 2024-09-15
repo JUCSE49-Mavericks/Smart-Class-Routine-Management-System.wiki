@@ -10,7 +10,7 @@ setting up and managing a consistent coding standard using Docusaurus.
 
 
 
-**### Getting Started with Docusaurus**
+### **Getting Started with Docusaurus**
 Docusaurus helps to build static websites quickly and efficiently by following these steps:
 
 1. Installation and Setup
