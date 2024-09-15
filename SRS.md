@@ -527,37 +527,37 @@ The functional requirements of the project include:
 
 ## **Failure -**
 
-### 1.Redirect Failure:
+### **1.Redirect Failure:**
    - **Message:** "Unable to redirect to the syllabus filtering interface. Please try again later."
 
    <br>
 
-### 2. Session Selection Error:
+### **2. Session Selection Error:**
    - **Message:** "No sessions found for your department. Please verify your session or contact the administrator."
 
    <br>
 
-### 3. Course Selection Failure:
+### **3. Course Selection Failure:**
    - **Message:** "No courses available for the selected session. Please check your session or contact the administrator."
 
    <br>
 
-### 4. Syllabus Portion Selection Error:
+### **4. Syllabus Portion Selection Error:**
    - **Message:** "You must select at least one portion of the syllabus to proceed."
 
    <br>
 
-### 5. Syllabus Fetch Failure:
+### **5. Syllabus Fetch Failure:**
    - **Message:** "Failed to retrieve syllabus. Please check your selection and try again."
 
    <br>
 
-### 6. Display Failure:
+### **6. Display Failure:**
    - **Message:** "Unable to display the syllabus. Please try again later."
 
    <br>
 
-### 7. Download Failure:
+### **7. Download Failure:**
    - **Message:** "Failed to download the syllabus. Please try again later."
 
    <br>
@@ -572,23 +572,23 @@ The functional requirements of the project include:
 
 ## **Success -**
 
-1. **Redirecting to the Syllabus Filtering Interface:**
+### 1. **Redirecting to the Syllabus Filtering Interface:**
    - Upon logging in, the student can redirect to the syllabus filtering interface from the navigation bar.
 
    <br>
 
-2. **Academic Year and Course Retrieval:**
+### 2. **Academic Year and Course Retrieval:**
    - Based on the student’s login information, the system automatically retrieves their academic year (e.g., 1st Year, 2nd Year, etc.) and presents a list of all courses associated with that year for selection.
 
    <br>
 
-3. **Selecting Single or Multiple Courses:**
+### 3. **Selecting Single or Multiple Courses:**
    - The student is shown a list of courses relevant to their academic year.
    - They can select either a single course or multiple courses to view the syllabus (e.g., "CSE 403", "CSE 404").
 
    <br>
 
-4. **Selecting Syllabus Portions to View:**
+### 4. **Selecting Syllabus Portions to View:**
    - After selecting the courses, the student has the option to filter specific parts of the syllabus they wish to view, including:
      - Student Learning Outcomes
      - Recommended Books
@@ -600,19 +600,19 @@ The functional requirements of the project include:
 
    <br>
 
-5. **Fetching the Syllabus:**
+### 5. **Fetching the Syllabus:**
    - After making the selections, the student clicks the "Fetch Syllabus" button.
    - The system retrieves and displays the syllabus for the selected courses and portions in either a consolidated or separate view.
 
    <br>
 
-6. **Displaying the Filtered Syllabus:**
+### 6. **Displaying the Filtered Syllabus:**
    - The filtered syllabus appears on the screen, showing all the requested details for the selected courses.
    - The student can view information like learning objectives, chapters, required readings, contact hours, and more, either for multiple courses or separately for each course.
 
    <br>
 
-7. **Downloading the Syllabus:**
+### 7. **Downloading the Syllabus:**
    - The student is given the option to download the syllabus for the selected courses.
    - They can download either separate files for each course or a merged document containing the syllabus for all the selected courses.
 
