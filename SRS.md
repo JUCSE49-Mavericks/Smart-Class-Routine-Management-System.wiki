@@ -67,6 +67,47 @@ Savar, Dhaka, Bangladesh
 </div>
 
 
+---
+
+
+
+# Constraints
+
+## Technical Constraints
+- **System Scalability:** The system needs to handle up to 500 simultaneous active users during peak usage times.
+<!-- - **Memory Requirements:** The system requires approximately 10-15 GB of initial database storage for superusers, with an estimated growth of 1-2 GB per academic session. -->
+
+## Performance Constraints
+- Routines should be generated within 2 seconds after uploading relevant files.
+- The interface must load within 2-3 seconds, especially for data-heavy screens like schedule views and syllabus files.
+
+## Time Constraints
+
+- **Real-Time Updates:** Schedule changes must be reflected in the system within 2-3 seconds of modification.
+
+- **Development Phases:**
+  - **Feature Implementation Deadlines:** Core features such as routine generation, file uploads, and academic data management must be completed within 2-3 months.
+  - **Testing and Deployment:** A testing window of 3-5 weeks is needed to ensure that routines are generated correctly without overlaps or scheduling conflicts, directly impacting launch readiness.
+
+## Budget Constraints
+- Allocation of resources for development (proficiency in Node.js, SQL, ReactJS, and database optimization techniques), cloud hosting, and maintenance efforts.
+
+## Regulatory and Compliance Constraints
+
+- **Data Protection Requirements:**
+  - **Data Privacy Regulations:** The system must comply with data protection laws to ensure the secure handling of personal information.
+  - **Security Standards:** The system must comply with security standards to protect against data breaches, unauthorized access, and other cybersecurity threats.
+
+## Resource Constraints
+- **Server Capacity:** The system requires dedicated servers with at least 8 GB RAM (for system administrators) to handle routine generation algorithms and multiple concurrent database transactions efficiently.
+
+## User Experience Constraints
+- **Training and Onboarding:** A minimum of 5 hours of training per user role (Super User, Teacher) is required to ensure effective use of the system.
+
+
+---
+
+
 ## 10.1 User Story: Generate Routine
 
 ### As a superuser, I want to generate a routine for a department so that the department’s classes can be scheduled efficiently, accounting for teacher preferences, available time slots, and room availability.
