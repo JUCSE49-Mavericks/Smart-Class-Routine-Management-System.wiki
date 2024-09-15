@@ -1154,12 +1154,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 1. **Selecting a Course and type:**
    -The user selects a course and type of that course (Lab or theory) from a dropdown menu listing all available course.
-   -Then system check if the number of classes held for that course is below the threshold level or not.
-    -Then system check if the number of classes held for that course is below the threshold level or not.
-    -If the number of classes held for that course is below the threshold level then show:
-    - **Message:** "The course needs makeup class."
-    -and if not then :
-    - **Message:** "No need of makeup class for that course"
+   
 
 2. **Defining the Number of Slots:**
    - The user inputs the number of class slots (e.g., 1 or 2) for a particular day.
