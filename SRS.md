@@ -963,8 +963,8 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 1. **Redirect Failure:**
    - **Message:** "Unable to access the Class Representative Update interface. Please try again later."
 
-2. **Course Retrieval Error:**
-   - **Message:** "Failed to retrieve your courses. Please log in again or contact the administrator."
+2. **Batch Retrieval Error:**
+   - **Message:** "Failed to retrieve your batch(courses). Please log in again or contact the administrator."
 
 3. **CR Selection Failure:**
    - **Message:** "Unable to retrieve the current Class Representative information. Please try again later."
@@ -1016,7 +1016,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 1. **Redirect Failure:**
    - **Message:** "Unable to access the Class Representative Information interface. Please try again later."
 
-2. **Course Retrieval Error:**
+2. **Batch Retrieval Error:**
    - **Message:** "Failed to retrieve your batch/course. Please log in again or contact the administrator."
 
 3. **CR Information Retrieval Failure:**
