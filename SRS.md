@@ -68,6 +68,70 @@ Savar, Dhaka, Bangladesh
 
 
 
+## 2.OVERALL DESCRIPTION
+
+### 2.1 User Classes and Characteristics
+
+In this academic scheduling system, user classes are designed to meet the specific roles and needs of teachers, students, superusers, exam committee members, and staff. Each class has distinct responsibilities and interactions with the system.
+
+#### Superusers
+**Characteristics:**
+- **Generate Routine:** Superusers generate class schedules for departments, considering teacher preferences, time slots, and room availability.
+- **Manage Room Assignments:** Superusers handle room assignments, ensuring that rooms are appropriately allocated for theory and lab classes.
+- **Review and Approve Requests:** Superusers review and approve requests for class rescheduling and other administrative tasks.
+- **Maintain System Integrity:** Superusers oversee system operations and ensure the overall functionality and accuracy of the scheduling process.
+
+#### Teachers
+**Characteristics:**
+- **Access and Manage Courses:** Teachers view and manage the courses they are assigned to, including updating course details and accessing the syllabus.
+- **View and Filter Syllabus:** Teachers can view and filter the syllabus for their courses, selecting specific portions they want to review or display.
+- **Download and Print:** Teachers can download or print the syllabus and other relevant documents for their records.
+- **Update Profile:** Teachers maintain their profiles, ensuring that their personal and professional information is current.
+
+#### Students
+**Characteristics:**
+- **View Class Routine:** Students access their class schedules and receive notifications of any changes or updates to their routine.
+- **Access and View Syllabus:** Students view the syllabus for their courses, including learning objectives, chapters, and other relevant details based on their academic year.
+- **Download Syllabus:** Students have the option to download the syllabus for their entire academic year or specific courses as a PDF for future reference.
+- **Manage Profile:** Students keep their profiles updated with accurate information, including contact details and academic status.
+
+#### Exam Committee Members
+**Characteristics:**
+- **Schedule Exams:** Exam committee members schedule exams for various courses, ensuring alignment with the academic calendar and available resources.
+- **Manage Exam Information:** They handle and update exam details, including dates, times, and venues.
+- **Review Requests:** Committee members review requests related to exam schedules and adjustments.
+- **Coordinate with Teachers:** They communicate with teachers to finalize exam arrangements and ensure smooth execution.
+
+#### Staff
+**Characteristics:**
+- **Support Routine Generation:** Staff assist with the routine generation process by providing necessary information and handling administrative tasks.
+- **Update Information:** They manage and update the data related to rooms, schedules, and other logistical details.
+- **Assist Users:** Staff provide support to teachers, students, and superusers, addressing any issues or queries related to the scheduling system.
+- **Monitor System Operations:** Staff help monitor system performance and ensure that all features are functioning correctly.
+
+---
+
+### User Needs
+
+The Class Routine Management System serves distinct user classes, each with specific characteristics and roles within the universities. These user classes encompass a wide range of responsibilities, from routine management to decision-making.
+
+1. **Teachers:**
+   - **Needs:** Confirm, cancel, and reschedule previously scheduled classes. View academic calendar and syllabus. Download syllabus as a PDF file.
+
+2. **Students:**
+   - **Needs:** Receive confirmed class schedules, including class timings for the next day. View academic calendar and syllabus.
+
+3. **Staff:**
+   - **Needs:** Receive confirmed class schedules, including timings for the next day, for the classrooms they are responsible for.
+
+4. **Exam Committee:**
+   - **Needs:** Real-time course progress monitoring. Schedule makeup classes if course progress is unsatisfactory. Declare exam dates.
+
+5. **System Admins:**
+   - **Needs:** Upload teacher, student, department, session, and exam year information. Upload syllabus. Generate class routine and integrate it with the university's academic calendar to generate class schedules for one semester. Update all system information.
+
+
+
 
 ## 3 Operating Environment
 
