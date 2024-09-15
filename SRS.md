@@ -283,7 +283,7 @@ The Class Routine Management System serves distinct user classes, each with spec
 
 ## 5. Assumptions
 
-## 5.1. The system may be unavailable if the internet server is down.
+### 5.1. The system may be unavailable if the internet server is down.
 
 ## 5.2. Users, including teachers, students, staff, and Class Representatives, are assumed to have a basic level of digital literacy and familiarity with web-based applications, allowing them to navigate the system's features and functionalities.
 
