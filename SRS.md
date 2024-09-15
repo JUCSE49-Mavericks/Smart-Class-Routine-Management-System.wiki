@@ -75,6 +75,7 @@ Savar, Dhaka, Bangladesh
 - **System Scalability:** The system needs to handle up to 500 simultaneous active users during peak usage times.
 <!-- - **Memory Requirements:** The system requires approximately 10-15 GB of initial database storage for superusers, with an estimated growth of 1-2 GB per academic session. -->
 
+
 ## 4.2 Performance Constraints
 - Routines should be generated within 2 seconds after uploading relevant files.
 - The interface must load within 2-3 seconds, especially for data-heavy screens like schedule views and syllabus files.
