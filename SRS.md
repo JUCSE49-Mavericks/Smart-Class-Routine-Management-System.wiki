@@ -935,7 +935,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ### 5. **Submitting the Updates:**
    - After filling in the updated information, the administrator clicks the "Submit" button to save the changes.
-   - The system updates the class representative information for the selected course.
+   - The system updates the class representative information for the selected batch.
 
    <br>
 
@@ -956,8 +956,8 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
    <br>
 
-### 2. **Course Retrieval Error:**
-   - **Message:** "Failed to retrieve your courses. Please log in again or contact the administrator."
+### 2. **Batch Retrieval Error:**
+   - **Message:** "Failed to retrieve your batch. Please log in again or contact the administrator."
 
    <br>
 
