@@ -945,9 +945,9 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
    <br>
 
-### 2. **Course and Current CR Retrieval:**
+### 2. **Batch and Current CR Retrieval:**
    - The system automatically retrieves the list of batches(courses) assigned to the teacher based on their login.
-   - It also displays the current class representative's information for each course (e.g., name, contact number, email).
+   - It also displays the current class representative's information for each batch (e.g., name, contact number, email).
 
    <br>
 
