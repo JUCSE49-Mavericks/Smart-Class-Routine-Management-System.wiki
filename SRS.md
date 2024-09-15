@@ -1313,25 +1313,25 @@ I want to view a personalized dashboard so that I can easily access the informat
    
 2. **Displaying Personalized Information:**
    
-    - **Teacher:**
+     **Teacher:**
      - Sees their assigned class schedule for the day.
      - Notices any rescheduled or canceled classes.
      - Receives updates about upcoming classes or any changes made by the superuser.
      - Can view their preferred teaching slots or modify their preferences.
      - Can view their profile and edit it.
    
-    - **Student:**
+     **Student:**
      - Sees their daily class schedule.
      - Receives notifications about rescheduled or canceled classes.
      - Can view their Profile.
      - Views class representative information (name, contact details).
    
-    - **Staff:**
+     **Staff:**
      - Accesses schedules of classes they are assigned to support (e.g., room availability, setup requirements).
      - Receives notifications about room changes, canceled classes, or rescheduled sessions.
      -Can view their profile.
    
-    - **Superuser:**
+     **Superuser:**
      - Sees an overview of department-wide schedules.
      - Gets notified of pending reschedule requests.
      - Can quickly access options to generate a routine or update existing schedules.
