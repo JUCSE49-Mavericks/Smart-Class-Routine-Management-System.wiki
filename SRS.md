@@ -139,7 +139,6 @@ The Class Routine Management System is a comprehensive software solution designe
 
 ## 2.OVERALL DESCRIPTION
 
-
 ### 2.1.User Classes and Characteristics
 
 In this academic scheduling system, user classes are designed to meet the specific roles and needs of teachers, students, superusers, exam committee members, and staff. Each class has distinct responsibilities and interactions with the system.
