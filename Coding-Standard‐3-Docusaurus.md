@@ -59,7 +59,7 @@ Docusaurus supports versioning, which is crucial for coding standards that may e
 </p>
 <p align="center">This will create a versioned copy of any documentation.</p>
 
-#Generating Documentation
+# Generating Documentation
 After writing the documentation, run:
 <p align="center">
   <img src="images/coding_standard_docusaurus/5.png" alt="image 5">
@@ -73,3 +73,53 @@ To deploy it, for example, on GitHub Pages:
 </p>
 
 
+# Customizing Templates
+
+Docusaurus allows custom themes and templates to adjust the look and feel of any documentation.
+
+## To customize templates:
+
+1. Modify the theme object in `docusaurus.config.js`:
+<p align="center">
+  <img src="images/coding_standard_docusaurus/7.png" alt="image 7">
+</p>
+
+2. Create custom layouts by modifying the default theme components.
+
+# Best Practices for Writing Coding Standards
+
+- **Consistency**: Use uniform naming conventions, indentation, and structure across all documentation files.
+- **Clarity**: Ensure that each coding standard is clearly explained with examples.
+- **Version Control**: Use versioning for different phases of coding standards.
+
+# Deploying the Docusaurus Site
+
+Docusaurus can easily be deployed to hosting services like GitHub Pages, Netlify, or any static site hosting service. For GitHub Pages:
+<p align="center">
+  <img src="images/coding_standard_docusaurus/8.png" alt="image 8">
+</p>
+
+# Installation Process and Tools for Docusaurus 2.x
+
+## Step 1: Install Node.js
+
+- **Node.js** is required to run Docusaurus. We can download and install it from Node.js.
+- Confirm installation by running:
+<p align="center">
+  <img src="images/coding_standard_docusaurus/9.png" alt="image 9">
+</p>
+<p align="center">
+  This will show the version of Node.js and npm (Node package manager) installed on our
+machine.
+</p>
+
+## Step 2: Install Docusaurus
+
+To create a new Docusaurus site, use the following steps:
+
+1. Open a terminal (if we’re using Linux or macOS) or Command Prompt (if we’re using Windows).
+2. Run the following command to create a new Docusaurus project:
+
+<p align="center">
+  <img src="images/coding_standard_docusaurus/10.png" alt="image 10">
+</p>
