@@ -435,7 +435,7 @@ The functional requirements of the project include:
 ### 12.Generating the Routine:
 - The user clicks "Generate Routine." The system processes all the inputs, creates the class schedule, and displays it for review.
 
----
+
 
 
 ## **Failure:**
@@ -522,7 +522,7 @@ The functional requirements of the project include:
 - The teacher is given the option to download the syllabus for the selected courses.
   - The system provides an option to download either separate files for each course or a merged document containing the syllabus for all selected courses.
 
----
+
 
 
 ## **Failure -**
