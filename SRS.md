@@ -386,8 +386,66 @@ The functional requirements of the project include:
 ---
 
 
+## 9.1 User Story: SuperUser Registration:
 
-## 9.1 User Story: User Login:
+As an administrator, I want to register a new SuperUser by accessing a specific URL and using a generated registration link, so that a new SuperUser account can be created with proper credentials and a password.
+
+### Confirmation:
+
+**Success -**
+
+1. **Accessing SuperUser Registration URL:**
+   - The administrator accesses a specific URL set by the authority that includes a "Generate SuperUser" button.
+
+2. **Generating SuperUser Registration Link:**
+   - Upon clicking the "Generate SuperUser" button, the system sends an email containing a hashed link to the university's administrative email address.
+
+3. **Accessing the Registration Page:**
+   - The administrator receives the email and clicks on the hashed link, which redirects them to the SuperUser registration page.
+
+4. **Creating SuperUser Account:**
+   - On the registration page, the administrator fills in the SuperUser's profile details, including credentials and password.
+   - The administrator clicks "Save" to create the SuperUser account.
+
+5. **Confirmation of Account Creation:**
+   - If the SuperUser account is successfully created, the system displays a confirmation message: "SuperUser account has been successfully created."
+
+6. **Sending Password to New SuperUser:**
+   - An email containing the SuperUser's password is sent to the newly created SuperUser's email address.
+
+**Failure -**
+
+1. **Error Accessing Registration URL:**
+   - **Message:** "Unable to access the registration URL. Please ensure the URL is correct and try again."
+   - **Reason:** The URL might be incorrect or the registration page may be down.
+
+2. **Error Generating Registration Link:**
+   - **Message:** "Failed to generate the SuperUser registration link. Please try again later or contact support."
+   - **Reason:** System issues or errors in the link generation process.
+
+3. **Expired Registration Link:**
+   - **Message:** "The registration link has expired. Please request a new registration link."
+   - **Reason:** The registration link has surpassed its validity period and can no longer be used.
+
+4. **Invalid Registration Link:**
+   - **Message:** "The registration link is invalid. Please check the link or contact support."
+   - **Reason:** The link may have been tampered with or was not properly generated.
+
+5. **Error Accessing Registration Page:**
+   - **Message:** "Unable to access the registration page. Please check the link or contact support."
+   - **Reason:** The registration page might be unavailable or there could be a problem with the URL.
+
+6. **Error Creating SuperUser Account:**
+   - **Message:** "Failed to create the SuperUser account. Please check the details and try again."
+   - **Reason:** Issues with the account creation process, such as invalid details or system errors.
+
+7. **Unsuccessful Email Sending:**
+   - **Message:** "Failed to send the SuperUser account password. Please try again later or contact support."
+   - **Reason:** Email service issues or errors in sending the password email.
+
+---
+
+## 9.2 User Story: User Login:
 
 As a user, I want to log in to the Smart Class Routine Management System (SCRMS) so that I can access the system using my credentials.
 
@@ -442,7 +500,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 
 
-## 9.2 User Story: Forget Password:
+## 9.3 User Story: Forget Password:
 
 **As a user, I want to reset my password if I forget it, so that I can regain access to the system. I should have the option to choose how I want to reset my password: via email reset link or OTP sent to email or phone.**
 
@@ -540,13 +598,13 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 4. **Access Denied:**
    - Message: "You do not have permission to reset the password for this user account."
 
-# 9.1 User Story: Generate Routine
+## 9.4 User Story: Generate Routine
 
-## As a superuser, I want to generate a routine for a department so that the department’s classes can be scheduled efficiently, accounting for teacher preferences, available time slots, and room availability.
+### As a superuser, I want to generate a routine for a department so that the department’s classes can be scheduled efficiently, accounting for teacher preferences, available time slots, and room availability.
 
-## Confirmation:
+### Confirmation:
 
-## **Success:**
+### **Success:**
 
 ### 1.Selecting a Department:
 - The user selects a department from a dropdown menu listing all available departments.
@@ -593,7 +651,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 
 
-## **Failure:**
+### **Failure:**
 
 ### 1.Department Selection Failure:
 - **Message**: "Department selection failed. Please try again."
@@ -633,13 +691,13 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ---
 
-# 9.2 User Story: Filter Syllabus (Teacher)
+## 9.5 User Story: Filter Syllabus (Teacher)
 
-## As a teacher, I want to fetch the syllabus for the courses I teach so that I can easily access and review the course details, including learning objectives, chapters, and other criteria.
+### As a teacher, I want to fetch the syllabus for the courses I teach so that I can easily access and review the course details, including learning objectives, chapters, and other criteria.
 
-## Confirmation:
+### Confirmation:
 
-## **Success:**
+### **Success:**
 
 ### 1.Redirecting to the Syllabus Filtering Interface:
 - Upon logging in, the teacher can redirect to the syllabus filtering interface from the navigation bar.
@@ -680,7 +738,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 
 
-## **Failure -**
+### **Failure -**
 
 ### **1.Redirect Failure:**
    - **Message:** "Unable to redirect to the syllabus filtering interface. Please try again later."
@@ -719,13 +777,13 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ---
 
-# 9.3 User Story: Filter Syllabus (Teacher)
+## 9.6 User Story: Filter Syllabus (Teacher)
 
 **As a student, I want to view and download the syllabus for my academic year so that I can easily access the course details, learning objectives, and required chapters for all courses in that year.**
 
-## **Confirmation:**
+### **Confirmation:**
 
-## **Success -**
+### **Success -**
 
 ### 1. **Redirecting to the Syllabus Filtering Interface:**
    - Upon logging in, the student can redirect to the syllabus filtering interface from the navigation bar.
@@ -773,7 +831,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
    <br>
 
-## **Failure -**
+### **Failure -**
 
 ### 1. **Redirect Failure:**
    - **Message:** "Unable to redirect to the syllabus filtering interface. Please try again later."
@@ -815,13 +873,13 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ---
 
-# 9.4 User Story: Update Class Representative Information (Administrator)
+## 9.7 User Story: Update Class Representative Information (Administrator)
 
 **As a administrator, I want to update the class representative (CR) information for particular batches so that students and teachers can easily contact their CRs for updates or assistance.**
 
-## **Confirmation:**
+### **Confirmation:**
 
-## **Success -**
+### **Success -**
 
 ### 1. **Redirecting to the CR Update Interface:**
    - Upon logging in, the administrator can access the "Update Class Representative Information" option from the navigation bar.
@@ -865,7 +923,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
    <br>
 
-## **Failure -**
+### **Failure -**
 
 ### 1. **Redirect Failure:**
    - **Message:** "Unable to access the Class Representative Update interface. Please try again later."
@@ -903,7 +961,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ---
 
-# 9.5 User Story: View Class Representative Information (Student)
+# 9.8 User Story: View Class Representative Information (Student)
 
 **As a student, I want to view the contact details of the class representative for my courses so that I can easily reach out to them for assistance and updates.**
 
@@ -972,7 +1030,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
    - **Message:** "Failed to download the Class Representative details. Please try again later."
 
 
-# 9.6 User Story: View Academic Calendar
+# 9.9 User Story: View Academic Calendar
 
 ## As a user, I want to view academic calendar, so that I can know about different scheduled academic activities.
 
@@ -1015,7 +1073,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ---
 
-# 9.7 User Story: View Class Routine
+# 9.10 User Story: View Class Routine
 
 ## As a user, I want to view class routine, so that I can get class schedule.
 
