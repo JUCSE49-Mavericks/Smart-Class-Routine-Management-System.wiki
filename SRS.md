@@ -1005,105 +1005,118 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 5. **Download Failure:**
    - **Message:** "Failed to download the Class Representative details. Please try again later."
 
-# 9.11 User Story: View Academic Calendar
+---
 
-## As a user, I want to view academic calendar, so that I can know about different scheduled academic activities.
+## 9.11 User Story: View Academic Calendar
 
-## Confirmation:
+**As a user, I want to view the academic calendar so that I can know about different scheduled academic activities.**
 
-## **Success:**
+### **Confirmation:**
 
-### 1. Show academic calendar in generalized view mode.
+**Success:**
 
-### 2. Show academic calendar according to a specific department.
+1. **Show Academic Calendar in Generalized View Mode:**
+   - The system displays the academic calendar in a generalized view, covering all academic activities.
 
-### 3. Show Academic calendar month wise
+2. **Show Academic Calendar According to a Specific Department:**
+   - The user can view the academic calendar filtered for a specific department.
 
-### 4. Show Academic calendar week wise
+3. **Show Academic Calendar Month Wise:**
+   - The user can view the academic calendar organized by month.
 
-### 5. Show all vacations (considering different time range)
+4. **Show Academic Calendar Week Wise:**
+   - The user can view the academic calendar organized by week.
 
-### 6. Show all academic activities (considering different time range)
+5. **Show All Vacations (Considering Different Time Range):**
+   - The user can view all vacations within a specified time range.
 
+6. **Show All Academic Activities (Considering Different Time Range):**
+   - The user can view all academic activities within a specified time range.
 
-## **Failure:**
+**Failure:**
 
-### 1.Failure to show academic calendar in generalized view mode
-- **Message**: "Unable to load the academic calendar. Please refresh or try again later."
+1. **Failure to Show Academic Calendar in Generalized View Mode:**
+   - **Message:** "Unable to load the academic calendar. Please refresh or try again later."
 
-### 2.Failure to show department specific academic calendar
-- **Message**: "The academic calendar for the selected department couldn’t be displayed. Please try again later"
+2. **Failure to Show Department-Specific Academic Calendar:**
+   - **Message:** "The academic calendar for the selected department couldn’t be displayed. Please try again later."
 
-### 3.Failure to show Academic calendar month wise
-- **Message**: "No data available for the selected month. Please check another month or try again later."
+3. **Failure to Show Academic Calendar Month Wise:**
+   - **Message:** "No data available for the selected month. Please check another month or try again later."
 
-### 4.Failure to show Academic calendar week wise
-- **Message**: "Unable to retrieve the weekly academic calendar. Please try again later."
+4. **Failure to Show Academic Calendar Week Wise:**
+   - **Message:** "Unable to retrieve the weekly academic calendar. Please try again later."
 
-### 5.Failure to show all vacations (considering different time range)
-- **Message**: "Unable to load vacation data for the selected time range. Please adjust the range or try again later"
+5. **Failure to Show All Vacations (Considering Different Time Range):**
+   - **Message:** "Unable to load vacation data for the selected time range. Please adjust the range or try again later."
 
-### 6.Failure to show all academic activities (considering different time range)
-- **Message**: "No academic activities found for the selected time range. Please refine your search or try again later."
+6. **Failure to Show All Academic Activities (Considering Different Time Range):**
+   - **Message:** "No academic activities found for the selected time range. Please refine your search or try again later."
 
 ---
 
-# 9.12 User Story: View Class Routine
+## 9.12 User Story: View Class Routine
 
-## As a user, I want to view class routine, so that I can get class schedule.
+**As a user, I want to view the class routine so that I can get the class schedule.**
 
-## Confirmation:
+### **Confirmation:**
 
-## **Success:**
+**Success:**
 
-### 1. Show class routine in normal modes
+1. **Show Class Routine in Normal Modes:**
+   - The system displays the class routine in the standard view mode.
 
-### 2. Show class routine for a specific date
+2. **Show Class Routine for a Specific Date:**
+   - The user can view the class routine for a specific date.
 
-### 3. Show class routine according to date range
+3. **Show Class Routine According to Date Range:**
+   - The user can view the class routine within a specified date range.
 
-### 4. Show class routine for a time range
+4. **Show Class Routine for a Time Range:**
+   - The user can view the class routine within a specific time range.
 
-### 5. Show class routine batch wise
+5. **Show Class Routine Batch Wise:**
+   - The user can view the class routine filtered by batch.
 
-### 6. Show class routine teacher wise
+6. **Show Class Routine Teacher Wise:**
+   - The user can view the class routine filtered by teacher.
 
-### 7. Show class routine course wise
+7. **Show Class Routine Course Wise:**
+   - The user can view the class routine filtered by course.
 
-### 8. Show class routine only for lab courses of a particular batch
+8. **Show Class Routine Only for Lab Courses of a Particular Batch:**
+   - The user can view the class routine specifically for lab courses within a selected batch.
 
-### 9. Show class routine only for theory courses of a particular batch
+9. **Show Class Routine Only for Theory Courses of a Particular Batch:**
+   - The user can view the class routine specifically for theory courses within a selected batch.
 
+**Failure:**
 
-## **Failure:**
+1. **Failure to Show Class Routine in Normal Modes:**
+   - **Message:** "Unable to load the class routine. Please refresh or try again later."
 
-### 1.Failure to show class routine in normal modes
-- **Message**: "Unable to load the class routine. Please refresh or try again later."
+2. **Failure to Show Class Routine for a Specific Date:**
+   - **Message:** "The class routine for the selected date couldn’t be displayed. Please try again later."
 
-### 2.Failure to show class routine for a specific date
-- **Message**: "The class routine for the selected date couldn’t be displayed. Please try again later."
+3. **Failure to Show Class Routine According to Date Range:**
+   - **Message:** "No class routine available for the selected date range. Please adjust the range or try again later."
 
-### 3.Failure to Show class routine according to date range
-- **Message**: "No class routine available for the selected date range. Please adjust the range or try again later"
+4. **Failure to Show Class Routine for a Time Range:**
+   - **Message:** "Unable to retrieve the class routine for the selected time range. Please try again later."
 
-### 4. Failure to show class routine for a time range
-- **Message**: "Unable to retrieve the class routine for the selected time range. Please try again later."
+5. **Failure to Show Class Routine Batch Wise:**
+   - **Message:** "The class routine for the selected batch couldn’t be displayed. Please try again later."
 
-### 5.Failure to show class routine batch wise
-- **Message**: "The class routine for the selected batch couldn’t be displayed. Please try again later."
+6. **Failure to Show Class Routine Teacher Wise:**
+   - **Message:** "Unable to load the class routine for the selected teacher. Please try again later."
 
-### 6.Failure to show class routine teacher wise
-- **Message**: "Unable to load the class routine for the selected teacher. Please try again later"
+7. **Failure to Show Class Routine Course Wise:**
+   - **Message:** "No class routine available for the selected course. Please try again later."
 
-### 7.Failure to show class routine course wise
-- **Message**: "No class routine available for the selected course. Please try again later."
+8. **Failure to Show Class Routine Only for Lab Courses of a Particular Batch:**
+   - **Message:** "Unable to load the lab course routine for the selected batch. Please try again later."
 
-### 8.Failure to show class routine only for lab courses of a particular batch
-- **Message**: "Unable to load the lab course routine for the selected batch. Please try again later."
-
-### 9.Failure to show class routine only for theory courses of a particular batch
-- **Message**: "Unable to load the theory course routine for the selected batch. Please try again later."
-
-
+9. **Failure to Show Class Routine Only for Theory Courses of a Particular Batch:**
+   - **Message:** "Unable to load the theory course routine for the selected batch. Please try again later."
 
 ---
