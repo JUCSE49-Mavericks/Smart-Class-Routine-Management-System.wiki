@@ -240,11 +240,13 @@ The Class Routine Management System serves distinct user classes, each with spec
 # 4.Constraints
 
 ## 4.1 Technical Constraints
+
 - **System Scalability:** The system needs to handle up to 500 simultaneous active users during peak usage times.
 <!-- - **Memory Requirements:** The system requires approximately 10-15 GB of initial database storage for superusers, with an estimated growth of 1-2 GB per academic session. -->
 
 
 ## 4.2 Performance Constraints
+
 - Routines should be generated within 2 seconds after uploading relevant files.
 - The interface must load within 2-3 seconds, especially for data-heavy screens like schedule views and syllabus files.
 
@@ -253,10 +255,12 @@ The Class Routine Management System serves distinct user classes, each with spec
 - **Real-Time Updates:** Schedule changes must be reflected in the system within 2-3 seconds of modification.
 
 - **Development Phases:**
+
   - **Feature Implementation Deadlines:** Core features such as routine generation, file uploads, and academic data management must be completed within 2-3 months.
   - **Testing and Deployment:** A testing window of 3-5 weeks is needed to ensure that routines are generated correctly without overlaps or scheduling conflicts, directly impacting launch readiness.
 
 ## 4.4 Budget Constraints
+
 - Allocation of resources for development (proficiency in Node.js, SQL, ReactJS, and database optimization techniques), cloud hosting, and maintenance efforts.
 
 ## 4.5 Regulatory and Compliance Constraints
@@ -266,48 +270,34 @@ The Class Routine Management System serves distinct user classes, each with spec
   - **Security Standards:** The system must comply with security standards to protect against data breaches, unauthorized access, and other cybersecurity threats.
 
 ## 4.6 Resource Constraints
+
 - **Server Capacity:** The system requires dedicated servers with at least 8 GB RAM (for system administrators) to handle routine generation algorithms and multiple concurrent database transactions efficiently.
 
 ## 4.7 User Experience Constraints
+
 - **Training and Onboarding:** A minimum of 5 hours of training per user role (Super User, Teacher) is required to ensure effective use of the system.
 
 
 
 ---
 
+## 5. Assumptions
 
-## Assumptions
+5.1. The system may be unavailable if the internet server is down.
 
-<font size="5">
-1. The system may be unavailable if the internet server is down.
-</font>
+5.2. Users, including teachers, students, staff, and Class Representatives, are assumed to have a basic level of digital literacy and familiarity with web-based applications, allowing them to navigate the system's features and functionalities.
 
-<font size="5">
-2. Users, including teachers, students, staff, and Class Representatives, are assumed to have a basic level of digital literacy and familiarity with web-based applications, allowing them to navigate the system's features and functionalities.
-</font>
+5.3. It is assumed that system administrators and relevant personnel will update the system's database promptly to reflect changes in course schedules, teacher assignments, and classroom availability. Delays in data updates may lead to inconsistencies in the generated routines.
 
-<font size="5">
-3. It is assumed that system administrators and relevant personnel will update the system's database promptly to reflect changes in course schedules, teacher assignments, and classroom availability. Delays in data updates may lead to inconsistencies in the generated routines.
-</font>
+5.4. Users are assumed to actively engage with the system, regularly checking notifications, accessing dashboards, etc. Low user engagement may limit the system's effectiveness in achieving its intended goals.
 
-<font size="5">
-4. Users are assumed to actively engage with the system, regularly checking notifications, accessing dashboards, etc. Low user engagement may limit the system's effectiveness in achieving its intended goals.
-</font>
+5.5. We assume that the system has enough memory to handle large files.
 
-<font size="5">
-5. We assume that the system has enough memory to handle large files.
-</font>
+5.6. We assume that if a teacher joins or leaves for higher studies in the middle of a course, the system should update the course-related information as soon as possible.
 
-<font size="5">
-6. We assume that if a teacher joins or leaves for higher studies in the middle of a course, the system should update the course-related information as soon as possible.
-</font>
-
-<font size="5">
-7. We assume that there are enough classrooms in the departments to manage any scheduling conflicts in the routine.
-</font>
+5.7. We assume that there are enough classrooms in the departments to manage any scheduling conflicts in the routine.
 
 ---
-
 
 # 6. Risk Definitions
 
