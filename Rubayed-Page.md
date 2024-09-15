@@ -17,7 +17,7 @@ Hello! I'm **Rubayed All Islam**, a passionate software developer, Competitive P
 
 ## My Skills
 
-- **Programming Languages**: JavaScript, Python, Java, C++, C
+- **Programming Languages**: JavaScript, Python, Java, C++, C, Arduino
 - **Frontend**: React.js, HTML5, CSS3, Bootstrap
 - **Backend**: Node.js, Express.js, Django
 - **Databases**: MySQL
