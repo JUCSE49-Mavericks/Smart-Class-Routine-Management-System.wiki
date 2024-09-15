@@ -57,4 +57,19 @@ Docusaurus supports versioning, which is crucial for coding standards that may e
 <p align="center">
   <img src="images/coding_standard_docusaurus/4.png" alt="image 4">
 </p>
-This will create a versioned copy of any documentation.
+<p align="center">This will create a versioned copy of any documentation.</p>
+
+#Generating Documentation
+After writing the documentation, run:
+<p align="center">
+  <img src="images/coding_standard_docusaurus/5.png" alt="image 5">
+</p>
+This command generates a static HTML site of documentation in the build/ directory.
+
+
+To deploy it, for example, on GitHub Pages:
+<p align="center">
+  <img src="images/coding_standard_docusaurus/6.png" alt="image 6">
+</p>
+
+
