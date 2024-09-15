@@ -690,89 +690,70 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ## 9.5 User Story: Filter Syllabus (Teacher)
 
-### As a teacher, I want to fetch the syllabus for the courses I teach so that I can easily access and review the course details, including learning objectives, chapters, and other criteria.
+**As a teacher, I want to fetch the syllabus for the courses I teach so that I can easily access and review the course details, including learning objectives, chapters, and other criteria.**
 
 ### Confirmation:
 
-### **Success:**
+**Success -**
 
-### 1.Redirecting to the Syllabus Filtering Interface:
-- Upon logging in, the teacher can redirect to the syllabus filtering interface from the navigation bar.
+1. **Redirecting to the Syllabus Filtering Interface:**
+   - Upon logging in, the teacher can redirect to the syllabus filtering interface from the navigation bar.
 
-### 2.Session and Course Retrieval:
-- Based on the teacher's login information, the system automatically retrieves their associated department and presents a list of available sessions and courses for selection.
+2. **Session and Course Retrieval:**
+   - Based on the teacher's login information, the system automatically retrieves their associated department and presents a list of available sessions and courses for selection.
 
-### 3.Selecting the Session (Batch):
-- The teacher selects the session or batch (e.g., 2019-2020) from the list provided.
-  - The system then displays the available courses for that session.
+3. **Selecting the Session (Batch):**
+   - The teacher selects the session or batch (e.g., 2019-2020) from the list provided.
+     - The system then displays the available courses for that session.
 
-### 4.Selecting Single or Multiple Courses:
-- The teacher is presented with a list of courses relevant to the selected session.
-  - He/She can select either a single course or multiple courses (e.g., "CSE 403", "CSE 404") from the list.
+4. **Selecting Single or Multiple Courses:**
+   - The teacher is presented with a list of courses relevant to the selected session.
+     - He/She can select either a single course or multiple courses (e.g., "CSE 403", "CSE 404") from the list.
 
-### 5.Selecting Syllabus Portions to View:
-- After selecting the courses, the teacher is given the option to filter specific portions of the syllabus. Options include:
-  - Student Learning Outcomes
-  - Recommended Books
-  - Chapters
-  - Course Credit
-  - Contact Hours
-  - Course Title
-- The teacher selects one or multiple portions they want to view.
+5. **Selecting Syllabus Portions to View:**
+   - After selecting the courses, the teacher is given the option to filter specific portions of the syllabus. Options include:
+     - Student Learning Outcomes
+     - Recommended Books
+     - Chapters
+     - Course Credit
+     - Contact Hours
+     - Course Title
+   - The teacher selects one or multiple portions they want to view.
 
-### 6.Fetching the Syllabus:
-- After making the necessary selections, the teacher clicks the "Fetch Syllabus" button.
-  - The system retrieves and displays the syllabus based on the selected courses and portions in either a consolidated or separate view.
+6. **Fetching the Syllabus:**
+   - After making the necessary selections, the teacher clicks the "Fetch Syllabus" button.
+     - The system retrieves and displays the syllabus based on the selected courses and portions in either a consolidated or separate view.
 
-### 7.Displaying the Filtered Syllabus:
-- The filtered syllabus appears on the screen, showing all the requested details, either for multiple courses or separately for each course.
-  - The teacher can view each course’s learning objectives, chapters, required readings, contact hours, and more.
+7. **Displaying the Filtered Syllabus:**
+   - The filtered syllabus appears on the screen, showing all the requested details, either for multiple courses or separately for each course.
+     - The teacher can view each course’s learning objectives, chapters, required readings, contact hours, and more.
 
-### 8.Downloading the Syllabus:
-- The teacher is given the option to download the syllabus for the selected courses.
-  - The system provides an option to download either separate files for each course or a merged document containing the syllabus for all selected courses.
+8. **Downloading the Syllabus:**
+   - The teacher is given the option to download the syllabus for the selected courses.
+     - The system provides an option to download either separate files for each course or a merged document containing the syllabus for all selected courses.
 
+**Failure -**
 
+1. **Redirect Failure:**
+   - Message: "Unable to redirect to the syllabus filtering interface. Please try again later."
 
+2. **Session Selection Error:**
+   - Message: "No sessions found for your department. Please verify your session or contact the administrator."
 
-### **Failure -**
+3. **Course Selection Failure:**
+   - Message: "No courses available for the selected session. Please check your session or contact the administrator."
 
-### **1.Redirect Failure:**
-   - **Message:** "Unable to redirect to the syllabus filtering interface. Please try again later."
+4. **Syllabus Portion Selection Error:**
+   - Message: "You must select at least one portion of the syllabus to proceed."
 
-   <br>
+5. **Syllabus Fetch Failure:**
+   - Message: "Failed to retrieve syllabus. Please check your selection and try again."
 
-### **2. Session Selection Error:**
-   - **Message:** "No sessions found for your department. Please verify your session or contact the administrator."
+6. **Display Failure:**
+   - Message: "Unable to display the syllabus. Please try again later."
 
-   <br>
-
-### **3. Course Selection Failure:**
-   - **Message:** "No courses available for the selected session. Please check your session or contact the administrator."
-
-   <br>
-
-### **4. Syllabus Portion Selection Error:**
-   - **Message:** "You must select at least one portion of the syllabus to proceed."
-
-   <br>
-
-### **5. Syllabus Fetch Failure:**
-   - **Message:** "Failed to retrieve syllabus. Please check your selection and try again."
-
-   <br>
-
-### **6. Display Failure:**
-   - **Message:** "Unable to display the syllabus. Please try again later."
-
-   <br>
-
-### **7. Download Failure:**
-   - **Message:** "Failed to download the syllabus. Please try again later."
-
-   <br>
-
----
+7. **Download Failure:**
+   - Message: "Failed to download the syllabus. Please try again later."---
 
 ## 9.6 User Story: Filter Syllabus (Teacher)
 
