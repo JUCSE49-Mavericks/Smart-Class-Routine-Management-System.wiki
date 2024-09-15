@@ -1153,9 +1153,8 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 **Success -**
 
 1. **Selecting a Course and type:**
-   -The user selects a course and type of that course (Lab or theory) from a dropdown menu listing all available course.
+   - The user selects a course and type of that course (Lab or theory) from a dropdown menu listing all available course
    
-
 2. **Defining the Number of Slots:**
    - The user inputs the number of class slots (e.g., 1 or 2) for a particular day.
 
