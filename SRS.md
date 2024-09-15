@@ -68,7 +68,7 @@ Savar, Dhaka, Bangladesh
 
 
 
-# 1. INTRODUCTION
+# 1. Introduction
 
 Recognizing the significance of efficient routine management, our **Smart Class Routine Management System** aims to revolutionize the way schedules are managed. It focuses on a dynamic routine management system that automates the scheduling process. From educational institutions to corporate environments, creating schedules and managing time is crucial. Constructing a department's class timetable demands substantial effort and precision, as the arrangement must align with the preferences of all users. Traditionally, this process involves manual efforts and consumes a significant amount of time. The laborious and challenging task of manually creating class timetables, which involves considerations such as teacher allocations, course timings, and avoiding conflicts, becomes significantly easier.
 
