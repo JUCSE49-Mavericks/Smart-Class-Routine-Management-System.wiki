@@ -1143,3 +1143,105 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
    - **Message:** "Unable to load the theory course routine for the selected batch. Please try again later."
 
 ---
+
+## 9.13 User Story: Generate Makeup Class Routine
+
+**As a user, I want to create a Makeup Class Routine so that if enough classes is not performed for any particular course then it can be compensated.**
+
+### Confirmation:
+
+**Success -**
+
+1. ** Selecting a Course and type:**
+   The user selects a course and type of that course (Lab or theory) from a dropdown menu listing all available course.
+   -Then system check if the number of classes held for that course is below the threshold level or not.
+    -Then system check if the number of classes held for that course is below the threshold level or not.
+    -If the number of classes held for that course is below the threshold level then show:
+    -Message: "The course needs makeup class."
+    -and if not then :
+    -Message: "No need of makeup class for that course"
+
+2. **Defining the Number of Slots:**
+   - The user inputs the number of class slots (e.g., 1 or 2) for a particular day.
+
+3. **Defining Slot Duration:**
+   - The user selects the duration of the makeup class slot for that course from a number of available options.
+
+4. **Selecting Start and End Time of the for the particular makeup class:**
+   - The user specifies the start and end times for the class (e.g., 9AM to 10AM , 2PM to 4PM etc).
+
+5. **Defining the Duration and Time of Lunch Break:**
+   - The user selects the duration and the specific time when the lunch break will occur, based on the the condition if there is long period defined for a makeup class
+
+6. **Selecting Number of ‘Regular Classrooms’ available in the department:**
+   - The user selects the number of regular classrooms available in the department.
+
+7. **Selecting Specialized Classroom Categories:**
+   - The user selects the number of regular classrooms available in the department.
+
+8. **Generating the Routine:**
+    - The user clicks "Generate Makeup Class Routine." The system processes all the inputs, creates the class schedule, and displays a routine suggestion for review.
+
+**Failure -**
+
+1. **Course Name and Type Selection Failure:**
+   - Message: "Department selection failed. Please try again."
+
+2. **Number of Slots Not Defined:**
+   - Message: "Number of class slots is missing. Please define the number of slots to proceed."
+
+3. **Slot Duration and Break Time Not Defined:**
+   - Message: "Class duration or break time not specified. Please provide the duration for each slot and the break time."
+
+4. **Start and End Time Not Specified:**
+   - Message: "Start and end times of the day are missing. Please set the working hours to proceed."
+
+5. **Lunch Break Not Scheduled:**
+   - Message: "Lunch break time not provided. Please specify when the break will occur."
+
+6. **Specialized Classroom Category Not Selected:**
+   - Message: "Category of specialized classroom not selected. Please select the type and number of specialized room"
+
+7. **Room Type Not Specified for Courses:**
+    - Message: "Room type for one or more courses is missing. Please specify if the course requires a regular or specialized room."
+
+8. **Teacher Preferences Not Recorded:**
+    - Message: "Teacher preferences for time slots or days are incomplete. Please select preferred times and days for each teacher."
+9. **Routine Generation Failure:**
+    -Message:  "Failed to generate the routine due to incomplete or conflicting inputs. Please review the inputs and try again."
+
+---
+
+## 9.14 User Story: Upload Files
+
+**As a Super user, I want to upload files so that I can store various information of departments, students, teachers and faculties.**
+
+### Confirmation:
+
+**Success -**
+
+1. ** Selecting a valid file format:**
+   User selects a valid CSV or XML file that contains accurate syntax and complete data for users.
+    -Student: (e.g.,Id, first name, last name, email, department, session, registration number).
+    -Teacher:(e.g.,Id, Name, Abvr, Designation, Department, phone, email).
+    -There are lots of file type for the department , room , staff course etc.
+    
+2. **Catagorize uploding file format in respect of user account and syllabus:**
+   - For storing the information of all user account and course, department, room etc. accepted file format is CSV.
+   - For Viewing Syllabus the file format should be XML format.
+
+3. **For accurate file Syntax:**
+   - If the file was in correct format and have correct syntax then :
+    -Message: "File Uploaded Successfully"
+   -The table for storing the information has been successfully created in database and reflect to the whole project.
+   -The admin can view a list of successfully created accounts within the system.
+
+**Failure -**
+
+1. **Not selecting correct file format:**
+   - Message: "Error in file uploading."
+
+2. **Syntax of the file not correct:**
+   - Message: "Error in file uploading."
+
+---
