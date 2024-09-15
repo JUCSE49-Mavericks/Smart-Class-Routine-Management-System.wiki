@@ -453,7 +453,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ### Confirmation:
 
-#### Success Scenarios:
+ **Success -**
 1. If the user had logged out in the last session, redirect them to the login page.
 2. If the user didn't log out in the previous session, but the session duration is over, redirect them to the login page.
 3. On the login page:
@@ -479,7 +479,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ---
 
-#### Failure Scenarios:
+ **Failure -**
 1. If the user enters invalid credentials:
    - Show an error message indicating incorrect email or password.
    - Allow retrying up to three times before locking the account for a limited time (e.g., 10 minutes).
