@@ -1020,9 +1020,9 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ---
 
-# 9.10 User Story: View Class Representative Information (Student)
+# 9.10 User Story: View Class Representative Information (Student and Teacher)
 
-**As a student, I want to view the contact details of the class representative for my courses so that I can easily reach out to them for assistance and updates.**
+**As a student or teacher, I want to view the contact details of the class representative for my batch and courses so that I can easily reach out to them for assistance and updates.**
 
 ## **Confirmation:**
 
@@ -1033,7 +1033,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
    <br>
 
-### 2. **Course and CR Information Retrieval:**
+### 2. **Batch and CR Information Retrieval:**
    - The system automatically retrieves the list of courses the student is enrolled in, based on their login information.
    - For each course, the class representative's details (name, contact number, email) are displayed.
 
