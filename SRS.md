@@ -817,4 +817,118 @@ The functional requirements of the project include:
    - **Message:** "Failed to download the Class Representative details. Please try again later."
 
 
+# 9.6 User Story: View Academic Calendar
 
+## As a user, I want to view academic calendar, so that I
+can know about different scheduled academic activities.
+
+## Confirmation:
+
+## **Success:**
+
+### Show academic calendar in generalized view mode.
+
+### Show academic calendar according to a specific department.
+
+### Show Academic calendar month wise
+
+### Show Academic calendar week wise
+
+### Show all vacations (considering different time range)
+
+### Show all academic activities (considering different time range)
+
+
+## **Failure:**
+
+### 1.Failure to show academic calendar in generalized view mode
+- **Message**: "Unable to load the academic calendar. Please refresh or try
+again later."
+
+### 2.Failure to show department specific academic calendar
+- **Message**: "The academic calendar for the selected department couldn’t
+be displayed. Please try again later"
+
+### 3.Failure to show Academic calendar month wise
+- **Message**: "No data available for the selected month. Please check
+another month or try again later."
+
+### 4.Failure to show Academic calendar week wise
+- **Message**: "Unable to retrieve the weekly academic calendar. Please try
+again later."
+
+### 5.Failure to show all vacations (considering different time range)
+- **Message**: "Unable to load vacation data for the selected time range.
+Please adjust the range or try again later"
+
+### 6.Failure to show all academic activities (considering different
+time range)
+- **Message**: "No academic activities found for the selected time range.
+Please refine your search or try again later."
+
+---
+
+# 9.7 User Story: View Class Routine
+
+## As a user, I want to view class routine, so that I can get
+class schedule.
+
+## Confirmation:
+
+## **Success:**
+
+### Show class routine in normal modes
+
+### Show class routine for a specific date
+
+### Show class routine according to date range
+
+### Show class routine for a time range
+
+### Show class routine batch wise
+
+### Show class routine teacher wise
+
+### Show class routine course wise
+
+### Show class routine only for lab courses of a particular batch
+
+### Show class routine only for theory courses of a particular batch
+
+
+## **Failure:**
+
+### 1.Failure to show class routine in normal modes
+- **Message**: "Unable to load the class routine. Please refresh or try again later."
+
+### 2.Failure to show class routine for a specific date
+- **Message**: "The class routine for the selected date couldn’t be displayed. Please try again later."
+
+### 3.Failure to Show class routine according to date range
+- **Message**: "No class routine available for the selected date range. Please adjust the range or try again later"
+
+### 4. Failure to show class routine for a time range
+- **Message**: "Unable to retrieve the class routine for the selected time
+range. Please try again later."
+
+### 5.Failure to show class routine batch wise
+- **Message**: "The class routine for the selected batch couldn’t be displayed. Please try again later."
+
+### 6.Failure to show class routine teacher wise
+- **Message**: "Unable to load the class routine for the selected teacher. Please try again later"
+
+### 7.Failure to show class routine course wise
+- **Message**: "No class routine available for the selected course. Please try again later."
+
+### 8.Failure to show class routine only for lab courses of a particular
+batch
+- **Message**: "Unable to load the lab course routine for the selected batch. Please try again later."
+
+### 9.Failure to show class routine only for theory courses of a particular
+batch
+- **Message**: "Unable to load the theory course routine for the
+selected batch. Please try again later."
+
+
+
+---
