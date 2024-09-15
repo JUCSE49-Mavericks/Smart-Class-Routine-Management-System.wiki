@@ -602,96 +602,91 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ## 9.4 User Story: Generate Routine
 
-### As a superuser, I want to generate a routine for a department so that the department’s classes can be scheduled efficiently, accounting for teacher preferences, available time slots, and room availability.
+**As a superuser, I want to generate a routine for a department so that the department’s classes can be scheduled efficiently, accounting for teacher preferences, available time slots, and room availability.**
 
 ### Confirmation:
 
-### **Success:**
+**Success -**
 
-### 1.Selecting a Department:
-- The user selects a department from a dropdown menu listing all available departments.
+1. **Selecting a Department:**
+   The user selects a department from a dropdown menu listing all available departments.
 
-### 2.Defining the Number of Slots:
-- The user inputs the number of daily class slots (e.g., 4 or 5) for the selected department.
+2. **Defining the Number of Slots:**
+   - The user inputs the number of daily class slots (e.g., 4 or 5) for the selected department.
 
-### 3.Defining Slot Duration:
-- The user selects the duration of each class slot for that department from a number of available options.
+3. **Defining Slot Duration:**
+   - The user selects the duration of each class slot for that department from a number of available options.
 
-### 4.Selecting Start and End Time of the Day:
-- The user specifies the start and end times for the class day of that department (e.g., 9 AM to 5 PM).
+4. **Selecting Start and End Time of the Day:**
+   - The user specifies the start and end times for the class day of that department (e.g., 9 AM to 5 PM).
 
-### 5.Defining the Duration and Time of Lunch Break:
-- The user selects the duration and the specific time when the lunch break will occur, based on the already defined class slots and duration.
+5. **Defining the Duration and Time of Lunch Break:**
+   - The user selects the duration and the specific time when the lunch break will occur, based on the already defined class slots and duration.
 
-### 6.Specifying the Class Counts per Week:
-- From a list of all courses in the department, the user specifies how many classes each course will have per week (e.g., theory classes twice a week, lab classes once a week).
+6. **Specifying the Class Counts per Week:**
+   - From a list of all courses in the department, the user specifies how many classes each course will have per week (e.g., theory classes twice a week, lab classes once a week).
 
-### 7.Defining the Duration of Specific Classes:
-- The user will have the option to specify the duration of each course.
-- If any course requires more than one class slot (e.g., a lab class that takes up two theory slots), the user specifies the number of regular slots required for that course.
+7. **Defining the Duration of Specific Classes:**
+   - The user will have the option to specify the duration of each course.
+   - If any course requires more than one class slot (e.g., a lab class that takes up two theory slots), the user specifies the number of regular slots required for that course.
 
-### 8.Selecting Number of ‘Regular Classrooms’ Available in the Department:
-- The user selects the number of regular classrooms available in the department.
+8. **Selecting Number of ‘Regular Classrooms’ Available in the Department:**
+   - The user selects the number of regular classrooms available in the department.
 
-### 9.Selecting Specialized Classroom Categories and Keeping their Counts:
-- The user selects the category of specialized classrooms available in the department (e.g., ‘Circuit Lab’, ‘Computer Lab’).
-  - For each category, an option appears for selecting the name of that category and specifying the number of rooms available in the department for that category.
-  - *(i.e., In Dept. of CSE, Jahangirnagar University, there are 2 categories of dedicated rooms: Computer Lab (3 rooms), Circuit Lab (1 room))*
+9. **Selecting Specialized Classroom Categories and Keeping their Counts:**
+   - The user selects the category of specialized classrooms available in the department (e.g., ‘Circuit Lab’, ‘Computer Lab’).
+     - For each category, an option appears for selecting the name of that category and specifying the number of rooms available in the department for that category.
+     - *(e.g., In Dept. of CSE, Jahangirnagar University, there are 2 categories of dedicated rooms: Computer Lab (3 rooms), Circuit Lab (1 room))*
 
-### 10.Specifying Courses according to Dedicated Rooms:
-- The user specifies the type of room needed for each course by choosing between ‘regular’ and ‘specialized’ rooms.
-  - Specialized rooms are further classified (e.g., circuit labs for circuit classes, computer labs for programming or networking courses) according to the available specialized rooms in that department.
+10. **Specifying Courses according to Dedicated Rooms:**
+    - The user specifies the type of room needed for each course by choosing between ‘regular’ and ‘specialized’ rooms.
+      - Specialized rooms are further classified (e.g., circuit labs for circuit classes, computer labs for programming or networking courses) according to the available specialized rooms in that department.
 
-### 11.Viewing and Selecting Teacher Preferences:
-- The system displays a list of all teachers in the selected department.
-- The user also selects the preferred time slots for each teacher.
-  - The system dynamically offers time slot options based on the previously defined number of slots, class durations, and start/end times.
+11. **Viewing and Selecting Teacher Preferences:**
+    - The system displays a list of all teachers in the selected department.
+    - The user selects the preferred time slots for each teacher.
+      - The system dynamically offers time slot options based on the previously defined number of slots, class durations, and start/end times.
 
-### 12.Generating the Routine:
-- The user clicks "Generate Routine." The system processes all the inputs, creates the class schedule, and displays it for review.
+12. **Generating the Routine:**
+    - The user clicks "Generate Routine." The system processes all the inputs, creates the class schedule, and displays it for review.
 
+**Failure -**
 
+1. **Department Selection Failure:**
+   - Message: "Department selection failed. Please try again."
 
+2. **Number of Slots Not Defined:**
+   - Message: "Number of class slots is missing. Please define the number of slots to proceed."
 
-### **Failure:**
+3. **Slot Duration and Break Time Not Defined:**
+   - Message: "Class duration or break time not specified. Please provide the duration for each slot and the break time."
 
-### 1.Department Selection Failure:
-- **Message**: "Department selection failed. Please try again."
+4. **Start and End Time Not Specified:**
+   - Message: "Start and end times of the day are missing. Please set the working hours to proceed."
 
-### 2.Number of Slots Not Defined:
-- **Message**: "Number of class slots is missing. Please define the number of slots to proceed."
+5. **Lunch Break Not Scheduled:**
+   - Message: "Lunch break time not provided. Please specify when the break will occur."
 
-### 3.Slot Duration and Break Time Not Defined:
-- **Message**: "Class duration or break time not specified. Please provide the duration for each slot and the break time."
+6. **Class Count Not Specified for Courses:**
+   - Message: "Class count per week is not specified for one or more courses. Please review and provide the necessary input."
 
-### 4.Start and End Time Not Specified:
-- **Message**: "Start and end times of the day are missing. Please set the working hours to proceed."
+7. **Class Duration for Specific Courses Not Defined:**
+   - Message: "Combined slot duration for a specific course is not provided. Please select how many slots the class will take."
 
-##3 5.Lunch Break Not Scheduled:
-- **Message**: "Lunch break time not provided. Please specify when the break will occur."
+8. **Regular Classroom Count Not Selected:**
+   - Message: "Number of regular classrooms available in the department is not selected."
 
-### 6.Class Count Not Specified for Courses:
-- **Message**: "Class count per week is not specified for one or more courses. Please review and provide the necessary input."
+9. **Specialized Classroom Category Not Selected:**
+   - Message: "Category of specialized classroom not selected. Please select the type and number of specialized rooms."
 
-### 7.Class Duration for Specific Courses Not Defined:
-- **Message**: "Combined slot duration for a specific course is not provided. Please select how many slots the class will take."
+10. **Room Type Not Specified for Courses:**
+    - Message: "Room type for one or more courses is missing. Please specify if the course requires a regular or specialized room."
 
-### 8.Regular Classroom Count Not Selected:
-- **Message**: "Number of regular classrooms available in the department is not selected."
+11. **Teacher Preferences Not Recorded:**
+    - Message: "Teacher preferences for time slots or days are incomplete. Please select preferred times and days for each teacher."
 
-### 9.Specialized Classroom Category Not Selected:
-- **Message**: "Category of specialized classroom not selected. Please select the type and number of specialized rooms."
-
-### 10.Room Type Not Specified for Courses:
-- **Message**: "Room type for one or more courses is missing. Please specify if the course requires a regular or specialized room."
-
-### 11.Teacher Preferences Not Recorded:
-- **Message**: "Teacher preferences for time slots or days are incomplete. Please select preferred times and days for each teacher."
-
-### 12.Routine Generation Failure:
-- **Message**: "Failed to generate the routine due to incomplete or conflicting inputs. Please review the inputs and try again."
-
----
+12. **Routine Generation Failure:**
+    - Message: "Failed to generate the routine due to incomplete or conflicting inputs. Please review the inputs and try again."---
 
 ## 9.5 User Story: Filter Syllabus (Teacher)
 
