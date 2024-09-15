@@ -385,6 +385,65 @@ The functional requirements of the project include:
 
 ---
 
+
+
+### 9.1 User Story: User Login:
+
+As a user, I want to log in to the Smart Class Routine Management System (SCRMS) so that I can access the system using my credentials.
+
+---
+
+### Confirmation:
+
+#### Success Scenarios:
+1. If the user had logged out in the last session, redirect them to the login page.
+2. If the user didn't log out in the previous session, but the session duration is over, redirect them to the login page.
+3. On the login page:
+   - Check if the user wants to remember the session and save their credentials for a limited time.
+   - If the user logs in with valid credentials, redirect them based on the user type:
+     - **SuperUser**: Redirect to the SuperUser dashboard.
+     - **Teacher**: Redirect to the Teacher dashboard.
+     - **Student**: Redirect to the Student dashboard.
+     - **Staff**: Redirect to the Staff dashboard.
+   - If the session is still active and valid, redirect them directly to the Home page based on their role.
+   - If login is from an unknown device or location:
+     1. Send a confirmation email and SMS to the user's registered email and contact number for verification.
+     2. Upon successful verification, allow access to the system.
+   - If the user forgets their password:
+     1. Send an email containing the reset password link. By clicking on the reset password link from user can go to reset password page and reset the password.
+     2. Send an OTP to the user’s registered contact number.
+     2. Send an email requiring the user to enter the OTP code.
+     3. Upon validating the OTP, allow the user to reset their password.
+     4. After resetting, update the password in the database.
+4. After login:
+   - Show a welcome message to the user based on their role (SuperUser, Teacher, Student, Staff).
+   - Redirect to the appropriate dashboard with personalized data.
+
+---
+
+#### Failure Scenarios:
+1. If the user enters invalid credentials:
+   - Show an error message indicating incorrect email or password.
+   - Allow retrying up to three times before locking the account for a limited time (e.g., 10 minutes).
+2. If the user tries to log in from an unverified device or location and verification fails:
+   - Deny access until the device/location is verified.
+   - Prompt the user to contact support if verification cannot be completed.
+3. If the user tries to log in from a suspended account:
+   - Display an error message: "Your account has been suspended. Please contact the administrator."
+   - Do not allow login attempts from suspended users.
+4. If unusual activity is detected (e.g., multiple failed login attempts or logins from multiple locations):
+   - Lock the account and send a warning email to the user.
+   - Require manual verification from the admin to unlock the account.
+5. If the user’s session has expired and they attempt to continue without re-logging:
+   - Redirect to the login page and show a message indicating session expiration.
+6. If the user doesn’t have the required role to access a specific section (e.g., a student trying to access the SuperUser dashboard):
+   - Display an error message: "You do not have permission to access this section."
+   - Redirect them to their appropriate dashboard based on role.
+
+
+
+
+
 # 9.1 User Story: Generate Routine
 
 ## As a superuser, I want to generate a routine for a department so that the department’s classes can be scheduled efficiently, accounting for teacher preferences, available time slots, and room availability.
