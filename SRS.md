@@ -625,32 +625,32 @@ The functional requirements of the project include:
 
    <br>
 
-2. **Academic Year Retrieval Error:**
+### 2. **Academic Year Retrieval Error:**
    - **Message:** "Failed to retrieve your academic year details. Please log in again or contact the administrator."
 
    <br>
 
-3. **Course Selection Failure:**
+### 3. **Course Selection Failure:**
    - **Message:** "No courses available for the selected academic year. Please verify your year or contact the administrator."
 
    <br>
 
-4. **Syllabus Portion Selection Error:**
+### 4. **Syllabus Portion Selection Error:**
    - **Message:** "You must select at least one portion of the syllabus to proceed."
 
    <br>
 
-5. **Syllabus Fetch Failure:**
+### 5. **Syllabus Fetch Failure:**
    - **Message:** "Failed to retrieve syllabus. Please check your selection and try again."
 
    <br>
 
-6. **Display Failure:**
+### 6. **Display Failure:**
    - **Message:** "Unable to display the syllabus. Please try again later."
 
    <br>
 
-7. **Download Failure:**
+### 7. **Download Failure:**
    - **Message:** "Failed to download the syllabus. Please try again later."
 
    <br>
