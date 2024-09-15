@@ -35,3 +35,15 @@ For example, to add a section on naming conventions, create a file `naming-conve
 <p align="center">
   <img src="images/coding_standard_docusaurus/2.png" alt="image 2">
 </p>
+
+Tagging with Docusaurus
+Docusaurus Markdown supports tags for better documentation organization. These tags are
+useful for indicating the types of documentation sections and making them easier to find.
+Common Tags in Docusaurus:
+● @component: Indicates a React component.
+● @param: Describes the input to a function.
+● @returns: Describes the return type of a function.
+Example:
+<p align="center">
+  <img src="images/coding_standard_docusaurus/3.png" alt="image 3">
+</p>
