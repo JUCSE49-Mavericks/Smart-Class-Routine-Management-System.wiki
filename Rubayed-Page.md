@@ -8,7 +8,7 @@
 
 ## About Me
 
-Hello! I'm **Rubayed All Islam**, a passionate software developer and contributor. I have experience working on various software projects involving **web development**, **backend systems**, and **database management**. I am always keen to learn and contribute to innovative solutions in the world of technology.
+Hello! I'm **Rubayed All Islam**, a passionate software developer, Competitive Programmer, Machine Learning-Artificial Intelligence enthusiast and contributor. I have experience working on various software projects involving **web development**, **backend systems**, **database management**, **microcontroller** and **android development**. I am always keen to learn and contribute to innovative solutions in the world of technology.
 
 - **Location**: Mir Mosharraf Hossain Hall, Jahangirnagar University
 - **Education**: Pursuing Undergraduate, Jahangirnagar University
