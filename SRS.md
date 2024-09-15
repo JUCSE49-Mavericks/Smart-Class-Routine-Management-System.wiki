@@ -1153,13 +1153,13 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 **Success -**
 
 1. ** Selecting a Course and type:**
-   The user selects a course and type of that course (Lab or theory) from a dropdown menu listing all available course.
+   -The user selects a course and type of that course (Lab or theory) from a dropdown menu listing all available course.
    -Then system check if the number of classes held for that course is below the threshold level or not.
     -Then system check if the number of classes held for that course is below the threshold level or not.
     -If the number of classes held for that course is below the threshold level then show:
-    -Message: "The course needs makeup class."
+    -**Message: **"The course needs makeup class."
     -and if not then :
-    -Message: "No need of makeup class for that course"
+    -**Message: **"No need of makeup class for that course"
 
 2. **Defining the Number of Slots:**
    - The user inputs the number of class slots (e.g., 1 or 2) for a particular day.
@@ -1185,30 +1185,30 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 **Failure -**
 
 1. **Course Name and Type Selection Failure:**
-   - Message: "Department selection failed. Please try again."
+   - **Message: **"Department selection failed. Please try again."
 
 2. **Number of Slots Not Defined:**
-   - Message: "Number of class slots is missing. Please define the number of slots to proceed."
+   - **Message:** "Number of class slots is missing. Please define the number of slots to proceed."
 
 3. **Slot Duration and Break Time Not Defined:**
-   - Message: "Class duration or break time not specified. Please provide the duration for each slot and the break time."
+   -** Message:** "Class duration or break time not specified. Please provide the duration for each slot and the break time."
 
 4. **Start and End Time Not Specified:**
-   - Message: "Start and end times of the day are missing. Please set the working hours to proceed."
+   - **Message: **"Start and end times of the day are missing. Please set the working hours to proceed."
 
 5. **Lunch Break Not Scheduled:**
-   - Message: "Lunch break time not provided. Please specify when the break will occur."
+   - **Message:** "Lunch break time not provided. Please specify when the break will occur."
 
 6. **Specialized Classroom Category Not Selected:**
-   - Message: "Category of specialized classroom not selected. Please select the type and number of specialized room"
+   - **Message:** "Category of specialized classroom not selected. Please select the type and number of specialized room"
 
 7. **Room Type Not Specified for Courses:**
-    - Message: "Room type for one or more courses is missing. Please specify if the course requires a regular or specialized room."
+    - **Message: **"Room type for one or more courses is missing. Please specify if the course requires a regular or specialized room."
 
 8. **Teacher Preferences Not Recorded:**
-    - Message: "Teacher preferences for time slots or days are incomplete. Please select preferred times and days for each teacher."
+    - **Message:** "Teacher preferences for time slots or days are incomplete. Please select preferred times and days for each teacher."
 9. **Routine Generation Failure:**
-    -Message:  "Failed to generate the routine due to incomplete or conflicting inputs. Please review the inputs and try again."
+    -**Message:**  "Failed to generate the routine due to incomplete or conflicting inputs. Please review the inputs and try again."
 
 ---
 
@@ -1221,7 +1221,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 **Success -**
 
 1. ** Selecting a valid file format:**
-   User selects a valid CSV or XML file that contains accurate syntax and complete data for users.
+   -User selects a valid CSV or XML file that contains accurate syntax and complete data for users.
     -Student: (e.g.,Id, first name, last name, email, department, session, registration number).
     -Teacher:(e.g.,Id, Name, Abvr, Designation, Department, phone, email).
     -There are lots of file type for the department , room , staff course etc.
@@ -1239,9 +1239,9 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 **Failure -**
 
 1. **Not selecting correct file format:**
-   - Message: "Error in file uploading."
+   - **Message:** "Error in file uploading."
 
 2. **Syntax of the file not correct:**
-   - Message: "Error in file uploading."
+   - **Message:** "Error in file uploading."
 
 ---
