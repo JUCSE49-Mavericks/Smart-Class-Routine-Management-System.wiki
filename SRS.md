@@ -1329,7 +1329,7 @@ I want to view a personalized dashboard so that I can easily access the informat
      **Staff:**
      - Accesses schedules of classes they are assigned to support (e.g., room availability, setup requirements).
      - Receives notifications about room changes, canceled classes, or rescheduled sessions.
-     -Can view their profile.
+     - Can view their profile.
    
      **Superuser:**
      - Sees an overview of department-wide schedules.
