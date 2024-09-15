@@ -157,3 +157,24 @@ After running the `npm start` command, open the browser and go to http://localho
 <p align="center">
   <img src="images/coding_standard_docusaurus/12.png" alt="image 12">
 </p>
+
+- The above Markdown text will render as:
+<p align="center">
+  <img src="images/coding_standard_docusaurus/13.png" alt="image 13">
+</p>
+
+# Summary of Tools
+
+- **Node.js**: JavaScript runtime environment that Docusaurus is built on.
+- **npm**: Node package manager used to install Docusaurus and its dependencies.
+- **Bash**: Command-line tool to execute Docusaurus setup commands.
+- **JavaScript**: Programming language for building and customizing Docusaurus.
+- **Markdown**: Used to write the documentation content in Docusaurus.
+
+## Reference Resource:
+
+1. [https://docusaurus.io/docs](https://docusaurus.io/docs)
+2. [https://docusaurus.io/docs/category/getting-started](https://docusaurus.io/docs/category/getting-started)
+3. [https://docusaurus.io/blog/tags](https://docusaurus.io/blog/tags)
+4. [https://docusaurus.io/docs/versioning](https://docusaurus.io/docs/versioning)
+
