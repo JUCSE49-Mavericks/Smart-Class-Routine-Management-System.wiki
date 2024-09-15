@@ -825,17 +825,17 @@ The functional requirements of the project include:
 
 ## **Success:**
 
-###1. Show academic calendar in generalized view mode.
+### 1. Show academic calendar in generalized view mode.
 
-###2. Show academic calendar according to a specific department.
+### 2. Show academic calendar according to a specific department.
 
-###3. Show Academic calendar month wise
+### 3. Show Academic calendar month wise
 
-###4. Show Academic calendar week wise
+### 4. Show Academic calendar week wise
 
-###5. Show all vacations (considering different time range)
+### 5. Show all vacations (considering different time range)
 
-###6. Show all academic activities (considering different time range)
+### 6. Show all academic activities (considering different time range)
 
 
 ## **Failure:**
@@ -868,23 +868,23 @@ The functional requirements of the project include:
 
 ## **Success:**
 
-###1. Show class routine in normal modes
+### 1. Show class routine in normal modes
 
-###2. Show class routine for a specific date
+### 2. Show class routine for a specific date
 
-###3. Show class routine according to date range
+### 3. Show class routine according to date range
 
-###4. Show class routine for a time range
+### 4. Show class routine for a time range
 
-###5. Show class routine batch wise
+### 5. Show class routine batch wise
 
-###6. Show class routine teacher wise
+### 6. Show class routine teacher wise
 
-###7. Show class routine course wise
+### 7. Show class routine course wise
 
-###8. Show class routine only for lab courses of a particular batch
+### 8. Show class routine only for lab courses of a particular batch
 
-###9. Show class routine only for theory courses of a particular batch
+### 9. Show class routine only for theory courses of a particular batch
 
 
 ## **Failure:**
