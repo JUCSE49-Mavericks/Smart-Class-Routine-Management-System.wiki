@@ -17,7 +17,7 @@
 - Allocate some members to research and decide on 'Architectural Pattern'.
 
 
-<img src="images/Meeting_Agenda.png" alt="smart class routine management system">
+<img src="images/Meeting_Agenda2.png" alt="smart class routine management system">
 
                                          
 
