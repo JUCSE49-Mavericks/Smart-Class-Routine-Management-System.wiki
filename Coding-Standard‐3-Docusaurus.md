@@ -19,4 +19,19 @@ To install Docusaurus, run:
 <p align="center">
   <img src="images/coding_standard_docusaurus/1.png" alt="image 1">
 </p>
+This will create the default Docusaurus site structure.
 
+## Adding Documentation
+
+To add documentation about coding standards, create Markdown files in the `docs/` directory.
+
+Each coding standard should have its own section:
+- Naming Conventions
+- Code Formatting
+- Best Practices
+- Error Handling
+
+For example, to add a section on naming conventions, create a file `naming-conventions.md`:
+<p align="center">
+  <img src="images/coding_standard_docusaurus/2.png" alt="image 2">
+</p>
