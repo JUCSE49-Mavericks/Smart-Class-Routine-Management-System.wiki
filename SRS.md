@@ -177,7 +177,9 @@ In this academic scheduling system, user classes are designed to meet the specif
 - **Assist Users:** Staff provide support to teachers, students, and superusers, addressing any issues or queries related to the scheduling system.
 - **Monitor System Operations:** Staff help monitor system performance and ensure that all features are functioning correctly.
 
----
+
+ ---
+
 
 ### 2.2 User Needs
 
