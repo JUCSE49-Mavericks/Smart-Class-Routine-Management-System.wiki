@@ -198,7 +198,7 @@ The Class Routine Management System serves distinct user classes, each with spec
 2.2.5. **System Admins:**
    - **Needs:** Upload teacher, student, department, session, and exam year information. Upload syllabus. Generate class routine and integrate it with the university's academic calendar to generate class schedules for one semester. Update all system information.
 
-
+---
 
 
 ## 3 Operating Environment
@@ -331,9 +331,7 @@ The functional requirements of the project include:
 
 7.14. **Update Class Representative Information:** This system allows the administrator to modify the details of the class representative such as name, contact information, and assigned batch. This feature should ensure that any changes are saved and reflected accurately in the system.
 
-
 ---
-
 
 ## 10.1 User Story: Generate Routine
 
