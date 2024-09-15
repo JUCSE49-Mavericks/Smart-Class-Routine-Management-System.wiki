@@ -1221,10 +1221,10 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 1. **Selecting a valid file format:**
    - User selects a valid CSV or XML file that contains accurate syntax and complete data for users.
-    - Student: (e.g.,Id, first name, last name, email, department, session, registration number).
-    - Teacher:(e.g.,Id, Name, Abvr, Designation, Department, phone, email).
-    - There are lots of file type for the department , room , staff course etc.
-    
+     - Student: (e.g.,Id, first name, last name, email, department, session, registration number).
+     - Teacher:(e.g.,Id, Name, Abriviation, Designation, Department, phone, email).
+     - There are lots of file type for the department , room , staff course etc.
+     
 2. **Catagorize uploding file format in respect of user account and syllabus:**
    - For storing the information of all user account and course, department, room etc. accepted file format is CSV.
    - For Viewing Syllabus the file format should be XML format.
