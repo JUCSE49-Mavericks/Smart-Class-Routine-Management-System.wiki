@@ -1,10 +1,9 @@
-
 ---
 
 # Welcome to Rubayed's Portfolio
 
 <p align="center">
-  <img src="images/Rubayed.jpg" alt="Rubayed Image" width="200px">
+  <img src="images/Rubayed.jpg" alt="Rubayed Image" width="200px" style="border-radius: 50%; box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1); border: 2px solid #0077B5;">
 </p>
 
 ## About Me
