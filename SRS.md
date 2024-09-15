@@ -654,3 +654,167 @@ The functional requirements of the project include:
    - **Message:** "Failed to download the syllabus. Please try again later."
 
    <br>
+
+
+
+
+---
+
+# 9.4 User Story: Update Class Representative Information (Administrator)
+
+**As a administrator, I want to update the class representative (CR) information for particular batches so that students and teachers can easily contact their CRs for updates or assistance.**
+
+## **Confirmation:**
+
+## **Success -**
+
+### 1. **Redirecting to the CR Update Interface:**
+   - Upon logging in, the administrator can access the "Update Class Representative Information" option from the navigation bar.
+
+   <br>
+
+### 2. **Course and Current CR Retrieval:**
+   - The system automatically retrieves the list of batches(courses) assigned to the teacher based on their login.
+   - It also displays the current class representative's information for each course (e.g., name, contact number, email).
+
+   <br>
+
+### 3. **Selecting a Batch:**
+   - The administrator selects the batch for which they want to update the class representative details from a list of their assigned batches.
+
+   <br>
+
+### 4. **Updating CR Information:**
+   - The administrator is presented with fields to update or input the following information about the new class representative:
+     - Name
+     - Contact Number
+     - Email Address
+     - Student ID
+     - Any additional notes (optional)
+
+   <br>
+
+### 5. **Submitting the Updates:**
+   - After filling in the updated information, the administrator clicks the "Submit" button to save the changes.
+   - The system updates the class representative information for the selected course.
+
+   <br>
+
+### 6. **Confirmation of Success:**
+   - A message confirming successful update appears: "Class Representative details have been successfully updated."
+
+   <br>
+
+### 7. **Notification to Class:**
+   - The system optionally sends a notification or email to the entire class with the updated class representative information.
+
+   <br>
+
+## **Failure -**
+
+### 1. **Redirect Failure:**
+   - **Message:** "Unable to access the Class Representative Update interface. Please try again later."
+
+   <br>
+
+### 2. **Course Retrieval Error:**
+   - **Message:** "Failed to retrieve your courses. Please log in again or contact the administrator."
+
+   <br>
+
+### 3. **CR Selection Failure:**
+   - **Message:** "Unable to retrieve the current Class Representative information. Please try again later."
+
+   <br>
+
+### 4. **Incomplete Information Error:**
+   - **Message:** "All fields must be filled out to update the Class Representative information."
+
+   <br>
+
+### 5. **Update Failure:**
+   - **Message:** "Failed to update Class Representative details. Please check your input and try again."
+
+   <br>
+
+### 6. **Notification Failure:**
+   - **Message:** "Failed to send notification to the class. Please contact the administrator."
+
+   <br>
+
+
+
+
+
+---
+
+# 9.5 User Story: View Class Representative Information (Student)
+
+**As a student, I want to view the contact details of the class representative for my courses so that I can easily reach out to them for assistance and updates.**
+
+## **Confirmation:**
+
+## **Success -**
+
+### 1. **Redirecting to the CR View Interface:**
+   - Upon logging in, the student can access the "View Class Representative Information" option from the navigation bar.
+
+   <br>
+
+### 2. **Course and CR Information Retrieval:**
+   - The system automatically retrieves the list of courses the student is enrolled in, based on their login information.
+   - For each course, the class representative's details (name, contact number, email) are displayed.
+
+   <br>
+
+### 3. **Selecting a Course:**
+   - The student selects a specific course from the list to view the detailed class representative information for that course.
+
+   <br>
+
+### 4. **Displaying CR Information:**
+   - After selecting a course, the class representative’s information for that course is displayed, including:
+     - Name
+     - Contact Number
+     - Email Address
+     - Office Hours or Availability (if applicable)
+
+   <br>
+
+### 5. **Option to Download CR Information:**
+   - The student is given the option to download the class representative’s contact details in PDF or CSV format for easy reference.
+
+   <br>
+
+### 6. **Confirmation of Success:**
+   - A confirmation message appears: "Class Representative information displayed successfully."
+
+   <br>
+
+## **Failure -**
+
+### 1. **Redirect Failure:**
+   - **Message:** "Unable to access the Class Representative Information interface. Please try again later."
+
+   <br>
+
+### 2. **Course Retrieval Error:**
+   - **Message:** "Failed to retrieve your courses. Please log in again or contact the administrator."
+
+   <br>
+
+### 3. **CR Information Retrieval Failure:**
+   - **Message:** "Failed to retrieve Class Representative information for the selected course. Please try again later."
+
+   <br>
+
+### 4. **Display Failure:**
+   - **Message:** "Unable to display the Class Representative information. Please try again later."
+
+   <br>
+
+### 5. **Download Failure:**
+   - **Message:** "Failed to download the Class Representative details. Please try again later."
+
+
+
