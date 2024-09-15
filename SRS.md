@@ -387,7 +387,7 @@ The functional requirements of the project include:
 
 
 
-### 9.1 User Story: User Login:
+## 9.1 User Story: User Login:
 
 As a user, I want to log in to the Smart Class Routine Management System (SCRMS) so that I can access the system using my credentials.
 
@@ -442,7 +442,103 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 
 
+## 9.2 User Story: Forget Password:
 
+**As a user, I want to reset my password if I forget it, so that I can regain access to the system. I should have the option to choose how I want to reset my password: via email reset link or OTP sent to email or phone.**
+
+**Confirmation:**
+
+**Success -**
+
+1. **Accessing the Forget Password Page:**
+   The user clicks on the "Forget Password?" button from the login page, which redirects them to a page where they can choose the method for resetting their password.
+
+2. **Choosing Reset Method:**
+   - **Reset via Email Link:**
+     - The user selects the option to receive a reset password link via email.
+     - The user enters their registered email address and clicks "Send Reset Password Link."
+     - If the email is valid, the system sends a password reset email with a unique, time-sensitive link.
+     - If the email is invalid, the user sees: "The email is invalid or unrecognized email ID."
+
+   - **Reset via OTP:**
+     - The user selects the option to receive an OTP via email or phone.
+     - The user enters their registered email address or phone number and clicks "Send OTP."
+     - If the email/phone is valid, the system sends an OTP to the specified contact method.
+     - If the email/phone is invalid, the user sees: "The email or phone number is invalid or unrecognized."
+
+3. **Using Reset Link:**
+   - Upon receiving the reset link email, the user clicks the link, which redirects them to the reset password page.
+   - The user enters and confirms the new password.
+   - If the passwords match, the system updates the password and displays: "Your password has been successfully reset."
+   - The user is then redirected to the login page.
+   - If the passwords do not match, the user sees: "Passwords do not match. Please try again."
+
+4. **Using OTP:**
+   - The user receives an OTP and enters it on the reset password page.
+   - If the OTP is valid and not expired, the user is allowed to enter and confirm the new password.
+   - If the OTP is invalid or expired, the user sees: "Invalid or expired OTP. Please request a new OTP."
+
+5. **Password Update:**
+   - After successfully resetting the password via email link or OTP, the user is redirected to the login page.
+   - The user logs in with the new password and gains access to the system.
+
+**Failure -**
+
+1. **Invalid Email or Phone Entry:**
+   - Message: "The email or phone number is invalid or unrecognized."
+
+2. **Expired Reset Link:**
+   - Message: "The reset link has expired. Please request a new password reset link."
+
+3. **Mismatched Passwords:**
+   - Message: "Passwords do not match. Please try again."
+
+4. **Attempt to Use an Expired OTP:**
+   - Message: "The OTP has expired. Please request a new OTP."
+
+5. **Invalid OTP:**
+   - Message: "Invalid OTP. Please try again."
+
+6. **Unsuccessful Password Save:**
+   - Message: "Failed to save your new password. Please try again."
+
+7. **Reset Link Already Used:**
+   - Message: "This reset link has already been used. Please request a new link."
+
+8. **Multiple Failed Attempts:**
+   - Message: "You have reached the maximum number of attempts. Please try again later or contact support."
+
+9. **Forgot Password Without Valid Contact:**
+   - Message: "Your email or phone number is not registered. Please check and try again."
+
+### **SuperUser Password Reset:**
+
+**As a SuperUser, I want to reset the password for any user account (Teacher, Student, Staff) directly, so that I can manage user accounts effectively.**
+
+**Success -**
+
+1. **Accessing User Management:**
+   - The SuperUser navigates to the user management interface and selects the user account (Teacher, Student, Staff) for which they want to reset the password.
+
+2. **Resetting Password:**
+   - The SuperUser chooses to reset the password for the selected user.
+   - The system provides an option to generate a new temporary password or reset via email/OTP.
+   - The SuperUser can update the password directly or initiate a password reset process.
+   - A confirmation message is displayed: "Password has been successfully reset for the selected user."
+
+**Failure -**
+
+1. **Invalid User Account:**
+   - Message: "The selected user account is invalid or does not exist."
+
+2. **Unsuccessful Password Update:**
+   - Message: "Failed to reset the password. Please try again."
+
+3. **Reset Process Failure:**
+   - Message: "The password reset process failed. Please ensure all details are correct and try again."
+
+4. **Access Denied:**
+   - Message: "You do not have permission to reset the password for this user account."
 
 # 9.1 User Story: Generate Routine
 
