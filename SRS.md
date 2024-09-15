@@ -1034,13 +1034,13 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
    <br>
 
 ### 2. **Batch and CR Information Retrieval:**
-   - The system automatically retrieves the list of courses the student is enrolled in, based on their login information.
-   - For each course, the class representative's details (name, contact number, email) are displayed.
+   - The system automatically retrieves the list of batches and courses the student is enrolled in, based on their login information.
+   - For each batch, the class representative's details (name, contact number, email) are displayed.
 
    <br>
 
-### 3. **Selecting a Course:**
-   - The student selects a specific course from the list to view the detailed class representative information for that course.
+### 3. **Selecting a Batch:**
+   - The student selects a specific batch from the list to view the detailed class representative information for that batch.
 
    <br>
 
@@ -1071,7 +1071,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
    <br>
 
 ### 2. **Course Retrieval Error:**
-   - **Message:** "Failed to retrieve your courses. Please log in again or contact the administrator."
+   - **Message:** "Failed to retrieve your batch/course. Please log in again or contact the administrator."
 
    <br>
 
