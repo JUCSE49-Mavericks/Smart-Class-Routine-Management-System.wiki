@@ -133,10 +133,7 @@ The Class Routine Management System is a comprehensive software solution designe
 9. Generate class routines for each semester using an algorithm, integrating the university's academic calendar.
 10. Allow exam committee representatives to monitor class progress, approve cancellations, and rescheduling requests for their sessions.
 
-
-
 ---
-
 
 ## 2 OVERALL DESCRIPTION
 
