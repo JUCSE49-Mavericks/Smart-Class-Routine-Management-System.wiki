@@ -1244,3 +1244,55 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
    - **Message:** "Error in file uploading."
 
 ---
+
+## User Story: Approve Rescheduling Class (Administrator)
+
+**As an administrator,** I want to approve or reject class rescheduling requests so that I can manage the class schedule efficiently, and if a scheduling conflict arises, the system automatically proposes an alternative time.
+
+### **Confirmation:**
+
+ **Success -**
+
+1. **Accessing Rescheduling Requests:**
+   - Upon logging in, the administrator can access the rescheduling requests from the navigation menu under "Class Rescheduling."
+
+2. **Viewing Pending Requests:**
+   - The system displays a list of pending rescheduling requests. Each request includes details such as the original class time, requested new time, reason for rescheduling, and the affected class or course.
+
+3. **Reviewing Request Details:**
+   - The administrator can click on a specific request to view detailed information, including the current schedule and reason for rescheduling.
+
+4. **Automatic Schedule Adjustment:**
+   - If the requested new time conflicts with other classes, teacher availability, or room allocation, the system automatically generates a conflict-free alternative time and updates the rescheduling request with this new time.
+
+5. **Evaluating and Approving/Rejecting Requests:**
+   - The administrator reviews the automatically adjusted time proposed by the system. The administrator then decides to approve or reject the request by clicking the "Approve" or "Reject" button.
+
+6. **Notification of Decision:**
+   - Once a decision is made, the system automatically notifies the requester (e.g., the teacher or student) of the approval or rejection of their rescheduling request, including the automatically adjusted class time if applicable.
+
+7. **Updating the Class Schedule:**
+   - If approved, the class schedule is updated with the new time. The updated schedule is reflected in the system, and the changes are communicated to all relevant parties (e.g., students, teachers).
+
+ **Failure -**
+
+1. **Access Failure:**
+   - **Message:** "Unable to access rescheduling requests. Please try again later."
+
+2. **Request Retrieval Error:**
+   - **Message:** "Failed to retrieve pending rescheduling requests. Please log in again or contact the system administrator."
+
+3. **Request Detail Display Issue:**
+   - **Message:** "Unable to display the details of the rescheduling request. Please try again later."
+
+4. **Automatic Schedule Generation Error:**
+   - **Message:** "Failed to generate an alternative class time. Please try again later."
+
+5. **Approval/Reject Failure:**
+   - **Message:** "Unable to process the approval or rejection of the request. Please try again later."
+
+6. **Notification Failure:**
+   - **Message:** "Failed to notify the requester of the decision. Please check the notification system and try again."
+
+7. **Schedule Update Failure:**
+   - **Message:** "Unable to update the class schedule with the new time. Please contact the system administrator."
