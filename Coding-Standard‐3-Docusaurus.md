@@ -16,5 +16,7 @@ Docusaurus helps to build static websites quickly and efficiently by following t
 1. Installation and Setup
 
 To install Docusaurus, run:
-
+<p align="center">
+  <img src="images/coding_standard_docusaurus/1.png" alt="image 1">
+</p>
 
