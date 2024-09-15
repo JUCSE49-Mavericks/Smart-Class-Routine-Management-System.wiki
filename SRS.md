@@ -101,36 +101,6 @@ Savar, Dhaka, Bangladesh
 
 ---
 
-## Constraints
-
-### Technical Constraints
-- **System Scalability:** The system must support up to 500 simultaneous active users during peak usage times.
-
-### Performance Constraints
-- **Routine Generation:** Routines should be generated within 2 seconds after uploading relevant files.
-- **Interface Load Time:** The interface should load within 2-3 seconds, especially for data-heavy screens like schedule views and syllabus files.
-
-### Time Constraints
-- **Real-Time Updates:** Schedule changes must be reflected within 2-3 seconds of modification.
-- **Development Phases:**
-  - **Feature Implementation Deadlines:** Core features (routine generation, file uploads, and academic data management) should be completed within 2-3 months.
-  - **Testing and Deployment:** A 3-5 week testing window is required to ensure routines are generated correctly without conflicts.
-
-### Budget Constraints
-- **Resource Allocation:** Budget allocated for development (Node.js, SQL, ReactJS proficiency, database optimization), cloud hosting, and ongoing maintenance.
-
-### Regulatory and Compliance Constraints
-- **Data Privacy Regulations:** The system must comply with data protection laws to securely handle personal information.
-- **Security Standards:** Adherence to security standards to protect against breaches and unauthorized access.
-
-### Resource Constraints
-- **Server Capacity:** The system requires servers with at least 8 GB RAM (for system administrators) to efficiently handle routine generation algorithms and multiple concurrent database transactions.
-
-### User Experience Constraints
-- **Training and Onboarding:** A minimum of 5 hours of training per user role (Super User, Teacher) is required for effective system use.
-
-
-
 
 # 4.Constraints
 
