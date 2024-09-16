@@ -6,7 +6,9 @@ Akila Nipo
 
 ## `JSDoc Documentation`
 
-![check](images/JSDoc/JSDoc_logo2.png)
+<p align="center">
+  <img src="images/JSDoc/JSDoc_logo2.png" alt="check">
+</p>
 
 ---
 ## `Introduction`
@@ -22,19 +24,28 @@ JSDoc comments are written above functions, methods, classes, or any other code 
 
      JSDoc allows you to document functions, including their parameters, return types, and a description of what the function does. Here's an example:
 
-     ![check](images/JSDoc/sum.png)
+     
+   <p align="center">
+      <img src="images/JSDoc/sum.png" alt="check">
+   </p>
 
 - **`React Hooks`**
 
      We can document our hooks so that other developers can get more information regarding the returns in our hooks.
      
-     ![check](images/JSDoc/reactHook.png)
+    
+   <p align="center">
+      <img src="images/JSDoc/reactHook.png" alt="check">
+   </p>
 
 - **`Fetch Data from an API`**
 
      The example shows how to use the fetchData function to fetch data from an `API` and handle both successful responses and errors.
+   <p align="center">
+      <img src="images/JSDoc/nodejs.png" alt="check">
+   </p>
+  
 
-     ![check](images/JSDoc/nodejs.png)
 
 ---
 
