@@ -336,7 +336,7 @@ The functional requirements of the project include:
 ### 7.2. **Personalized Dashboard**
 - The system should provide a personalized dashboard for each user (teachers, students, staff, and Superuser) upon login.
 
-### 7.3. ** Recording Teacher Time Preferences via Email Link**
+### 7.3. **Recording Teacher Time Preferences via Email Link**
 - The system should allow the superuser to send a unique email link to each teacher, enabling them to input their preferred time ranges for each working day. Upon clicking the link, teachers will be directed to a form where they can enter their time preferences for each day of the week. Once submitted, the system will save the data, allowing the superuser to view and use these preferences for scheduling classes efficiently. The system must ensure the email is sent successfully, handle expired or invalid links, and confirm the successful submission of preferences.
 
 
