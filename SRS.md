@@ -390,28 +390,67 @@ Confirmation:
 - This system allows the administrator to modify the details of the class representative such as name, contact information, and assigned batch. This feature should ensure that any changes are saved and reflected accurately in the system.
 
 ---
-# 8. Non-Functional Requirements
 
-## The non-functional requirements of the project include:
+# 8. **Non-Functional Requirements** 
 
-1. **The system should give a session of at most 7 days for one login.** After 7 days, the system should timeout to prevent unauthorized access.
+## 1. **Performance Requirements**
+   - **Response Time**: The system should respond to user actions (e.g., routine generation, class scheduling) within 2 seconds under normal conditions.
+   - **Scalability**: The system must handle up to 10,000 concurrent users without degradation in performance.
+   - **Throughput**: The system should be able to process and update class schedules and room availability for up to 1,000 classes per hour.
+   - **Batch Processing**: Bulk data uploads (CSV or XML files) for syllabus or course assignment should be processed within 5 minutes for files containing up to 10,000 records.
 
-2. **User passwords should be securely stored (using hashing algorithms) in the database** to prevent unauthorized access to user accounts.
+## 2. **Availability and Reliability**
+   - **System Uptime**: The system should be available 99.9% of the time (maximum downtime of 8.76 hours per year).
+   - **Failover Support**: In case of hardware failure, the system should automatically switch to a backup server within 1 minute.
+   - **Data Consistency**: All class schedules, teacher assignments, and room allocations should be consistent and correctly reflected across all system components without delay.
+   
+## 3. **Security Requirements**
+   - **User Authentication**: The system should support role-based authentication (teachers, students, staff, super users) using secure password storage (e.g., hashed passwords with salt).
+   - **Data Encryption**: Sensitive data, such as user credentials and personal information, must be encrypted during transmission using TLS (SSL certificates).
+   - **Access Control**: Different levels of access should be provided based on user roles (e.g., only super users can assign teachers, and only teachers can confirm or cancel classes).
+   - **Audit Logging**: All critical actions (class cancellation, routine updates, teacher assignments) should be logged for auditing purposes, with timestamps and user information.
+   
+## 4. **Usability Requirements**
+   - **User Interface**: The system should provide a clear, intuitive, and responsive UI, accessible on both desktop and mobile devices.
+   - **Mobile Compatibility**: The interface must be fully functional on mobile browsers (Chrome, Safari, Firefox, Edge) and scale appropriately for various screen sizes.
+   - **Accessibility**: The system should comply with accessibility standards (e.g., WCAG 2.1) to ensure it is usable by individuals with disabilities.
 
-3. **The time taken to generate an updated class schedule should be optimized** to reduce wait time.
+## 5. **Maintainability and Modularity**
+   - **Code Maintainability**: The system’s codebase should follow clean coding principles and be modular, ensuring easy updates and bug fixes.
+   - **Documentation**: The system should be well-documented, including API documentation, user manuals, and developer guidelines.
+   - **Versioning**: The system should use version control (e.g., Git) to track changes and updates to the codebase, supporting rollback in case of issues.
 
-4. **The time taken to grant a rescheduled class timing should not be more than 30 minutes.**
+## 6. **Scalability and Extensibility**
+   - **Horizontal Scalability**: The system must be able to handle increased load by adding more servers or cloud instances.
+   - **Modularity for New Features**: The system should be designed in a way that new features (e.g., support for new types of classes or rooms) can be added with minimal changes to the core structure.
 
-5. **Users (faculty, students, staff, and Superuser) will actively engage with the platform** and provide timely updates and feedback.
+## 7. **Data Backup and Recovery**
+   - **Automatic Backups**: Data should be backed up automatically on a daily basis to prevent data loss in the event of a failure.
+   - **Recovery Time Objective (RTO)**: In case of system failure, the system should recover and be fully functional within 2 hours.
+   - **Recovery Point Objective (RPO)**: The maximum acceptable data loss should be limited to 15 minutes.
 
-6. **The response time of the system should be less than 1 second.**
+## 8. **Interoperability**
+   - **API Support**: The system should provide RESTful APIs for integrating with other systems, such as university portals or student information systems (SIS).
+   - **Data Formats**: The system should support standard data formats (e.g., JSON, CSV, XML) for data import/export.
 
-7. **The system should be able to handle many users concurrently without significant performance degradation.**
+## 9. **Compliance Requirements**
+   - **Data Privacy**: The system must comply with data protection laws (e.g., GDPR, CCPA), ensuring that personal data is collected, stored, and processed securely.
+   - **Legal Compliance**: The system should adhere to any educational standards and regulations required by institutions or government bodies.
 
-8. **System maintenance should be performed after active hours (5am to 12am).**
+## 10. **Logging and Monitoring**
+   - **System Logs**: The system should log all critical events, including user logins, class schedule updates, and room assignments.
+   - **Monitoring**: Real-time monitoring should be in place for tracking system performance, user activity, and potential security threats.
 
+## 11. **Capacity and Storage**
+   - **Storage Requirements**: The system must be capable of storing data for multiple academic years, including historical class schedules, with no performance degradation.
+  
+
+## 12. **Disaster Recovery**
+   - **Disaster Recovery Plan**: A comprehensive disaster recovery plan should be in place to restore services within a short time frame in case of catastrophic failure (e.g., fire, flood, cyberattack).
+   - **Offsite Backups**: Regular backups should be stored in an offsite location to ensure data recovery in case of localized damage.
 
 ---
+
 # 9. User Story
 
 ## 9.1 User Story: SuperUser Registration:
