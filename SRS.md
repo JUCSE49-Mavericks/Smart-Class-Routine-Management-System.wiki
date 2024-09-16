@@ -337,8 +337,10 @@ The functional requirements of the project include:
 - The system should provide a personalized dashboard for each user (teachers, students, staff, and Superuser) upon login.
 
 ### 7.3. **Recording Teacher Time Preferences via Email Link**
-- The system should allow the superuser to send a unique email link to each teacher, enabling them to input their preferred time ranges for each working day. Upon clicking the link, teachers will be directed to a form where they can enter their time preferences for each day of the week. Once submitted, the system will save the data, allowing the superuser to view and use these preferences for scheduling classes efficiently. The system must ensure the email is sent successfully, handle expired or invalid links, and confirm the successful submission of preferences.
+- The system should allow the superuser to send a unique email link to each teacher, enabling them to input their preferred time ranges for each working day. Upon clicking the link, teachers will be directed to a form where they can enter their time preferences for each day of the week. Once submitted, the system will save the data, allowing the superuser to view and use these preferences for scheduling classes efficiently.
+- At the end of each semester, the system will prompt teachers to either follow their previously submitted time preferences or modify them. If they choose to follow the same preferences, the system will retrieve and display their previous time ranges for confirmation. If they opt to modify their preferences, they will be directed to a form to update their time ranges for each working day.
 
+Confirmation:
 
 ### 7.4. **Generating Routine**
 - The system should allow the superuser to generate a class routine for a department. This routine must take into account teacher preferences, time slots, and room availability. It should allow flexible scheduling and provide options for both theory and lab classes, considering the number of classes per week and the specific room types required.
@@ -642,7 +644,8 @@ so that I can collect their availability for scheduling classes efficiently.**
    - The teacher clicks the link in the email and is directed to a form where they can enter their preferred time ranges (e.g., 9:00 AM - 12:00 PM for Monday)..
 
 3. **Providing Time Ranges for Each Preferred  Day:**
-   - At the end of the semester, the system prompts the teacher to either confirm their previous preferences or modify them. The teacher provides or updates their preferred time ranges for each preferred day of the week (e.g., Monday: 9:00 AM - 12:00 PM, Tuesday: 1:00 PM - 3:00 PM).
+   - At the end of the semester, the system prompts the teacher to either confirm their previous preferences or modify them. 
+   - The teacher provides or updates their preferred time ranges for each preferred day of the week (e.g., Monday: 9:00 AM - 12:00 PM, Tuesday: 1:00 PM - 3:00 PM).
 
 
 4. **Submitting Preferences:**
@@ -659,6 +662,9 @@ so that I can collect their availability for scheduling classes efficiently.**
 
 2. **Link Expiration or Invalid Link:**
    - Message: "The link has expired or is invalid. Please contact the administrator for a new link."
+
+3. **Previous Preferences Not Found::**
+   - Message: ""No previous time preferences found. Please input new preferences for each day of the week before submitting"
 
 3. **Teacher Submission Incomplete:**
    - Message: ""Preferred time ranges are incomplete for one or more days. Please complete the form before submitting.."
