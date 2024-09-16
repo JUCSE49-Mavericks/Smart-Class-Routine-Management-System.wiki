@@ -1245,7 +1245,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ---
 
-## 9.15 User Story: Approve Rescheduling Class (Administrator)
+## 9.15 User Story: Approve Rescheduling Class (Exam Committee)
 
 **As an administrator,** I want to approve or reject class rescheduling requests so that I can manage the class schedule efficiently, and if a scheduling conflict arises, the system automatically proposes an alternative time.
 
