@@ -1297,12 +1297,12 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ---
 
-### 9.16 User Story: View Personalized Dashboard
+## 9.16 User Story: View Personalized Dashboard
 
 **As a teacher/student/staff/superuser,**  
 I want to view a personalized dashboard so that I can easily access the information relevant to my role, such as my daily class schedule, any updates, and notifications related to my responsibilities within the system.
 
-#### **Confirmation:**
+### **Confirmation:**
 
 **Success:**
 
