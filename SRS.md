@@ -1204,9 +1204,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 7. **Room Type Not Specified for Courses:**
     - **Message:** "Room type for one or more courses is missing. Please specify if the course requires a regular or specialized room."
 
-8. **Teacher Preferences Not Recorded:**
-    - **Message:** "Teacher preferences for time slots or days are incomplete. Please select preferred times and days for each teacher."
-9. **Routine Generation Failure:**
+8. **Routine Generation Failure:**
     - **Message:** "Failed to generate the makeup class routine due to incomplete or conflicting inputs. Please review the inputs and try again."
 
 ---
