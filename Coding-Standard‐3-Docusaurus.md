@@ -34,9 +34,16 @@ Each coding standard should have its own section:
 - Error Handling
 
 For example, to add a section on naming conventions, create a file `naming-conventions.md`:
-<p align="center">
-  <img src="images/coding_standard_docusaurus/2.png" alt="image 2">
-</p>
+```markdown
+# Naming Conventions
+
+## Variables
+- Use `camelCase` for variables.
+- Avoid single-letter variable names.
+
+## Functions
+- Function names should describe their purpose (e.g., `fetchData`). 
+```
 
 # Tagging with Docusaurus
 
