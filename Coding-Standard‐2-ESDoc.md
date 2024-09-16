@@ -1,4 +1,4 @@
-### Author: `Tajrimin Mitu`
+### Author: `Jannati Tajrimin Mitu`
 ---
 
 ## **Overview**
