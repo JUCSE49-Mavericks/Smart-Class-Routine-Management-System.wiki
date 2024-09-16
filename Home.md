@@ -4,15 +4,13 @@
   <img src="images/images.jpeg" alt="smart class routine management system">
 </p>
 
-
 ## TEAM NAME:
 Batch 49, Department of Computer Science & Engineering, Jahangirnagar University, Bangladesh
 
 ## TEAM MEMBERS:
-1. [Sadia Hossain (SH)](Sadia's-Page) - 347
-2. [Umma Sumaiya Jahan (UJ)](Sumaiya-Page) - 351
-3. [Jannati Tajrimin Mitu (TM)](Mitu-Page) - 358
-4. [Trisha Sarkar (TS)](Trisha_page) - 359
-5. [Akila Nipo (AN)](Akila_page) - 368
-5. [Rubayed All Islam (RAI)](Rubayed-Page) - 370
- 
+1. <a href="Sadia's-Page">Sadia Hossain (SH)</a> - 347
+2. <a href="Sumaiya-Page">Umma Sumaiya Jahan (UJ)</a> - 351
+3. <a href="Mitu-Page">Jannati Tajrimin Mitu (TM)</a> - 358
+4. <a href="Trisha_page">Trisha Sarkar (TS)</a> - 359
+5. <a href="Akila_page">Akila Nipo (AN)</a> - 368
+6. <a href="Rubayed-Page">Rubayed All Islam (RAI)</a> - 370
