@@ -337,8 +337,8 @@ The functional requirements of the project include:
 - The system should provide a personalized dashboard for each user (teachers, students, staff, and Superuser) upon login.
 
 ### 7.3. **Recording Teacher Time Preferences via Email Link**
-- The system should allow the superuser to send a unique email link to each teacher, enabling them to input their preferred time ranges for each working day. Upon clicking the link, teachers will be directed to a form where they can enter their time preferences for each day of the week. Once submitted, the system will save the data, allowing the superuser to view and use these preferences for scheduling classes efficiently.
-- At the end of each semester, the system will prompt teachers to either follow their previously submitted time preferences or modify them. If they choose to follow the same preferences, the system will retrieve and display their previous time ranges for confirmation. If they opt to modify their preferences, they will be directed to a form to update their time ranges for each working day.
+- The system should allow the superuser to send a unique email link to each teacher, enabling them to input their preferred time ranges for each preferred working day. Upon clicking the link, teachers will be directed to a form where they can enter their time preferences for each day of the week.
+- At the end of each semester, the system will prompt teachers to either follow their previously submitted time preferences or modify them. 
 
 Confirmation:
 
