@@ -641,8 +641,8 @@ so that I can collect their availability for scheduling classes efficiently.**
 2. **Teacher Opens the Link:**
    - The teacher clicks the link in the email and is directed to a form where they can enter their preferred time ranges (e.g., 9:00 AM - 12:00 PM for Monday)..
 
-3. **Providing Time Ranges for Each Day:**
-   - The teacher provides different preferred time ranges for each day of the week (e.g., Monday: 9:00 AM - 12:00 PM, Tuesday: 1:00 PM - 3:00 PM)
+3. **Providing Time Ranges for Each Preferred  Day:**
+   - At the end of the semester, the system prompts the teacher to either confirm their previous preferences or modify them. The teacher provides or updates their preferred time ranges for each preferred day of the week (e.g., Monday: 9:00 AM - 12:00 PM, Tuesday: 1:00 PM - 3:00 PM).
 
 
 4. **Submitting Preferences:**
