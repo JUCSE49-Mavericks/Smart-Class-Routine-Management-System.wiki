@@ -1176,7 +1176,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
    - The user selects the number of regular classrooms available in the department.
 
 7. **Selecting Specialized Classroom Categories:**
-   - The user selects the number of regular classrooms available in the department.
+   - The user selects the category of specialized classrooms available in the department (e.g., ‘Circuit Lab’, ‘Computer Lab’).
 
 8. **Generating the Routine:**
     - The user clicks "Generate Makeup Class Routine." The system processes all the inputs, creates the class schedule, and displays a routine suggestion for review.
@@ -1207,7 +1207,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 8. **Teacher Preferences Not Recorded:**
     - **Message:** "Teacher preferences for time slots or days are incomplete. Please select preferred times and days for each teacher."
 9. **Routine Generation Failure:**
-    - **Message:** "Failed to generate the routine due to incomplete or conflicting inputs. Please review the inputs and try again."
+    - **Message:** "Failed to generate the makeup class routine due to incomplete or conflicting inputs. Please review the inputs and try again."
 
 ---
 
