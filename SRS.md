@@ -1297,7 +1297,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 7. **Schedule Update Failure:**
    - **Message:** "Unable to update the class schedule with the new time. Please contact the system administrator."
 
---
+---
 
 ### 9.16 User Story: View Personalized Dashboard
 
@@ -1369,4 +1369,4 @@ I want to view a personalized dashboard so that I can easily access the informat
 4. **Incomplete Dashboard Information:**  
    - Message: Some sections of the dashboard are unavailable. Please contact the administrator."
 
---
+---
