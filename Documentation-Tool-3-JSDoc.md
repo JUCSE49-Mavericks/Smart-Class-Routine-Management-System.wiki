@@ -69,13 +69,19 @@ To install JSDoc, one can choose between global and local installation:
 
      To install JSDoc globally on local machine, use the following command. This allows you to run JSDoc from any directory.
 
-     ![check](images/JSDoc/global_installation.png)
+     
+   <p align="center">
+      <img src="images/JSDoc/global_installation.png" alt="check">
+   </p>
+
 
 - **`Local Installation`**
 
      To install JSDoc locally within  project, use this command. This ensures it's only available in the project where it's installed.
 
-     ![check](images/JSDoc/local_installation.png)
+        <p align="center">
+      <img src="images/JSDoc/local_installation.png" alt="check">
+   </p>
 
 ---
 
@@ -87,11 +93,17 @@ Once installed, you can generate documentation by running JSDocs on your source 
 
 - **`For Single File`**
 
-     ![check](images/JSDoc/single_file_generation.png)
+    
+   <p align="center">
+      <img src="images/JSDoc/single_file_generation.png" alt="check">
+   </p>
 
 - **`For All Files in a Directory`**
 
-     ![check](images/JSDoc/all_files_generation.png)
+ 
+  <p align="center">
+      <img src="images/JSDoc/all_files_generation.png" alt="check">
+   </p>
 
 _The generated documentation will be placed in an `out` folder by default. Open index.html inside this folder to view the documentation in your web browser._
 
