@@ -13,6 +13,6 @@ Batch 49, Department of Computer Science & Engineering, Jahangirnagar University
 2. [Umma Sumaiya Jahan (UJ)](Sumaiya-Page) - 351
 3. [Jannati Tajrimin Mitu (TM)](Mitu-Page) - 358
 4. [Trisha Sarkar (TS)](Trisha_page) - 359
-5. Akila Nipo (AN) - 368
+5. [Akila Nipo (AN)](Akila_page) - 368
 5. [Rubayed All Islam (RAI)](Rubayed-Page) - 370
  
