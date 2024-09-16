@@ -336,52 +336,55 @@ The functional requirements of the project include:
 ### 7.2. **Personalized Dashboard**
 - The system should provide a personalized dashboard for each user (teachers, students, staff, and Superuser) upon login.
 
+### 7.3. ** Recording Teacher Time Preferences via Email Link**
+- The system should allow the superuser to send a unique email link to each teacher, enabling them to input their preferred time ranges for each working day. Upon clicking the link, teachers will be directed to a form where they can enter their time preferences for each day of the week. Once submitted, the system will save the data, allowing the superuser to view and use these preferences for scheduling classes efficiently. The system must ensure the email is sent successfully, handle expired or invalid links, and confirm the successful submission of preferences.
 
-### 7.3. **Generating Routine**
+
+### 7.4. **Generating Routine**
 - The system should allow the superuser to generate a class routine for a department. This routine must take into account teacher preferences, time slots, and room availability. It should allow flexible scheduling and provide options for both theory and lab classes, considering the number of classes per week and the specific room types required.
 
 
-### 7.4. **Generating Makeup Routine**
+### 7.5. **Generating Makeup Routine**
 - This feature should generate a makeup class routine (out of the normal class schedule) based on the number of classes (if the number of classes is below the threshold) for each particular course.
 
 
-### 7.5. **View Academic Calendar**
+### 7.6. **View Academic Calendar**
 - This feature provides different view formats (by week, month, or only vacations, etc.) of the academic calendar.
 
 
-### 7.6. **Assign Course Teacher**
+### 7.7. **Assign Course Teacher**
 - This feature enables a SuperUser (SU) to assign teachers to courses for a specific exam year within a particular session using either a CSV file upload or a manual interface. The SU can upload a CSV file containing course and teacher assignments. The system will validate the file for correct format and data consistency, processing it to update course assignments accordingly. Alternatively, the SU can manually assign teachers through an interface. By selecting a course and pressing the "Assign Teacher" button, a list of available teachers is displayed. The SU can then select one or more teachers and save the assignment, updating the course records. Additionally, the SU can update existing teacher assignments for each course, adding or removing teachers as needed. The system will validate all assignments and notify teachers about their new or updated assignments, while the SU receives confirmation of the changes.
 
 
-### 7.7. **Schedule Class**
+### 7.8. **Schedule Class**
 - This feature allows teachers to manage their class schedules by confirming, canceling, or requesting rescheduling of classes. Teachers can view their current schedule and choose to confirm or cancel a class with a single action, providing a reason for cancellation if needed. If rescheduling is required, teachers can propose new time slots from available options. These rescheduling requests are sent for approval to the Exam Committee of the exam year of that particular session, and teachers are notified of the status of their requests. The system will update the class schedule accordingly and handle any scheduling conflicts that arise, ensuring that all affected students and stakeholders are informed of the changes.
 
 
-### 7.8. **Filter Syllabus**
+### 7.9. **Filter Syllabus**
 - Teachers and students should be able to filter and view the syllabus for one or more courses based on the specific courses they teach or their academic year.
 
 
-### 7.9. **Upload File**
+### 7.10. **Upload File**
 - This feature should allow uploading different formats of files (CSV, XML, PDF, etc.) for storing information about teachers, students, staff, and system administrators.
 
 
-### 7.10. **Request for Rescheduling Class Timing**
+### 7.11. **Request for Rescheduling Class Timing**
 - The system should provide a feature that allows teachers to submit a request for rescheduling a class, providing the reason and preferred alternative timings.
 
 
-### 7.11. **View Class Routine**
+### 7.12. **View Class Routine**
 - This feature enables students, teachers, and staff to get notified about the dynamic class routine.
 
 
-### 7.12. **Approve Rescheduling Class**
+### 7.13. **Approve Rescheduling Class**
 - The system should notify the admin whenever a reschedule request is received. The admin should be able to access the details of the request, review the reason for rescheduling, and make an informed decision.
 
 
-### 7.13. **View Class Representative Information**
+### 7.14. **View Class Representative Information**
 - This feature includes displaying detailed information about the class representative such as name, photo, contact details, and assigned batch. This feature should allow users to easily access the representative's information as needed.
 
 
-### 7.14. **Update Class Representative Information**
+### 7.15. **Update Class Representative Information**
 - This system allows the administrator to modify the details of the class representative such as name, contact information, and assigned batch. This feature should ensure that any changes are saved and reflected accurately in the system.
 
 ---
@@ -623,7 +626,50 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ---
 
-## 9.4 User Story: Generate Routine
+## 9.4 User Story: Recording Teacher Time Preferences via Email Link
+**As a superuser,
+I want to record each teacher’s preferred time ranges for each working day separately via a link sent to their email,
+so that I can collect their availability for scheduling classes efficiently.**
+
+### Confirmation:
+
+**Success -**
+
+1. **Email Invitation Sent:**
+   - The system successfully sends an email to each teacher containing a unique link to input their preferred time ranges for each working day.
+
+2. **Teacher Opens the Link:**
+   - The teacher clicks the link in the email and is directed to a form where they can enter their preferred time ranges (e.g., 9:00 AM - 12:00 PM for Monday)..
+
+3. **Providing Time Ranges for Each Day:**
+   - The teacher provides different preferred time ranges for each day of the week (e.g., Monday: 9:00 AM - 12:00 PM, Tuesday: 1:00 PM - 3:00 PM)
+
+
+4. **Submitting Preferences:**
+   - The teacher submits their preferences, and the system confirms successful submission.
+   
+
+7. **Superuser Views Preferences:**
+   -The superuser can view and access the stored teacher preferences for scheduling purposes.
+   
+**Failure -**
+
+1. **Email Sending Failure**
+   - Message: "Failed to send the email invitation. Please check the email addresses and try again."
+
+2. **Link Expiration or Invalid Link:**
+   - Message: "The link has expired or is invalid. Please contact the administrator for a new link."
+
+3. **Teacher Submission Incomplete:**
+   - Message: ""Preferred time ranges are incomplete for one or more days. Please complete the form before submitting.."
+
+4. **Database Saving Failure::**
+   - Message: ""Failed to save the teacher preferences in the database. Please try again."
+
+
+---
+
+## 9.5 User Story: Generate Routine
 
 **As a superuser, I want to generate a routine for a department so that the department’s classes can be scheduled efficiently, accounting for teacher preferences, available time slots, and room availability.**
 
@@ -647,11 +693,12 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
    - The user selects the duration and the specific time when the lunch break will occur, based on the already defined class slots and duration.
 
 6. **Specifying the Class Counts per Week:**
-   - From a list of all courses in the department, the user specifies how many classes each course will have per week (e.g., theory classes twice a week, lab classes once a week).
+   - The system retrieves the class count data for each course from a file stored in the database. The file contains information on how many classes each course in the department will have per week (e.g., **theory classes twice a week**, **lab classes once a week**).
 
-7. **Defining the Duration of Specific Classes:**
-   - The user will have the option to specify the duration of each course.
-   - If any course requires more than one class slot (e.g., a lab class that takes up two theory slots), the user specifies the number of regular slots required for that course.
+7. **Defining the Duration of Specific Classes through Files:**
+   - Super users will upload a file that specifies the duration for each course. The file should include details such as the course name and the required 
+     duration in class slots or total minutes.(e.g., a **lab class that takes up two theory slots**), the super user specifies the number of *regular slots* required .
+     for that course.
 
 8. **Selecting Number of ‘Regular Classrooms’ Available in the Department:**
    - The user selects the number of regular classrooms available in the department.
@@ -662,13 +709,14 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
      - *(e.g., In Dept. of CSE, Jahangirnagar University, there are 2 categories of dedicated rooms: Computer Lab (3 rooms), Circuit Lab (1 room))*
 
 10. **Specifying Courses according to Dedicated Rooms:**
-    - The user specifies the type of room needed for each course by choosing between ‘regular’ and ‘specialized’ rooms.
-      - Specialized rooms are further classified (e.g., circuit labs for circuit classes, computer labs for programming or networking courses) according to the available specialized rooms in that department.
+    - The system retrieves the course-room specifications(type of room needed for each course) from the database.
+      - The superuser can also make real time modifications for  the type of room needed for each course  by choosing between **‘regular’** and **‘specialized’** rooms. Specialized rooms are further classified according to the available specialized rooms in the department, such as **circuit labs** for circuit classes and **computer labs** for programming or networking courses.
 
-11. **Viewing and Selecting Teacher Preferences:**
-    - The system displays a list of all teachers in the selected department.
-    - The user selects the preferred time slots for each teacher.
-      - The system dynamically offers time slot options based on the previously defined number of slots, class durations, and start/end times.
+11. **Viewing and Applying Teacher Preferences:**
+    - The system displays a list of all teachers in the selected department, along with their **preferred time ranges for each working day**, which were 
+       recorded earlier via **email links**. The preferences will guide the routine generation, ensuring that classes are scheduled based on each 
+       teacher’s availability.
+    
 
 12. **Generating the Routine:**
     - The user clicks "Generate Routine." The system processes all the inputs, creates the class schedule, and displays it for review.
@@ -691,10 +739,13 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
    - Message: "Lunch break time not provided. Please specify when the break will occur."
 
 6. **Class Count Not Specified for Courses:**
-   - Message: "Class count per week is not specified for one or more courses. Please review and provide the necessary input."
+     If the system encounters an issue reading the file or if the data is incomplete, the user will receive the following message:
+   - Message: "Unable to retrieve class counts for courses from the file. Please ensure the file is correctly stored in the database and contains all 
+     necessary data."
 
 7. **Class Duration for Specific Courses Not Defined:**
-   - Message: "Combined slot duration for a specific course is not provided. Please select how many slots the class will take."
+   - Message: "Combined slot duration for a specific course is not provided. Please ensure the file is correctly stored in the database and contains all 
+     necessary data.”
 
 8. **Regular Classroom Count Not Selected:**
    - Message: "Number of regular classrooms available in the department is not selected."
@@ -703,15 +754,17 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
    - Message: "Category of specialized classroom not selected. Please select the type and number of specialized rooms."
 
 10. **Room Type Not Specified for Courses:**
-    - Message: "Room type for one or more courses is missing. Please specify if the course requires a regular or specialized room."
+      If the system encounters issues retrieving the course-room specifications from the database, or if the data is incomplete, the user will receive the following message:
+    - Message: "Unable to retrieve course-room specifications from the database. Please ensure the data is correctly stored or updated in the database."
 
 11. **Teacher Preferences Not Recorded:**
+ If the preferences file cannot be retrieved from the database, or if preferences are incomplete, the system will notify the user with the message:
     - Message: "Teacher preferences for time slots or days are incomplete. Please select preferred times and days for each teacher."
 
 12. **Routine Generation Failure:**
     - Message: "Failed to generate the routine due to incomplete or conflicting inputs. Please review the inputs and try again."---
 
-## 9.5 User Story: Filter Syllabus (Teacher)
+## 9.6 User Story: Filter Syllabus (Teacher)
 
 **As a teacher, I want to fetch the syllabus for the courses I teach so that I can easily access and review the course details, including learning objectives, chapters, and other criteria.**
 
@@ -778,7 +831,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 7. **Download Failure:**
    - Message: "Failed to download the syllabus. Please try again later."---
 
-## 9.6 User Story: Filter Syllabus (Student)
+## 9.7 User Story: Filter Syllabus (Student)
 
 **As a student, I want to view and download the syllabus for my academic year so that I can easily access the course details, learning objectives, and required chapters for all courses in that year.**
 
@@ -841,7 +894,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 7. **Download Failure:**
    - **Message:** "Failed to download the syllabus. Please try again later."---
 
-## 9.7 **Scheduling Class:**
+## 9.8 **Scheduling Class:**
 
 **As a Teacher, I want to schedule my class so that I may be able to confirm, cancel, and reschedule my class.**
 
@@ -890,7 +943,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ---
 
-## 9.8 Assign Course Teacher:
+## 9.9 Assign Course Teacher:
 
 **As a Super User, I want to assign one or more teachers for each of the courses in an exam year so that the courses have assigned teachers.**
 
@@ -922,7 +975,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ---
 
-## 9.9 User Story: Update Class Representative Information (Administrator)
+## 9.10 User Story: Update Class Representative Information (Administrator)
 
 **As an administrator, I want to update the class representative (CR) information for particular batches so that students and teachers can easily contact their CRs for updates or assistance.**
 
@@ -980,7 +1033,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ---
 
-## 9.10 User Story: View Class Representative Information (Student and Teacher)
+## 9.11 User Story: View Class Representative Information (Student and Teacher)
 
 **As a student or teacher, I want to view the contact details of the class representative for my batch and courses so that I can easily reach out to them for assistance and updates.**
 
@@ -1030,7 +1083,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ---
 
-## 9.11 User Story: View Academic Calendar
+## 9.12 User Story: View Academic Calendar
 
 **As a user, I want to view the academic calendar so that I can know about different scheduled academic activities.**
 
@@ -1078,7 +1131,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ---
 
-## 9.12 User Story: View Class Routine
+## 9.13 User Story: View Class Routine
 
 **As a user, I want to view the class routine so that I can get the class schedule.**
 
@@ -1144,7 +1197,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ---
 
-## 9.13 User Story: Generate Makeup Class Routine
+## 9.14 User Story: Generate Makeup Class Routine
 
 **As a user, I want to create a Makeup Class Routine so that if enough classes is not performed for any particular course then it can be compensated.**
 
@@ -1209,7 +1262,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ---
 
-## 9.14 User Story: Upload Files
+## 9.15 User Story: Upload Files
 
 **As a Super user, I want to upload files so that I can store various information of departments, students, teachers and faculties.**
 
@@ -1243,7 +1296,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ---
 
-## 9.15 User Story: Approve Rescheduling Class (Exam Committee)
+## 9.16 User Story: Approve Rescheduling Class (Exam Committee)
 
 **As an administrator,** I want to approve or reject class rescheduling requests so that I can manage the class schedule efficiently, and if a scheduling conflict arises, the system automatically proposes an alternative time.
 
@@ -1297,7 +1350,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ---
 
-## 9.16 User Story: View Personalized Dashboard
+## 9.17 User Story: View Personalized Dashboard
 
 **As a teacher/student/staff/superuser,**  
 I want to view a personalized dashboard so that I can easily access the information relevant to my role, such as my daily class schedule, any updates, and notifications related to my responsibilities within the system.
