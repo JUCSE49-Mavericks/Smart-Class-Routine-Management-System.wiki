@@ -80,8 +80,8 @@ To install JSDoc, one can choose between global and local installation:
      To install JSDoc locally within  project, use this command. This ensures it's only available in the project where it's installed.
 
         <p align="center">
-      <img src="images/JSDoc/local_installation2.png" alt="check">
-   </p>
+          <img src="images/JSDoc/local_installation.png" alt="local">
+        </p>
 
 ---
 
