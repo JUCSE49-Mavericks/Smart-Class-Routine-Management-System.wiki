@@ -1363,7 +1363,8 @@ I want to view a personalized dashboard so that I can easily access the informat
 2. **Dashboard Retrieval Error:**
    - Message: "Failed to load your dashboard. Please refresh the page or try again later."
 
-3. **Dashboard Access Failure:** "Unable to load the dashboard. Please check your connection or try again later."
+3. **Dashboard Access Failure:** 
+   - Message: "Unable to load the dashboard. Please check your connection or try again later."
 
 4. **Incomplete Dashboard Information:** Message: 
    - Some sections of the dashboard are unavailable. Please contact the administrator."
