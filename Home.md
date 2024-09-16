@@ -10,7 +10,7 @@ Batch 49, Department of Computer Science & Engineering, Jahangirnagar University
 
 ## TEAM MEMBERS:
 1. [Sadia Hossain (SH)](Sadia's-Page) - 347
-2. Umma Sumaiya Jahan (UJ) - 351
+2. [Umma Sumaiya Jahan (UJ)](Sumaiya-Page) - 351
 3. Jannati Tajrimin Mitu (TM) - 358
 4. Trisha Sarkar (TS) - 359
 5. Akila Nipo (AN) - 368
