@@ -1,5 +1,5 @@
 ---
-## Author: [Akila Nipo](Akila_Page)
+## `Author` [Akila Nipo](Akila_Page)
 
 ---
 
