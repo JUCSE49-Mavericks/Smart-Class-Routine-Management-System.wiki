@@ -664,7 +664,7 @@ so that I can collect their availability for scheduling classes efficiently.**
    - Message: "The link has expired or is invalid. Please contact the administrator for a new link."
 
 3. **Previous Preferences Not Found::**
-   - Message: ""No previous time preferences found. Please input new preferences for each day of the week before submitting"
+   - Message: "No previous time preferences found. Please input new preferences for each day of the week before submitting"
 
 3. **Teacher Submission Incomplete:**
    - Message: ""Preferred time ranges are incomplete for one or more days. Please complete the form before submitting.."
