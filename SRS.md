@@ -1393,9 +1393,57 @@ so that I can collect their availability for scheduling classes efficiently.**
 7. **Schedule Update Failure:**
    - **Message:** "Unable to update the class schedule with the new time. Please contact the system administrator."
 
+
 ---
 
-## 9.17 User Story: View Personalized Dashboard
+## 9.17 **User Story: Monitor Class Progress for Exam Scheduling**
+
+**As a representative of the exam committee, I want to monitor the class progress of a particular exam year, session, and department so that I can take the necessary steps for scheduling the semester final exam effectively.**
+
+### **Confirmation:**
+
+**Success -**
+
+1. **Accessing the Class Progress Monitoring Interface:**
+   Upon logging in as a representative of the exam committee, I can access the "Monitor Class Progress" option from the navigation bar.
+
+2. **Selecting a Session and Exam Year:**
+   The system provides options to select the session and exam year that I want to monitor.
+
+3. **Retrieving Batches and Courses:**
+   The system automatically retrieves the list of sessions and exam years and courses under the selected sessions and exam years. For each Exam Year, the system displays the overall progress of the semester and the progress of each individual course.
+
+4. **Progress Above 50%:**
+   If all courses in the batch have progress above 50%, the system allows me to schedule the final exam for that batch.
+
+5. **Announcing the Final Exam Date:**
+   I can announce the final exam date for the batch. The system notifies all concerned students and teachers about the exam schedule.
+
+6. **Confirmation of Success:**
+   A confirmation message appears: "Class progress successfully monitored. Final exam dates can be scheduled."
+
+**Failure -**
+
+1. **Progress Below 50%:**
+   If any course has class progress below 50%, the system displays a warning message: "One or more courses have insufficient progress. Please notify the course teacher."
+
+2. **Notification to Course Teacher:**
+   The system provides an option to notify the respective course teachers and department heads about the insufficient class progress.
+
+3. **Unable to Schedule Exams:**
+   The system prevents me from scheduling the final exam until all courses have met the minimum 50% progress threshold.
+
+4. **Data Retrieval Failure:**
+   If the system fails to retrieve batch or course progress, it displays an error message: "Failed to retrieve class progress data. Please try again later."
+
+5. **Progress Data Incomplete:**
+   If some course progress data is missing or incomplete, the system displays: "Progress data for certain courses is missing. Manual follow-up required."
+
+---
+
+
+
+## 9.18 User Story: View Personalized Dashboard
 
 **As a teacher/student/staff/superuser,**  
 I want to view a personalized dashboard so that I can easily access the information relevant to my role, such as my daily class schedule, any updates, and notifications related to my responsibilities within the system.
