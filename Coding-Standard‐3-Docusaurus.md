@@ -1,6 +1,6 @@
 # Coding Standard-3 Docusaurus
 
-### Author: `Ummay Sumaiya Jahan`
+### Author: [`Umma Sumaiya Jahan`](https://github.com/Akila-Nipo/Smart-Class-Routine-Management-System/wiki/Sumaiya-Page)
 
 
 ### **Overview**
