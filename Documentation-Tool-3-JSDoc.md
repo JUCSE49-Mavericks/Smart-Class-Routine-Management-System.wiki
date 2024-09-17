@@ -28,14 +28,6 @@ JSDoc comments are written above functions, methods, classes, or any other code 
       <img src="images/JSDoc/sum.png" alt="check">
    </p>
 
-- **`React Hooks`**
-
-     We can document our hooks so that other developers can get more information regarding the returns in our hooks.
-     
-    
-   <p align="center">
-      <img src="images/JSDoc/reactHook.png" alt="check">
-   </p>
 
 - **`Fetch Data from an API`**
 
@@ -45,7 +37,7 @@ JSDoc comments are written above functions, methods, classes, or any other code 
    </p>
   
 
-
+- ## `See More`:  [Click Here](https://jsdoc.app/)
 ---
 
 ## `Tags and Types`
@@ -109,75 +101,37 @@ _The generated documentation will be placed in an `out` folder by default. Open 
 
 ### `Advantages & Disadvantages`
 
-**`Advantages`**
+**Advantages**
+- Enhances code readability with inline documentation.
+- Auto-generates structured HTML docs.
+- Integrates with TypeScript for custom types.
+- Allows code examples to ease learning.
+- Flags deprecated code for better guidance.
 
-- **Improved Code Readability**: JSDocs enhances code understanding through inline documentation, including descriptions, parameter details, and return values.
+**Disadvantages**
+- Requires regular updates to comments.
+- Overhead for small projects.
+- Local setup can be complex.
 
-- **Automatic Documentation Generation**: Converts JSDoc comments into structured HTML documentation automatically.
+In summary, JSDoc improves code clarity and generates API docs but requires ongoing maintenance and can have a complex setup.
 
-- **Integration with TypeScript**: Facilitates conversion from JavaScript to TypeScript by documenting custom types and interfaces.
-
-- **Code Examples**: Allows inclusion of code snippets to demonstrate usage, which speeds up the learning curve for other developers.
-
-- **Deprecated Code Handling**: Flags deprecated code, guiding developers to newer alternatives.
-
-
-
-**`Disadvantages`**
-
-- **Documentation Maintenance**: Requires ongoing updates to comments to ensure they remain accurate as code evolves.
-
-- **Overhead for Small Projects**: For small projects, the overhead of adding JSDoc comments might be unnecessary.
-
-- **Local Installation Complexity**: Running JSDocs locally requires specific commands or script setups, which can be cumbersome compared to global installation.
-
-In summary, JSDocs is a powerful tool for generating comprehensive API documentation and improving code clarity, with some trade-offs related to maintenance and setup complexity.
 
 ---
 
-### `Comparative Analysis: JSDoc vs. ESDoc vs. Docusaurus`
+### `JSDoc vs. ESDoc vs. Docusaurus`
 
-#### **Purpose**
+| #  | Feature                    | JSDoc                                | ESDoc                                | Docusaurus                              |
+|----|----------------------------|--------------------------------------|--------------------------------------|----------------------------------------|
+| 1  | **Purpose**                 | API docs from code comments          | Modern JS (ES6+) API documentation   | Content-rich documentation websites    |
+| 2  | **Ease of Setup**           | Simple setup                        | Moderate, extra config for features  | Complex, requires static site setup    |
+| 3  | **Documentation Type**      | API docs from comments               | Detailed modern JS API docs          | Manual and content-focused docs        |
+| 4  | **Modern JavaScript Support**| Basic, extendable with plugins       | Strong ES6+ support                  | N/A (content-focused)                  |
+| 5  | **Community**               | Large, many plugins                 | Smaller, less active                 | Growing, strong in React               |
+| 6  | **Customization**           | Template and plugin support         | Less customizable                    | Highly customizable with React         |
+| 7  | **Updates**                 | Regular updates                     | Less frequent updates                | Actively maintained                    |
 
-- **JSDoc**: Generates API documentation from code comments.
-- **ESDoc**: Focuses on modern JavaScript documentation with strong ES6+ support.
-- **Docusaurus**: Creates content-rich documentation websites (guides, manuals).
 
-#### **Ease of Setup**
-
-- **JSDoc**: Easy to install and configure.
-- **ESDoc**: Moderate setup with additional configuration for advanced features.
-- **Docusaurus**: Moderate to complex, involves setting up a static site generator and configuring a documentation site.
-
-#### **Documentation Type**
-
-- **JSDoc**: Technical/API documentation from code comments.
-- **ESDoc**: Detailed API documentation with support for modern JavaScript features.
-- **Docusaurus**: Manual and content-driven documentation, not based on code comments.
-
-#### **Support for Modern JavaScript Features**
-
-- **JSDoc**: Basic support, extendable with plugins.
-- **ESDoc**: Strong support for ES6+ features like async/await and decorators.
-- **Docusaurus**: Not applicable, focuses on content rather than code features.
-
-#### **Community and Ecosystem**
-
-- **JSDoc**: Large community, extensive resources, and plugins.
-- **ESDoc**: Smaller community, less active development.
-- **Docusaurus**: Growing community, strong support within the React ecosystem.
-
-#### **Customization and Extensibility**
-
-- **JSDoc**: Customizable with templates and plugins.
-- **ESDoc**: Less customizable, more out-of-the-box functionality.
-- **Docusaurus**: Highly customizable with React components.
-
-#### **Maintenance and Updates**
-
-- **JSDoc**: Regular updates and active maintenance.
-- **ESDoc**: Less frequent updates, slower development.
-- **Docusaurus**: Regular updates and maintenance, especially in the React ecosystem.
 
 ---
+
 ## `References`:[Click Here](https://medium.com/@martink_rsa/js-docs-a-quickstart-guide-da6ce5df4a73)
