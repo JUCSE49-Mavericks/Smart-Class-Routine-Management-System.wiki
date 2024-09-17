@@ -33,7 +33,7 @@ Hello! I'm **Umma Sumaiya Jahan**, a passionate software developer, Competitive 
   <a href="mailto:ummasumaiya207@gmail.com" style="text-decoration: none;">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Badge">
   </a>
-  <a href="https://https://www.linkedin.com/in/umma-sumaiya-jahan-4560111b6?trk=blended-typeahead/" target="_blank" style="text-decoration: none;">
+  <a href="https://www.linkedin.com/in/umma-sumaiya-jahan-4560111b6?trk=blended-typeahead/" target="_blank" style="text-decoration: none;">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge">
   </a>
   <a href="https://github.com/Sumaiya351" target="_blank" style="text-decoration: none;">
