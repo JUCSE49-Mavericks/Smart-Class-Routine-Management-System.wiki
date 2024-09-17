@@ -8,7 +8,7 @@
 **Boundary-Control-Entity (BCE)** is a software architecture pattern that organizes systems without distinguishing between frontend and backend. It treats all external systems uniformly.
 
 <p align="center">
-  <img src="images/BCE/1.png" alt="check">
+  <img src="images/ECB/1.png" alt="check">
 </p>
 
 
@@ -44,7 +44,7 @@
 ## When to Use the ECB Pattern
 
 <p align="center">
-  <img src="images/BCE/2.png" alt="check">
+  <img src="images/ECB/2.png" alt="check">
 </p>
 
 
@@ -63,7 +63,7 @@ Consider a task management system where users can create, edit, and delete tasks
 ---
 Here’s a high-level representation:
 <p align="center">
-  <img src="images/BCE/4.png" alt="check">
+  <img src="images/ECB/4.png" alt="check">
 </p>
 
 In this scenario:
