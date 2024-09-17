@@ -1,4 +1,4 @@
-![Fruit Basket](images/FruitBasket.jpg)
+![Umma](images/Umma.jpg)
 
 
 
