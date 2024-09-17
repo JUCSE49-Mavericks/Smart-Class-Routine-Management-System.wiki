@@ -1,7 +1,5 @@
 
----
-
-# **Coding Conventions and Guidelines for JavaScript**
+### Author: [Rubayed All Islam](Rubayed-Page)
 
 ---
 
