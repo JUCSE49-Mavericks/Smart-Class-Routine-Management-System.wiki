@@ -22,6 +22,8 @@
 | Architectural Pattern-(ECB)    | AN        | 17/09/2024 |
 | Architectural Pattern-(CQRS)   | SH        | 17/09/2024 |
 
-
-
+---
+<p align="center">
+  <img src="images/Meetings/Meeting_Minutes_2.png" alt="check">
+</p>
 
