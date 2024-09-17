@@ -1,6 +1,6 @@
-# Event Controller Boundary Architectural Pattern
+# Boundary Controller Event Architectural Pattern
 
-The **Event Controller Boundary (ECB)** pattern is a powerful approach for organizing software architecture, particularly when dealing with event-driven or highly modular systems. This pattern encourages a clean separation of concerns by dividing the system into three main components: **Events**, **Controllers**, and **Boundaries**.
+The **Boundary Controller Even (BCE)** pattern is a powerful approach for organizing software architecture, particularly when dealing with event-driven or highly modular systems. This pattern encourages a clean separation of concerns by dividing the system into three main components: **Events**, **Controllers**, and **Boundaries**.
 
 # BCE Explained (Boundary-Control-Entity)
 
@@ -34,7 +34,7 @@ The **Event Controller Boundary (ECB)** pattern is a powerful approach for organ
   - **Boundary** = Combines Presentation and Data access (without domain objects).
   - **Control** = Application logic.
 
-## How the ECB Pattern Works
+## How the BCE Pattern Works
 
 ### Scenario: A Task Management System
 Consider a task management system where users can create, edit, and delete tasks. Each of these actions represents an event in the system.
@@ -51,9 +51,9 @@ In this scenario:
 - The **controller** handles the logic.
 - The **boundary** abstracts the connection to the database.
 
-## Benefits of the ECB Pattern
+## Benefits of the BCE Pattern
 
-- **Separation of Concerns**: ECB separates events, controllers, and boundaries, making the code easier to maintain and test.
+- **Separation of Concerns**: BCE separates events, controllers, and boundaries, making the code easier to maintain and test.
 - **Loose Coupling**: Decouples controllers from external services, enabling easier updates or swaps of components like databases or APIs.
 - **Testability**: ECB simplifies unit testing by isolating controllers and boundaries.
 - **Scalability**: Supports independent scaling of components, allowing controllers and boundaries to evolve separately.
@@ -61,7 +61,7 @@ In this scenario:
 
 ## When to Use the ECB Pattern
 
-ECB is ideal for:
+BCE is ideal for:
 - **Event-driven systems** (e.g., message queues or user actions).
 - **Microservices architectures** with clear separation between logic and external systems.
 - **Highly decoupled systems** needing flexible business logic.
@@ -78,4 +78,4 @@ ECB is ideal for:
 
 ## Conclusion
 
-The ECB pattern offers a scalable, maintainable architecture, especially for event-driven and modular systems. It ensures a cleaner codebase and better adaptability, making it ideal for projects with complex workflows or event handling needs.
+The BCE pattern offers a scalable, maintainable architecture, especially for event-driven and modular systems. It ensures a cleaner codebase and better adaptability, making it ideal for projects with complex workflows or event handling needs.
