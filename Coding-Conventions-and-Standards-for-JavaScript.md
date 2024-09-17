@@ -4,9 +4,9 @@
 ---
 
 
-## **1. Naming Conventions**
+# **1. Naming Conventions**
 
-### **1.1 General:**
+## **1.1 General:**
 - **Avoid overly general or wordy names.**
   - **Bad Practice:**  
     ```js
@@ -19,7 +19,7 @@
 
 - **When using camelCase, capitalize all letters of an abbreviation (e.g., HTTPServer).**
 
-### **1.2 Variables:**
+## **1.2 Variables:**
 - **Use `camelCase` for variable and function names.**  
   - **Example:**  
     ```js
@@ -27,7 +27,7 @@
     let isSubmitted = false;
     ```
 
-### **1.3 Constants:**
+## **1.3 Constants:**
 - **Use `UPPERCASE_WITH_UNDERSCORES` for constants.**  
   - **Example:**  
     ```js
@@ -35,7 +35,7 @@
     const API_URL = "https://example.com/api";
     ```
 
-### **1.4 Classes:**
+## **1.4 Classes:**
 - **Follow PascalCase for class names.**  
   - **Example:**  
     ```js
@@ -49,7 +49,7 @@
 
 - **Class properties and methods should use camelCase.**
 
-### **1.5 Functions:**
+## **1.5 Functions:**
 - **Use `camelCase` for function names.**  
   - **Example:**  
     ```js
@@ -58,7 +58,7 @@
     }
     ```
 
-### **1.6 Booleans:**
+## **1.6 Booleans:**
 - **Prefix boolean variables or methods with `is`.**  
   - **Example:**  
     ```js
@@ -70,9 +70,9 @@
 
 ---
 
-## **2. Code Layout**
+# **2. Code Layout**
 
-### **2.1 Indentation:**
+## **2.1 Indentation:**
 - **Use 4 spaces for indentation.**
   - **Example:**
     ```js
@@ -89,7 +89,7 @@
     }
     ```
 
-### **2.2 Maximum Line Length:**
+## **2.2 Maximum Line Length:**
 - **Limit lines to 80 characters.**  
   - **Example:**
     ```js
@@ -98,7 +98,7 @@
         - expenses;
     ```
 
-### **2.3 Blank Lines:**
+## **2.3 Blank Lines:**
 - **Use blank lines to separate sections of code for clarity.**
   - **Example:**
     ```js
@@ -113,7 +113,7 @@
     }
     ```
 
-### **2.4 Whitespace in Expressions and Statements:**
+## **2.4 Whitespace in Expressions and Statements:**
 - **Avoid extraneous whitespace.**
   - **Correct:**
     ```js
@@ -124,7 +124,7 @@
     const result = ( x + y ) * z ;
     ```
 
-### **2.5 Use of Semicolons:**
+## **2.5 Use of Semicolons:**
 - **Always use semicolons** to avoid potential pitfalls due to automatic semicolon insertion (ASI).
   - **Example:**
     ```js
@@ -138,9 +138,9 @@
 
 ---
 
-## **3. Comments and Documentation**
+# **3. Comments and Documentation**
 
-### **3.1 Comments:**
+## **3.1 Comments:**
 - **Use comments to explain complex logic.**
   - **Single-line comments:**  
     ```js
@@ -156,7 +156,7 @@
      */
     ```
 
-### **3.2 Documentation Strings:**
+## **3.2 Documentation Strings:**
 - **Write JSDoc-style documentation for public functions and classes.**
   - **Example:**
     ```js
@@ -173,9 +173,9 @@
 
 ---
 
-## **4. Declarations and Assignments**
+# **4. Declarations and Assignments**
 
-### **4.1 Variable Declarations:**
+## **4.1 Variable Declarations:**
 - **Use `const` for constants** and **`let` for mutable variables**. Avoid using `var`.
   - **Example:**
     ```js
@@ -183,7 +183,7 @@
     let totalPrice = 100; // Mutable value
     ```
 
-### **4.2 Function Declarations:**
+## **4.2 Function Declarations:**
 - **Use function declarations** where hoisting is required, and **arrow functions** for shorter syntax and `this` binding in callbacks.
   - **Example:**
     ```js
@@ -198,9 +198,9 @@
 
 ---
 
-## **5. Object and Array Manipulation**
+# **5. Object and Array Manipulation**
 
-### **5.1 Destructuring:**
+## **5.1 Destructuring:**
 - **Use destructuring** for more readable code when working with objects and arrays.
   - **Example:**
     ```js
@@ -211,7 +211,7 @@
     const [first, second, third] = numbers;
     ```
 
-### **5.2 Spread Operator:**
+## **5.2 Spread Operator:**
 - **Use the spread operator** for copying and merging arrays/objects.
   - **Example:**
     ```js
@@ -221,9 +221,9 @@
 
 ---
 
-## **6. Member Access and Modifiers**
+# **6. Member Access and Modifiers**
 
-### **6.1 Public Members:**
+## **6.1 Public Members:**
 - Public properties and methods use standard naming conventions.
   - **Example:**
     ```js
@@ -239,7 +239,7 @@
     }
     ```
 
-### **6.2 Protected Members (Convention):**
+## **6.2 Protected Members (Convention):**
 - **Prefix with `_` to indicate "protected" members.**
   - **Example:**
     ```js
@@ -250,7 +250,7 @@
     }
     ```
 
-### **6.3 Private Members:**
+## **6.3 Private Members:**
 - **Use `#` to declare private members.**
   - **Example:**
     ```js
@@ -265,9 +265,9 @@
 
 ---
 
-## **7. Error Handling**
+# **7. Error Handling**
 
-### **7.1 try/catch:**
+## **7.1 try/catch:**
 - **Use try/catch for error handling.**
   - **Example:**
     ```js
@@ -278,7 +278,7 @@
     }
     ```
 
-### **7.2 Promises:**
+## **7.2 Promises:**
 - **Handle promises using `.then()`/`.catch()` or `async/await`.**
   - **Example:**
     ```js
@@ -295,9 +295,9 @@
 
 ---
 
-## **8. Class Member Order**
+# **8. Class Member Order**
 
-### **Member Order:**
+## **Member Order:**
 1. Static properties
 2. Static methods
 3. Instance properties
@@ -305,7 +305,7 @@
 5. Public instance methods
 6. Private/Protected methods
 
-### **Example:**
+## **Example:**
 ```js
 class User {
     // 1. Static properties
@@ -342,7 +342,7 @@ class User {
 
 ---
 
-## **9. References**
+# **9. References**
 
 - **[Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)**
 - **[Google JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html)**
