@@ -2,39 +2,37 @@
 
 The **Event Controller Boundary (ECB)** pattern is a powerful approach for organizing software architecture, particularly when dealing with event-driven or highly modular systems. This pattern encourages a clean separation of concerns by dividing the system into three main components: **Events**, **Controllers**, and **Boundaries**.
 
-## Key Concepts of the ECB Pattern
+# BCE Explained (Boundary-Control-Entity)
 
-### 1. Events
-In the context of the ECB pattern, **Events** represent occurrences or actions within the system that need to be processed. These events can come from various sources, such as user interactions, system triggers, or external systems. Events drive the flow of the application, triggering specific actions or business logic.
+**Boundary-Control-Entity (BCE)** is a software architecture pattern that organizes systems without distinguishing between frontend and backend. It treats all external systems uniformly.
 
-**Examples of events:**
-- A user clicking a button.
-- A scheduled job reaching its execution time.
-- A new message arriving in a message queue.
+## Key Components of BCE:
 
-Events define **what** needs to be handled but not **how**. The responsibility for determining the next steps lies with the **Controller**.
+### Boundary
+- Interface between the system and the outside world.
+- Handles external communication, configuration, and connections.
+- May contain API objects, separating them from domain objects to avoid unintended changes.
 
-### 2. Controllers
-**Controllers** are responsible for reacting to events and determining the appropriate behavior for each event. Controllers contain the business logic that defines how events should be handled and what actions should be taken.
+### Control
+- Contains application logic, algorithms, and queries.
+- Anything that doesn't fit neatly into Boundary or Entity resides here.
 
-In practice, a controller might:
-- Invoke services or domain logic to handle a specific event.
-- Manage state changes or workflow progressions.
-- Delegate tasks to various parts of the system.
+### Entity
+- Holds domain objects (data structures with some behavior).
+- Represents the core data and basic functionality of the system.
 
-Controllers should be simple and cohesive, each focusing on a single responsibility (handling a specific type of event or interaction), leading to better maintainability and testability.
+## Layered Structure
+- **Outer Layer (Boundary)**: Communicates with external systems.
+- **Middle Layer (Control)**: Processes logic and interactions.
+- **Inner Layer (Entity)**: Contains core data structures.
 
-### 3. Boundaries
-**Boundaries** represent the interfaces between different layers or components within the system. They define how the system interacts with external resources, services, or subsystems.
+## BCE vs Three-Tier Architecture:
 
-Typical boundaries include:
-- Interfaces for interacting with databases, message brokers, or APIs.
-- Contracts that abstract external dependencies, such as third-party libraries or cloud services.
-- Input/output interfaces that ensure consistent communication between core business logic and external modules.
-
-**Benefits of using boundaries:**
-- **Encapsulation**: Hides the implementation details of external systems behind a clean interface.
-- **Flexibility**: Allows for easy swapping or modification of external dependencies without impacting core logic.
+- **Three-Tier Architecture**: Divided into Presentation, Domain, and Data layers (e.g., frontend, application, database).
+- **BCE**:
+  - **Entity** = Domain objects from the Data layer.
+  - **Boundary** = Combines Presentation and Data access (without domain objects).
+  - **Control** = Application logic.
 
 ## How the ECB Pattern Works
 
@@ -67,6 +65,16 @@ ECB is ideal for:
 - **Event-driven systems** (e.g., message queues or user actions).
 - **Microservices architectures** with clear separation between logic and external systems.
 - **Highly decoupled systems** needing flexible business logic.
+
+## BCE vs MVC:
+
+- **Model (MVC)** ~ **Entity (BCE)**: Handles data and business logic.
+- **View (MVC)** ~ **Boundary (BCE)**: Manages user interfaces and external interactions.
+- **Controller (MVC)** ~ **Control (BCE)**: Processes logic and manages input/output interactions.
+
+## Key Differences:
+- **MVC** is common in web development, emphasizing separating the user interface from data logic.
+- **BCE** is broader, focusing on system-actor interactions and can be applied to systems without a user interface.
 
 ## Conclusion
 
