@@ -17,10 +17,10 @@
 
 | ACTION                        | MEMBER(S) | DEADLINE   |
 |-------------------------------|-----------|------------|
-| Software Architectural Pattern-(MVC)    | TS        | 17/09/2024 |
-| Software Architectural Pattern-(MVT)    | TM        | 17/09/2024 |
-| Software Architectural Pattern-(BCE)    | AN        | 17/09/2024 |
-| Software Architectural Pattern-(CQRS)   | SH        | 17/09/2024 |
+| Software Architectural Pattern-(MVC)    | TS        | 18/09/2024 |
+| Software Architectural Pattern-(MVT)    | TM        | 18/09/2024 |
+| Software Architectural Pattern-(BCE)    | AN        | 18/09/2024 |
+| Software Architectural Pattern-(CQRS)   | SH        | 18/09/2024 |
 
 ---
 <p align="center">
