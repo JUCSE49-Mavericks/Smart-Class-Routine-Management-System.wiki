@@ -10,7 +10,6 @@ The concept of MVCs was first introduced by **Trygve Reenskaug**, who proposed i
 <p align="center">
   <img src="images/MVC/MVC.PNG" alt="MVC"
 </p>
-***
 
 
 ***
