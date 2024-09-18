@@ -10,17 +10,28 @@ The concept of MVCs was first introduced by **Trygve Reenskaug**, who proposed i
 ## KEY COMPONENTS OF MVC
 
 **Model:** 
-> The backend that contains all the data logic. 
-> It directly manages the data, logic, and rules of the application.
->  The Model receives inputs from the Controller and updates itself and the View accordingly.
+   * The backend that contains all the data logic. 
+   * It directly manages the data, logic, and rules of the application.
+   *  The Model receives inputs from the Controller and updates itself and the View accordingly.
 
 **View:** 
-> The frontend or graphical user interface (GUI). 
-> It displays the data to the user and sends user commands to the Controller. 
-> The View only represents the Model's output to the user.
+   * The frontend or graphical user interface (GUI). 
+   * It displays the data to the user and sends user commands to the Controller. 
+   * The View only represents the Model's output to the user.
 
 **Controller:** 
-> The brains of the application that controls how data is displayed. 
-> The Controller acts as an intermediary between the Model and the View. 
-> It listens to the user input from the View, processes it (including invoking changes in the Model), and updates the View.
+   * The brains of the application that controls how data is displayed. 
+   * The Controller acts as an intermediary between the Model and the View. 
+   * It listens to the user input from the View, processes it (including invoking changes in the Model), and updates the View.
 
+## LAYERED STRUCTURE OF MVC
+  
+The MVC pattern follows a layered structure, with each layer having distinct responsibilities:
+
+**Presentation Layer (View):** Manages the visual representation and user interaction.
+
+**Business Logic Layer (Controller):** Processes user inputs, applies business rules, and manages the flow of data.
+
+**Data Layer (Model):** Manages data, including database interactions and state.
+
+![Layered architecture of MVC](images/MVC/layer.PNG)
