@@ -7,7 +7,11 @@ The concept of MVCs was first introduced by **Trygve Reenskaug**, who proposed i
 
 ## VISUAL REPRESENTATION
 
-![MVC Architectural Design Pattern](images/MVC/MVC.PNG)
+<p align="center">
+  <img src="images/MVC/MVC.PNG" alt="MVC"
+</p>
+***
+
 
 ***
 
@@ -40,7 +44,10 @@ The MVC pattern follows a layered structure, with each layer having distinct res
 
 **Data Layer (Model):** Manages data, including database interactions and state.
 
-![Layered architecture of MVC](images/MVC/layer.PNG)
+<p align="center">
+  <img src="images/MVC/layer.PNG" alt="Layered Architecture Of MVC"
+</p>
+
 
 ***
 
@@ -86,15 +93,6 @@ MVC is suitable when:
 
 ## MVC vs MVT vs ECB vs CQRS
 
-| Aspect        | MVC       | MVT        | ECB      | CQRS         |
-|---------------|-----------|------------|----------|--------------|
-|    | TS        | 18/09/2024 |
-| Software Architectural Pattern-(MVT)    | TM        | 18/09/2024 |
-| Software Architectural Pattern-(BCE)    | AN        | 18/09/2024 |
-| Software Architectural Pattern-(CQRS)   | SH        | 18/09/2024 |
-
-***
-
 | Aspect                   | MVC (Model-View-Controller)                                   | MVT (Model-View-Template)                                       | ECB (Entity-Control-Boundary)                                      | CQRS (Command Query Responsibility Segregation)                     |
 |--------------------------|--------------------------------------------------------------|-----------------------------------------------------------------|--------------------------------------------------------------------|---------------------------------------------------------------------|
 | **Advantages**           | - Clear separation of concerns                               | - Simplicity and readability due to template usage              | - Modular and highly reusable components                           | - Clearly separates read and write operations                       |
@@ -110,3 +108,19 @@ MVC is suitable when:
 | **Why MVC is Better**    | - Provides a clean separation between logic and presentation  | - Suitable for various platforms                                | - Better for complex UIs in real-time systems, but not as flexible | - Superior for maintaining code quality in complex projects         |
 |                          | - Allows independent development and testing of components    | - Limited scalability and flexibility in MVT                    | - Limited use cases compared to MVC                                | - Not always necessary for simpler applications                     |
 |                          | - Strong support and community                                |                                                                 |                                                                    |                                                                     |
+
+
+***
+
+## CONCLUSION
+
+The most attractive concept of the MVC pattern is separation of concerns.
+
+Modern web applications are very complex, and making a change can sometimes be a big headache.
+
+Managing the frontend and backend in smaller, separate components allows for the application to be scalable, maintainable, and easy to expand.
+
+## REFERENCES
+
+[FreeCodeCamp: Model-View-Controller](https://www.freecodecamp.org/news/the-model-view-controller-pattern-mvc-architecture-and-frameworks-explained/)
+
