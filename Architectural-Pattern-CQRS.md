@@ -9,17 +9,20 @@ The Command and Query Responsibility Segregation (CQRS) pattern separates read a
 ***
 
 ## Key Components of CQRS:
+
 Command Side (Write Model):
 * Commands: Requests to change system state (e.g., create, update, delete).
 * Command Handlers: Execute business logic for commands.
 * Aggregates: Ensure consistency and valid state transitions.
 * Write Database: Stores current state (can be normalized).
 * Event Sourcing (optional): Records state changes as events.
+
 Query Side (Read Model):
 * Queries: Requests to retrieve data.
 * Query Handlers: Fetch and return data from the read model.
 * Read Models: Denormalized data optimized for fast reads.
 * Read Database: Separate store optimized for querying.
+
 Infrastructure:
 * Command & Query Dispatchers: Route commands/queries to handlers.
 * Event Bus (optional): Syncs command and query models via events.
