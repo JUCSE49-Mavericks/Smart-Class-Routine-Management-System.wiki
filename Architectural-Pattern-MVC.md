@@ -65,7 +65,7 @@ MVC is suitable when:
 
 ## HOW MVC PATTERN WORKS?
 
-** 1. User Interaction:** The user interacts with the View.
+**1. User Interaction:** The user interacts with the View.
 
 **2. Controller Processing:** The Controller receives the input from the View and processes it.
 
