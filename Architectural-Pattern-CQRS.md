@@ -72,7 +72,20 @@ Query Side handles data retrieval operations:
 * Separating write from read activity leads to more efficient scaling of storage capacity based on real-world usage.
 ***
 
-CQRS VS MVC VS MCT VS BCE:
+## CQRS VS MVC VS MCT VS BCE:
+![Comparison](images/Compare(CQRS).png)
+
+***
+## Conclusion:
+
+Overall, CQRS is a powerful pattern when used in the right context, providing performance and scalability benefits while maintaining flexibility in handling complex operations. However, it should be used judiciously to avoid unnecessary complexity in simpler systems.
+
+***
+
+## References:
+* [Microsoft Azure CQRS Learning](https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs)
+
+* [Red hat](https://www.redhat.com/architect/pros-and-cons-cqrs)
 
 
 
