@@ -41,7 +41,7 @@
   - **Control** = Application logic.
 
 ---
-## `When to Use the ECB Pattern`
+## `When to Use the BCE Pattern`
 
 <p align="center">
   <img src="images/ECB/2.png" alt="check">
