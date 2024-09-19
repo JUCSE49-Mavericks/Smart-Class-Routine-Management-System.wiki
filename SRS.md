@@ -340,7 +340,7 @@ The functional requirements of the project include:
 - The system should allow the superuser to send a unique email link to each teacher, enabling them to input their preferred time ranges for each preferred working day. Upon clicking the link, teachers will be directed to a form where they can enter their time preferences for each day of the week.
 - At the end of each semester, the system will prompt teachers to either follow their previously submitted time preferences or modify them. 
 
-Confirmation:
+
 
 ### 7.4. **Generating Routine**
 - The system should allow the superuser to generate a class routine for a department. This routine must take into account teacher preferences, time slots, and room availability. It should allow flexible scheduling and provide options for both theory and lab classes, considering the number of classes per week and the specific room types required.
