@@ -12,6 +12,7 @@
 ## Decisions Needed
 - Decision on the Architectural Pattern that best suits the project.
 - Sketching a **DFD primarily** for the project.
+- Finalizing DB Schema for the project.
 
 ## General Items
 - Allocate 4/5 members for designing **DFD** of the project.
