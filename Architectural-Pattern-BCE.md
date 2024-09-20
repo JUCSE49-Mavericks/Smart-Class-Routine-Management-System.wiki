@@ -32,15 +32,7 @@
 - **Middle Layer (Control)**: Processes logic and interactions.
 - **Inner Layer (Entity)**: Contains core data structures.
 ---
-## `BCE vs Three-Tier Architecture:`
 
-- **Three-Tier Architecture**: Divided into Presentation, Domain, and Data layers (e.g., frontend, application, database).
-- **BCE**:
-  - **Entity** = Domain objects from the Data layer.
-  - **Boundary** = Combines Presentation and Data access (without domain objects).
-  - **Control** = Application logic.
-
----
 ## `When to Use the BCE Pattern`
 
 <p align="center">
