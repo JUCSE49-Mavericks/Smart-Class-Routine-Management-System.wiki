@@ -35,6 +35,10 @@ Docusaurus is a static-site generator. It builds a single-page application with 
 
 `npm install`: Installs all the dependencies for the project.
 
+For example if you choose the classic template and named your site as `my-website`, you will see the following files generated under a new directory `my-website/`:
+
+![project structure](images/Docusaurus/projectStructure.PNG)
+
 ### Start the development Server
   After installing start the development server with:
 
