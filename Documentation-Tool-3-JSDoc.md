@@ -97,12 +97,14 @@ Once installed, you can generate documentation by running JSDocs on your source 
 ---
 
 ## `Generating Documentation`
-_The generated documentation will be placed in an `**out**` folder by default. Open index.html inside this folder to view the documentation in your web browser._
+- The generated documentation will be placed in an `**out**` folder by default. 
+- Open index.html inside this folder to view the documentation in your web browser._
 
 <p align="center">
-  <img src="images/JSDoc/out.png" alt="Image 1" width="400" />
-  <img src="images/JSDoc//liveServer_indexhtml.png" alt="Image 2" width="400" />
+  <img src="images/JSDoc/out.png" alt="Image 1" width="400" hspace="20" />
+  <img src="images/JSDoc/liveServer_indexhtml.png" alt="Image 2" width="400" hspace="20" />
 </p>
+
 
 ---
 
