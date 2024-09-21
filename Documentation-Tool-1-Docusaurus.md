@@ -18,7 +18,7 @@ Docusaurus is a static-site generator. It builds a single-page application with 
   **Node.js Installation and Version Requirements**
   
   <p>
-    Ensure that you have <p> <a href="https://nodejs.org/en/download/prebuilt-installer" target="_blank"> Node.js</a> </p> version 18.0 or above and npm installed. You can check your current version by running:
+    Ensure that you have <a href="https://nodejs.org/en/download/prebuilt-installer" target="_blank"> Node.js</a> version 18.0 or above and npm installed. You can check your current version by running:
   </p>
   
   * **node -v**
