@@ -75,7 +75,7 @@ To install JSDoc, one can choose between global and local installation:
 
 ---
 
-## `Usage`
+## `Generating Documentation`
 
 Once installed, you can generate documentation by running JSDocs on your source files. 
 
@@ -96,8 +96,8 @@ Once installed, you can generate documentation by running JSDocs on your source 
    </p>
 ---
 
-## `Generating Documentation`
-- The generated documentation will be placed in an `**out**` folder by default. 
+## `Generating Documentation(cont.)`
+- The generated documentation will be placed in an **`out`** folder by default. 
 - Open index.html inside this folder to view the documentation in your web browser._
 
 <p align="center">
