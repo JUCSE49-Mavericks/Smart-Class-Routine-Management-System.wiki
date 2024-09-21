@@ -40,6 +40,8 @@ Docusaurus is a static-site generator. It builds a single-page application with 
 
  ![development](images/Docusaurus/development.PNG)
 
+By default, a browser window will open at <a href="http://localhost:3000">http://localhost:3000/</a>
+
 ### Building the project
   To build the static files for deployment, run
 
