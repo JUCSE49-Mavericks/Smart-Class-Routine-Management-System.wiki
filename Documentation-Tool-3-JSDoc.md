@@ -57,7 +57,7 @@ JSDoc comments are written above functions, methods, classes, or any other code 
 
 - **`Prerequsite`**
      
-     Before installing JSDoc, make sure Node.js is installed on your machine. 
+     Before installing JSDoc, make sure **Node.js** is installed on your machine. 
     
      Installation Link: [`Click Here`](https://nodejs.org/en)
 
