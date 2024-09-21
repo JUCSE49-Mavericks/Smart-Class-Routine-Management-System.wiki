@@ -64,7 +64,7 @@ To check that the update occurred successfully, run:
 
 ![check](images/Docusaurus/check.PNG)
 
-  <p>Click : <a href="https://www.youtube.com/watch?v=nE_8kRRnwZg" target="_self">Video Link</a>.</p>
+  <p>Click : <a href="https://www.youtube.com/watch?v=Fva2-U7QTsc&t=307s" target="_self">Video Link</a>.</p>
 
 
 ## Syntax to declare `docusaurus.config.js`
