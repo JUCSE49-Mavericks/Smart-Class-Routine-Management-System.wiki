@@ -54,6 +54,15 @@ JSDoc comments are written above functions, methods, classes, or any other code 
 
 ## `Installation`
 
+
+- **`Prerequsite`**
+     
+     Before installing JSDoc, make sure Node.js is installed on your machine. 
+    
+     Installation Link: [`Click Here`](https://nodejs.org/en)
+
+       
+
 To install JSDoc, one can choose between global and local installation:
 
 - **`Global Installation`**
