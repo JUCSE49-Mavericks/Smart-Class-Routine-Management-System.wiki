@@ -52,7 +52,7 @@ JSDoc comments are written above functions, methods, classes, or any other code 
 
 ---
 
-## `Installation`
+# `Installation`
 
 
 - **`Prerequsite`**
@@ -84,7 +84,7 @@ To install JSDoc, one can choose between global and local installation:
 
 ---
 
-## `Generating Documentation`
+# `Generating Documentation`
 
 Once installed, you can generate documentation by running JSDocs on your source files. 
 
@@ -105,7 +105,7 @@ Once installed, you can generate documentation by running JSDocs on your source 
    </p>
 ---
 
-## `Generating Documentation(cont.)`
+# `Generating Documentation(cont.)`
 - The generated documentation will be placed in an **`out`** folder by default. 
 - Open index.html inside this folder to view the documentation in your web browser._
 
