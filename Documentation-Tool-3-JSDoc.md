@@ -25,7 +25,7 @@ JSDoc comments are written above functions, methods, classes, or any other code 
 
      
    <p align="center">
-      <img src="images/JSDoc/sum.png" alt="check">
+      <img src="images/JSDoc/sum.png" alt="check"  width="450">
    </p>
 
 
@@ -33,7 +33,7 @@ JSDoc comments are written above functions, methods, classes, or any other code 
 
      The example shows how to use the fetchData function to fetch data from an `API` and handle both successful responses and errors.
    <p align="center">
-      <img src="images/JSDoc/nodejs.png" alt="check">
+      <img src="images/JSDoc/nodejs.png" alt="check"  width="450">
    </p>
   
 
