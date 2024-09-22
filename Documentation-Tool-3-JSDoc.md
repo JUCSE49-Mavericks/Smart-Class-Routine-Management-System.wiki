@@ -117,7 +117,7 @@ Once installed, you can generate documentation by running JSDocs on your source 
 
 
 ---
-# A Quick Guide to Generate Documentation
+# `A Quick Guide to Generate Documentation`
 
 
 ### `Step 1:` `Set Up Your Environment`
