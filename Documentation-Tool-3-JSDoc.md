@@ -116,6 +116,65 @@ Once installed, you can generate documentation by running JSDocs on your source 
 
 
 ---
+# A Quick Guide to Generate Documentation
+
+
+### `Step 1:` Set Up Your Environment
+
+- Make sure **Node.js** is installed on your system. You can download it from [nodejs.org](https://nodejs.org/).
+
+- Install **`jsdoc`** globally by running the following command:
+   <p align="center">
+      <img src="images/JSDoc/global_installation.png" alt="check">
+   </p>
+
+
+### `Step 2:` Create Your JavaScript File
+
+- At first, create a JavaScript file named `Akila.js` and add the following code:
+
+```javascript
+/**
+ * @author Akila Nipo
+ */
+
+/**
+ * Adds two numbers together and returns the sum.
+ * @param {number} n1 - The first value
+ * @param {number} n2 - The second value
+ * @returns {number} The summation of n1 & n2 i.e n1+n2
+ */
+function add(n1, n2) {
+    return n1 + n2;
+}
+```
+<p align="center"> <img src="images/JSDoc/akilajs.png" alt="Creating JavaScript File" /> </p> 
+
+---
+
+### `Step 3:` Generate Documentation Using JSDoc
+
+- Open your terminal and run the following command to generate the documentation:
+
+<p align="center"> <img src="images/JSDoc/akilajsrunningthroughterminal.png" alt="Creating JavaScript File" /> </p> 
+
+---
+
+### `Step 4:` Locate the Generated HTML File
+
+- After running the command, an **`out`** folder will be created containing an HTML file named  **`Akila.js.html`**.
+
+<p align="center"> <img src="images/JSDoc/openingliveserver11.png" alt="Creating JavaScript File" /> </p> 
+
+---
+
+### `Step 5:` Open the HTML File with Live Server
+
+- Open the **`Akila.js.html`** file using Live Server to view the documentation.
+
+<p align="center"> <img src="images/JSDoc/generateddocumentation1.png" alt="Creating JavaScript File" /> </p> 
+
+---
 
 ### `Advantages & Disadvantages`
 
