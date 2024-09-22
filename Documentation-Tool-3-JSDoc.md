@@ -103,7 +103,7 @@ Once installed, you can generate documentation by running JSDocs on your source 
   <p align="center">
       <img src="images/JSDoc/all_files_generation.png" alt="check">
    </p>
----
+
 
 # `Generating Documentation(cont.)`
 - The generated documentation will be placed in an **`out`** folder by default. 
@@ -150,7 +150,7 @@ function add(n1, n2) {
 ```
 <p align="center"> <img src="images/JSDoc/akilajs.png" alt="Creating JavaScript File"  width="400" /> </p> 
 
----
+
 
 ### `Step 3:` Generate Documentation Using JSDoc
 
@@ -158,7 +158,7 @@ function add(n1, n2) {
 
 <p align="center"> <img src="images/JSDoc/jsdocAkilajs.png" alt="Creating JavaScript File"/> </p> 
 
----
+
 
 ### `Step 4:` Locate the Generated HTML File
 
@@ -166,7 +166,7 @@ function add(n1, n2) {
 
 <p align="center"> <img src="images/JSDoc/openingliveserver11.png" alt="Creating JavaScript File"  width="400"/> </p> 
 
----
+
 
 ### `Step 5:` Open the HTML File with Live Server
 
