@@ -61,7 +61,7 @@ JSDoc comments are written above functions, methods, classes, or any other code 
     
      Installation Link: [`Click Here`](https://nodejs.org/en)
 
-       
+ ##      
 
 To install JSDoc, one can choose between global and local installation:
 
@@ -73,7 +73,7 @@ To install JSDoc, one can choose between global and local installation:
    <p align="center">
       <img src="images/JSDoc/global_installation.png" alt="check">
    </p>
-
+ ##
 
 - **`Local Installation`**
 
@@ -97,6 +97,7 @@ Once installed, you can generate documentation by running JSDocs on your source 
       <img src="images/JSDoc/single_file_generation.png" alt="check">
    </p>
 
+ ##
 - **`For All Files in a Directory`**
 
  
@@ -119,7 +120,7 @@ Once installed, you can generate documentation by running JSDocs on your source 
 # A Quick Guide to Generate Documentation
 
 
-### `Step 1:` Set Up Your Environment
+### `Step 1:` `Set Up Your Environment`
 
 - Make sure **Node.js** is installed on your system. You can download it from [nodejs.org](https://nodejs.org/).
 
@@ -128,8 +129,9 @@ Once installed, you can generate documentation by running JSDocs on your source 
       <img src="images/JSDoc/global_installation.png" alt="check">
    </p>
 
+##
 
-### `Step 2:` Create Your JavaScript File
+### `Step 2:` `Create Your JavaScript File`
 
 - At first, create a JavaScript file named `Akila.js` and add the following code:
 
@@ -150,25 +152,25 @@ function add(n1, n2) {
 ```
 <p align="center"> <img src="images/JSDoc/akilajs.png" alt="Creating JavaScript File"  width="400" /> </p> 
 
+##
 
-
-### `Step 3:` Generate Documentation Using JSDoc
+### `Step 3:` `Generate Documentation Using JSDoc`
 
 - Open your terminal and run the following command to generate the documentation:
 
 <p align="center"> <img src="images/JSDoc/jsdocAkilajs.png" alt="Creating JavaScript File"/> </p> 
 
+##
 
-
-### `Step 4:` Locate the Generated HTML File
+### `Step 4:` `Locate the Generated HTML File`
 
 - After running the command, an **`out`** folder will be created containing an HTML file named  **`Akila.js.html`**.
 
 <p align="center"> <img src="images/JSDoc/openingliveserver11.png" alt="Creating JavaScript File"  width="400"/> </p> 
 
+##
 
-
-### `Step 5:` Open the HTML File with Live Server
+### `Step 5:` `Open the HTML File with Live Server`
 
 - Open the **`Akila.js.html`** file using Live Server to view the documentation.
 
