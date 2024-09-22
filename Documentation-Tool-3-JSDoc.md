@@ -55,7 +55,7 @@ JSDoc comments are written above functions, methods, classes, or any other code 
 # `Installation`
 
 
-### **`Prerequsite`**
+- **`Prerequsite`**
      
      Before installing JSDoc, make sure **Node.js** is installed on your machine. 
     
@@ -65,7 +65,7 @@ JSDoc comments are written above functions, methods, classes, or any other code 
 
 To install JSDoc, one can choose between global and local installation:
 
-### **`Global Installation`**
+- **`Global Installation`**
 
      To install JSDoc globally on local machine, use the following command. This allows you to run JSDoc from any directory.
 
@@ -75,7 +75,7 @@ To install JSDoc, one can choose between global and local installation:
    </p>
 
 
-### **`Local Installation`**
+- **`Local Installation`**
 
      To install JSDoc locally within  project, use this command. This ensures it's only available in the project where it's installed.
    <p align="center">
