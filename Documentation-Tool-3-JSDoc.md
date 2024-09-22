@@ -165,7 +165,7 @@ function add(n1, n2) {
 
 - After running the command, an **`out`** folder will be created containing an HTML file named  **`Akila.js.html`**.
 
-<p align="center"> <img src="images/JSDoc/openingliveserver11.png" alt="Creating JavaScript File"  width="400"/> </p> 
+<p align="center"> <img src="images/JSDoc/openingliveserver11.png" alt="Creating JavaScript File" /> </p> 
 
 ---
 
@@ -174,7 +174,7 @@ function add(n1, n2) {
 - Open the **`Akila.js.html`** file using Live Server to view the documentation.
 
 <p align="center"> <img src=" images/JSDoc/generateddocumentation1.png
-" alt="Creating JavaScript File"  width="400" /> </p> 
+" alt="Creating JavaScript File"/> </p> 
 
 ---
 
