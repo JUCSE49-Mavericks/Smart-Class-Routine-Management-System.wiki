@@ -156,7 +156,7 @@ function add(n1, n2) {
 
 - Open your terminal and run the following command to generate the documentation:
 
-<p align="center"> <img src="images/JSDoc/ jsdocAkilajs.png" alt="Creating JavaScript File"/> </p> 
+<p align="center"> <img src="images/JSDoc/jsdocAkilajs.png" alt="Creating JavaScript File"/> </p> 
 
 ---
 
@@ -172,7 +172,7 @@ function add(n1, n2) {
 
 - Open the **`Akila.js.html`** file using Live Server to view the documentation.
 
-<p align="center"> <img src="images/JSDoc/generatedDocumentation.png" alt="Creating JavaScript File"/> </p> 
+<p align="center"> <img src="images/JSDoc/generatedDocumentation.png" alt="Creating JavaScript File" width="500"/> </p> 
 
 ---
 
