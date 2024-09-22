@@ -209,7 +209,7 @@ In summary, JSDoc improves code clarity and generates API docs but requires ongo
 | 6  | **Customization**           | Template and plugin support         | Less customizable                    | Highly customizable with React         |
 | 7  | **Updates**                 | Regular updates                     | Less frequent updates                | Actively maintained                    |
 
-
+---
 
 ---
 
