@@ -173,7 +173,7 @@ function add(n1, n2) {
 
 - Open the **`Akila.js.html`** file using Live Server to view the documentation.
 
-<p align="center"> <img src=" images/JSDoc/generateddocumentation1.png
+<p align="center"> <img src="images/JSDoc/generateddocumentation1.png
 " alt="Creating JavaScript File"/> </p> 
 
 ---
