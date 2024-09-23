@@ -177,20 +177,20 @@ function add(n1, n2) {
 <p align="center"> <img src="images/JSDoc/generatedDocumentation.png" alt="Creating JavaScript File" /> </p> 
 
 ---
----
-# `Why to choose JSDOC?`
----
----
-# `JSDoc vs. Docusaurus` 
-##  `Dynamic vs. Static Documentation`
 
-## `Docusaurus`:
+# `Why to choose JSDOC?`
+
+## **`JSDoc vs. Docusaurus`**
+
+###  `Dynamic vs. Static Documentation`
+
+#### `Docusaurus`:
 - **`Manual Documentation`**:       Documentation is _**written manually**_ in Markdown and remains unchanged until updated.
 
 - **`Ideal Use Case`**:             Suited for project-level **`guides`** and **`tutorials`**, where the _content does not frequently change_.
 
 
-## `JSDoc`:
+#### `JSDoc`:
 - **`Automated Documentation`**: 
      _**Automatically generates**_ documentation directly from code comments.
 
@@ -198,18 +198,18 @@ function add(n1, n2) {
 - **`Best For`**: **`API`** and **`code-level`** documentation, ensuring the documentation stays in sync with your codebase.
 
 ---
----
-# `JSDoc vs. ESDoc`
+## **`JSDoc vs. ESDoc`**
 
-## 1) `Community and Support`
+
+
+### 1) `Community and Support`
 
 - **`JSDoc`**: Strong community support with _**frequent updates**_ and a _**large plugin**_ ecosystem.
 
 - **`ESDoc`**: _**Smaller community**_, _**less frequent updates**_ with limited adoption.
 
----
 
-## 2) `Plugins and Extensibility`
+### 2) `Plugins and Extensibility`
 
 - **`JSDoc`**: Highly extensible & offers numerous templates and plugins for customization.
 - **`ESDoc`**: Limited plugin support, offers less versatility compared to JSDoc.
