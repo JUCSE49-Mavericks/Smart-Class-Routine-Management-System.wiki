@@ -34,8 +34,7 @@ let hasSubmitted = false;
     ```js
     const MAX_USERS = 100;
 const BASE_API_URL = "https://example.com/api";
-
-    ```
+```
 
 ## **1.4 Class Naming:**
 - **Class names should follow the PascalCase format.**  
@@ -47,8 +46,7 @@ const BASE_API_URL = "https://example.com/api";
           this.userAge = userAge;
       }
 }
-
-    ```
+ ```
 
 - **Method names within classes should use camelCase.**
 
@@ -59,9 +57,8 @@ const BASE_API_URL = "https://example.com/api";
   function calculateTotalAmount() {
       // Implementation here
 }
-
-    }
-    ```
+ }
+```
 
 ## **1.6 Booleans:**
 - **Prefix boolean variables with is, has, can, etc.**  
@@ -72,8 +69,7 @@ const BASE_API_URL = "https://example.com/api";
 function hasAccess(userId) {
       // Implementation here
 }
-
-    ```
+```
 
 ---
 
