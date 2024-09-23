@@ -27,7 +27,7 @@
 
     ```js
     let examRoll, studentIdentifier;
-   let hasSubmitted = false;
+    let hasSubmitted = false;
     ```
 
 ## **1.3 Constants:**
@@ -66,14 +66,16 @@
 
 ## **1.6 Booleans:**
 - **Prefix boolean variables with is, has, can, etc.**  
-  - **Example:**  
+  - **Example:** 
+
+ 
     ```js
    
     let isLoggedIn = false;
-function hasAccess(userId) {
-      // Implementation here
-}
-```
+    function hasAccess(userId) {
+    // Implementation here
+    }
+    ```
 
 ---
 
