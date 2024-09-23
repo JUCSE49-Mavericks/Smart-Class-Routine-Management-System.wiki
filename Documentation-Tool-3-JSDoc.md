@@ -181,8 +181,7 @@ function add(n1, n2) {
 # `Why to choose JSDOC?`
 ---
 ---
-# `JSDoc vs. Docusaurus : Why to Choose JSDoc?`
-
+# `JSDoc vs. Docusaurus` : 
 ##  `Dynamic vs. Static Documentation`
 
 ## `Docusaurus`:
@@ -200,7 +199,7 @@ function add(n1, n2) {
 
 ---
 ---
-# `JSDoc vs. ESDoc: Why to Choose JSDoc?`
+# `JSDoc vs. ESDoc`:
 
 ## 1) `Community and Support`
 
