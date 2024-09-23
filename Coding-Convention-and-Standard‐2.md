@@ -325,11 +325,11 @@
 # **8. Class Member Organization**
 
 ## **Suggested Order:**
-- **1. Static Members:**
+ **1. Static Members:**
    - **Static properties**
    - **Static methods**
 
-- **2. Instance Members:**
+ **2. Instance Members:**
     - **Private members**
     -**Protected members**
     - **Public properties**
