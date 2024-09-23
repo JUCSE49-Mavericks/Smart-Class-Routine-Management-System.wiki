@@ -6,7 +6,7 @@
 # **1. Naming Principles**
 
 ## **1.1 General Guidelines:**
-- Choose concise and descriptive names for clarity.
+- **Choose concise and descriptive names for clarity.**
 - **Avoid:**
   
     ```js
@@ -20,12 +20,12 @@
 
 - **Capitalize entire acronyms in camelCase (e.g., HttpRequest).**
 
-## **1.2 Variables:**
+## **1.2 Variable Names:**
 - **Use `camelCase` for variable and function names.**  
   - **Example:**  
     ```js
-    let examRoll, studentId;
-    let isSubmitted = false;
+   let examRoll, studentIdentifier;
+let hasSubmitted = false;
     ```
 
 ## **1.3 Constants:**
@@ -33,40 +33,46 @@
   - **Example:**  
     ```js
     const MAX_USERS = 100;
-    const API_URL = "https://example.com/api";
+const BASE_API_URL = "https://example.com/api";
+
     ```
 
-## **1.4 Classes:**
-- **Follow PascalCase for class names.**  
+## **1.4 Class Naming:**
+- **Class names should follow the PascalCase format.**  
   - **Example:**  
     ```js
-    class UserProfile {
-      constructor(name, age) {
-        this.name = name;
-        this.age = age;
+   class UserProfile {
+      constructor(userName, userAge) {
+          this.userName = userName;
+          this.userAge = userAge;
       }
-    }
+}
+
     ```
 
-- **Class properties and methods should use camelCase.**
+- **Method names within classes should use camelCase.**
 
-## **1.5 Functions:**
-- **Use `camelCase` for function names.**  
+## **1.5 Function Naming:**
+- **Use clear, descriptive camelCase for function names.**  
   - **Example:**  
     ```js
-    function calculateTotalPrice() {
-      // Logic here
+  function calculateTotalAmount() {
+      // Implementation here
+}
+
     }
     ```
 
 ## **1.6 Booleans:**
-- **Prefix boolean variables or methods with `is`.**  
+- **Prefix boolean variables with is, has, can, etc.**  
   - **Example:**  
     ```js
+   
     let isLoggedIn = false;
-    function isUserActive(userId) {
-      // Logic here
-    }
+function hasAccess(userId) {
+      // Implementation here
+}
+
     ```
 
 ---
