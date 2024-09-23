@@ -111,7 +111,7 @@
 
     ```
 
-## **2.3Spacing and Blank Lines:**
+## **2.3 Spacing and Blank Lines:**
 - **Use blank lines to separate logical blocks of code.**
   - **Example:**
     ```js
@@ -155,35 +155,37 @@
 
 # **3. Comments and Documentation**
 
-## **3.1 Comments:**
-- **Use comments to explain complex logic.**
+## **3.1 Commenting Best Practices:**
+- **Use comments to clarify complex code logic.**
   - **Single-line comments:**  
     ```js
-    // Increment the count by 1
-    count += 1;
+    // Increment the count
+    count++;
+
     ```
 
 - **Multi-line comments:**  
     ```js
-    /*
-     * This is a longer comment that explains
-     * multiple steps in the code.
-     */
+     /*
+    * This section handles user authentication
+    * and session management.
+    */
     ```
 
-## **3.2 Documentation Strings:**
-- **Write JSDoc-style documentation for public functions and classes.**
+## **3.2 Documentation Comments:**
+- **Utilize JSDoc style for documenting functions and classes.**
   - **Example:**
     ```js
-    /**
-     * Calculates the sum of two numbers.
-     * @param {number} a - The first number.
-     * @param {number} b - The second number.
-     * @returns {number} The sum of `a` and `b`.
-     */
-    function calculateSum(a, b) {
+     /**
+    * Adds two numbers together.
+    * @param {number} a - The first number.
+    * @param {number} b - The second number.
+    * @returns {number} The sum of `a` and `b`.
+    */
+     function add(a, b) {
       return a + b;
-    }
+     }
+
     ```
 
 ---
