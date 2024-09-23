@@ -23,42 +23,46 @@
 ## **1.2 Variable Names:**
 - **Use `camelCase` for variable and function names.**  
   - **Example:**  
+
+
     ```js
-   let examRoll, studentIdentifier;
-let hasSubmitted = false;
+    let examRoll, studentIdentifier;
+   let hasSubmitted = false;
     ```
 
 ## **1.3 Constants:**
 - **Use `UPPERCASE_WITH_UNDERSCORES` for constants.**  
   - **Example:**  
+
     ```js
     const MAX_USERS = 100;
-const BASE_API_URL = "https://example.com/api";
-```
+    const BASE_API_URL = "https://example.com/api";
+    ```
 
 ## **1.4 Class Naming:**
 - **Class names should follow the PascalCase format.**  
   - **Example:**  
+
     ```js
-   class UserProfile {
-      constructor(userName, userAge) {
-          this.userName = userName;
-          this.userAge = userAge;
-      }
-}
- ```
+    class UserProfile {
+    constructor(userName, userAge) {
+    this.userName = userName;
+    this.userAge = userAge;}}
+    ```
 
 - **Method names within classes should use camelCase.**
 
 ## **1.5 Function Naming:**
 - **Use clear, descriptive camelCase for function names.**  
-  - **Example:**  
+  - **Example:** 
+
+ 
     ```js
-  function calculateTotalAmount() {
-      // Implementation here
-}
- }
-```
+    function calculateTotalAmount() {
+    // Implementation here
+    }
+    }
+    ```
 
 ## **1.6 Booleans:**
 - **Prefix boolean variables with is, has, can, etc.**  
