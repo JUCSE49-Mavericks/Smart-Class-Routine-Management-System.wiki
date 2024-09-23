@@ -184,13 +184,13 @@ function add(n1, n2) {
 
 ###  `Dynamic vs. Static Documentation`
 
-#### `Docusaurus`:
+#### **`Docusaurus`**:
 - **`Manual Documentation`**:       Documentation is _**written manually**_ in Markdown and remains unchanged until updated.
 
 - **`Ideal Use Case`**:             Suited for project-level **`guides`** and **`tutorials`**, where the _content does not frequently change_.
 
 
-#### `JSDoc`:
+#### **`JSDoc`**:
 - **`Automated Documentation`**: 
      _**Automatically generates**_ documentation directly from code comments.
 
