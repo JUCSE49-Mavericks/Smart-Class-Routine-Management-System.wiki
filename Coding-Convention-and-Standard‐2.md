@@ -243,123 +243,131 @@
 
 ---
 
-# **6. Member Access and Modifiers**
+# **6. Member Access and Visibility**
 
 ## **6.1 Public Members:**
-- Public properties and methods use standard naming conventions.
+- **Follow standard naming conventions for public properties and methods.**
   - **Example:**
     ```js
-    class User {
-        constructor(name, age) {
-            this.name = name; // public
-            this.age = age;   // public
-        }
+     class User {
+      constructor(name, age) {
+          this.name = name; // public
+          this.age = age;   // public
+      }
 
-        displayInfo() {
-            console.log(`Name: ${this.name}, Age: ${this.age}`);
-        }
-    }
+      displayInfo() {
+          console.log(`Name: ${this.name}, Age: ${this.age}`);
+      }
+      }
+
     ```
 
 ## **6.2 Protected Members (Convention):**
-- **Prefix with `_` to indicate "protected" members.**
+- **Use a leading underscore _ to indicate protected members.**
   - **Example:**
     ```js
-    class Car {
-        constructor(brand) {
-            this._brand = brand; // "protected" (by convention)
-        }
-    }
+      class Vehicle {
+      constructor(brand) {
+          this._brand = brand; // "protected" (by convention)
+      }
+      }
+
     ```
 
 ## **6.3 Private Members:**
-- **Use `#` to declare private members.**
+- **Use # to define private class members.**
   - **Example:**
     ```js
-    class BankAccount {
-        #balance = 0; // private
+      class BankAccount {
+      #balance = 0; // private
 
-        deposit(amount) {
-            this.#balance += amount;
-        }
-    }
+       deposit(amount) {
+          this.#balance += amount;
+       }
+     }
+
     ```
 
 ---
 
 # **7. Error Handling**
 
-## **7.1 try/catch:**
-- **Use try/catch for error handling.**
+## **7.1 using try/catch:**
+- **Utilize try/catch for error management.**
   - **Example:**
     ```js
-    try {
-        let result = riskyOperation();
-    } catch (error) {
-        console.error('Operation failed', error);
-    }
+      try {
+      let result = riskyOperation();
+      } catch (error) {
+      console.error('An error occurred:', error);
+      }
+
     ```
 
-## **7.2 Promises:**
-- **Handle promises using `.then()`/`.catch()` or `async/await`.**
+## **7.2 Promise Handling:**
+- **Use async/await for cleaner handling of asynchronous operations.**
   - **Example:**
     ```js
-    async function fetchData() {
-        try {
-            let response = await fetch('/api/data');
-            let data = await response.json();
-            console.log(data);
-        } catch (error) {
-            console.error('Fetching failed', error);
-        }
-    }
+     async function fetchData() {
+      try {
+          let response = await fetch('/api/data');
+          let data = await response.json();
+          console.log(data);
+      } catch (error) {
+          console.error('Fetch failed:', error);
+      }
+     }
+
     ```
 
 ---
 
-# **8. Class Member Order**
+# **8. Class Member Organization**
 
-## **Member Order:**
-1. Static properties
-2. Static methods
-3. Instance properties
-4. Constructor
-5. Public instance methods
-6. Private/Protected methods
+## **Suggested Order:**
+**1. Static Members:**
+   **Static properties**
+   **Static methods**
+
+**2. Instance Members:**
+     **Private members**
+     **Protected members**
+     **Public properties**
+     **Constructor**
+     **Public methods**
 
 ## **Example:**
 ```js
 class User {
-    // 1. Static properties
-    static MIN_AGE = 18;
+      static MIN_AGE = 18;
 
-    // 2. Static methods
-    static isValidAge(age) {
-        return age >= User.MIN_AGE;
-    }
+      static isValidAge(age) {
+          return age >= User.MIN_AGE;
+      }
 
-    // 3. Instance properties
-    _balance; // protected (convention)
-    #password; // private
+      #password; // private member
+      _balance;  // protected member
 
-    // 4. Constructor
-    constructor(name, age, password) {
-        this.name = name;
-        this.age = age;
-        this.#password = password;
-        this._balance = 0;
-    }
+      constructor(name, age, password) {
+          this.name = name;
+          this.age = age;
+          this.#password = password;
+          this._balance = 0;
+      }
 
-    // 5. Public methods
-    deposit(amount) {
-        this._balance += amount;
-    }
+      deposit(amount) {
+          this._balance += amount;
+      }
 
-    // 6. Private/Protected methods
-    #resetPassword(newPassword) {
-        this.#password = newPassword;
-    }
+      getBalance() {
+          return this._balance;
+      }
+
+      #checkPassword(input) {
+          return this.#password === input;
+      }
 }
+
 ```
 
 ---
