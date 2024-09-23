@@ -469,15 +469,21 @@ class User {
 ## **10.3 Consolidated DOM Access:**
 - **Aggregate DOM reads and writes to enhance speed.**
   - **Example:**
-    ```js
-      // Less efficient
-      element.style.width = '100px';
-      element.style.height = '200px';
 
-      // More efficient
-      element.style.cssText = 'width: 100px; height: 200px;';
+
+
+
+    ```js
+         // Less efficient
+        element.style.width = '100px';
+        element.style.height = '200px';
+
+       // More efficient
+       element.style.cssText = 'width: 100px; height: 200px;';
 
     ```
+
+
 
 ## **10.4 Efficient Event Management:**
 - **Implement event delegation for dynamic elements to manage event listeners.**
@@ -494,6 +500,9 @@ class User {
 ## **10.5 Throttle and Debounce Techniques:**
 - **Utilize throttling or debouncing for performance-sensitive functions like scroll or resize.**
   - **Example with lodash:**
+
+
+
     ```js
       window.addEventListener('scroll', _.throttle(() => {
        console.log('Scroll event triggered.');
