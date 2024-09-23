@@ -102,31 +102,33 @@
     ```
 
 ## **2.2 Maximum Line Length:**
-- **Limit lines to 80 characters.**  
+- **Limit lines to 80 characters for better readability.**  
   - **Example:**
     ```js
     const totalIncome = baseIncome
-        + investmentIncome
-        - expenses;
+      + additionalIncome
+      - expenses;
+
     ```
 
-## **2.3 Blank Lines:**
-- **Use blank lines to separate sections of code for clarity.**
+## **2.3Spacing and Blank Lines:**
+- **Use blank lines to separate logical blocks of code.**
   - **Example:**
     ```js
-    // Function 1
-    function fetchData() {
-      // logic
-    }
+    // Data retrieval function
+    function fetchUserData() {
+      // logic here
+     }
 
-    // Function 2
-    function processData() {
-      // logic
-    }
+    // Data processing function
+    function processUserData() {
+      // logic here
+     }
+
     ```
 
 ## **2.4 Whitespace in Expressions and Statements:**
-- **Avoid extraneous whitespace.**
+- **Keep whitespace clean and consistent.**
   - **Correct:**
     ```js
     const result = (x + y) * z;
@@ -137,15 +139,16 @@
     ```
 
 ## **2.5 Use of Semicolons:**
-- **Always use semicolons** to avoid potential pitfalls due to automatic semicolon insertion (ASI).
+- **Always terminate statements with semicolons.**
   - **Example:**
     ```js
-    let totalPrice = 100;
-    let taxRate = 0.05;
+     let totalCost = 100;
+     let salesTaxRate = 0.05;
 
-    function calculateTax(price, taxRate) {
-        return price * taxRate;
-    }
+      function calculateSalesTax(amount, rate) {
+      return amount * rate;
+      }
+
     ```
 
 ---
