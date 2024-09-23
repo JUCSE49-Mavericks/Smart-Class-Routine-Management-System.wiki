@@ -79,23 +79,26 @@
 
 ---
 
-# **2. Code Layout**
+# **2. Code Formatting**
 
 ## **2.1 Indentation:**
-- **Use 4 spaces for indentation.**
+- **Use 6 spaces for indentation to enhance readability.**
   - **Example:**
+
+
     ```js
-    function calculateTotalPrice(price, taxRate) {
-        let tax = price * taxRate;
-        let total = price + tax;
-        return total;
+    function calculateTotal(price, tax) {
+      let taxAmount = price * tax;
+      let totalAmount = price + taxAmount;
+      return totalAmount;
+     }
+
+     if (totalAmount > 100) {
+      console.log('Expensive item');
+     } else {
+      console.log('Affordable item');
     }
 
-    if (total > 100) {
-        console.log('High price');
-    } else {
-        console.log('Reasonable price');
-    }
     ```
 
 ## **2.2 Maximum Line Length:**
