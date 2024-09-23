@@ -438,10 +438,12 @@ class User {
 
  ```
 
+
 ## **10.2 Batch DOM Updates:**
 
 - **Reduce reflows by batching DOM manipulations.**
 	- **Example:**
+
 
 
    ```js
