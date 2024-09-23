@@ -177,40 +177,70 @@ function add(n1, n2) {
 <p align="center"> <img src="images/JSDoc/generatedDocumentation.png" alt="Creating JavaScript File"/> </p> 
 
 ---
+---
+# `Why to choose JSDOC?`
+---
+---
+# `JSDoc vs. Docusaurus : Why to Choose JSDoc?`
 
-### `Advantages & Disadvantages`
+##  `Dynamic vs. Static Documentation`
 
-**Advantages**
-- Enhances code readability with inline documentation.
-- Auto-generates structured HTML docs.
-- Integrates with TypeScript for custom types.
-- Allows code examples to ease learning.
-- Flags deprecated code for better guidance.
+## `Docusaurus`:
+- **`Manual Documentation`**:       Documentation is _**written manually**_ in Markdown and remains unchanged until updated.
 
-**Disadvantages**
-- Requires regular updates to comments.
-- Overhead for small projects.
-- Local setup can be complex.
+- **`Ideal Use Case`**:             Suited for project-level **`guides`** and **`tutorials`**, where the _content does not frequently change_.
 
-In summary, JSDoc improves code clarity and generates API docs but requires ongoing maintenance and can have a complex setup.
 
+## `JSDoc`:
+- **`Automated Documentation`**: 
+     _**Automatically generates**_ documentation directly from code comments.
+
+
+- **`Best For`**: **`API`** and **`code-level`** documentation, ensuring the documentation stays in sync with your codebase.
+
+---
+---
+# `JSDoc vs. ESDoc: Why to Choose JSDoc?`
+
+## 1) `Community and Support`
+
+- **`JSDoc`**: Strong community support with _**frequent updates**_ and a _**large plugin**_ ecosystem.
+
+- **`ESDoc`**: _**Smaller community**_, _**less frequent updates**_ with limited adoption.
 
 ---
 
-### `JSDoc vs. ESDoc vs. Docusaurus`
+## 2) `Plugins and Extensibility`
 
-| #  | Feature                    | JSDoc                                | ESDoc                                | Docusaurus                              |
-|----|----------------------------|--------------------------------------|--------------------------------------|----------------------------------------|
-| 1  | **Purpose**                 | API docs from code comments          | Modern JS (ES6+) API documentation   | Content-rich documentation websites    |
-| 2  | **Ease of Setup**           | Simple setup                        | Moderate, extra config for features  | Complex, requires static site setup    |
-| 3  | **Documentation Type**      | API docs from comments               | Detailed modern JS API docs          | Manual and content-focused docs        |
-| 4  | **Modern JavaScript Support**| Basic, extendable with plugins       | Strong ES6+ support                  | N/A (content-focused)                  |
-| 5  | **Community**               | Large, many plugins                 | Smaller, less active                 | Growing, strong in React               |
-| 6  | **Customization**           | Template and plugin support         | Less customizable                    | Highly customizable with React         |
-| 7  | **Updates**                 | Regular updates                     | Less frequent updates                | Actively maintained                    |
+- **`JSDoc`**: Highly extensible & offers numerous templates and plugins for customization.
+- **`ESDoc`**: Limited plugin support, offers less versatility compared to JSDoc.
+
+### `Some JSDoc Plugins`
+#### i) `JSDoc Default Plugins`:
+
+- **Markdown Support** : Converts JSDoc _comments into Markdown_, making documentation easy to read and share, especially on platforms like _****GitHub.****_
+Click [**jsdoc/plugin-markdown**](https://github.com/jsdoc/jsdoc)
+
+- **JSDoc GitHub Action**: [**JSDoc GitHub Action**](https://github.com/andstor/jsdoc-action)
+
+#### ii) `Community Plugins`:
+- **JSDoc-to-Markdown**: - Converts JSDoc comments into **`Markdown files`**, which can be used to generate **`README files`** or other documentation formats. Click [**jsdoc-to-markdown**](https://github.com/jsdoc2md/jsdoc-to-markdown) 
+
+#### iii) `Templates`:
+JSDoc provides a range of customizable templates that enhance documentation quality and usability, improving readability and user experience for API documentation.
+
+-  [**JaguarJS**](https://github.com/davidshimjs/jaguarjs-jsdoc)
+-  [**DocStrap**](https://github.com/docstrap/docstrap)
+-  [**JSDoc3Template**](https://github.com/DBCDK/jsdoc3Template)
+-  [**Minami**](https://github.com/Nijikokun/minami)
+-  [**Docdash**](https://github.com/clenemt/docdash)
+-  [**TUI JSDoc Template**](https://github.com/nhnent/tui.jsdoc-template)
+-  [**Better-Docs**](https://github.com/SoftwareBrothers/better-docs)
+-  [**More JSDoc Templates**](https://github.com/jsdoc/jsdoc?tab=readme-ov-file)
+
 
 ---
-
 ---
 
 ## `References`:[Click Here](https://medium.com/@martink_rsa/js-docs-a-quickstart-guide-da6ce5df4a73)
+***
