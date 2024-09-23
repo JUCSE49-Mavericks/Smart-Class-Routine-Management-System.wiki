@@ -330,11 +330,11 @@
    - **Static methods**
 
  **2. Instance Members:**
-    - **Private members**
-    -**Protected members**
-    - **Public properties**
-    - **Constructor**
-     -**Public methods**
+   - **Private members**
+   - **Protected members**
+   - **Public properties**
+   - **Constructor**
+   - **Public methods**
 
 ## **Example:**
 ```js
@@ -506,7 +506,7 @@ class User {
 # **11. Security Guidelines**
 
 ## **11.1 Avoid Using eval():**
-- **eval() poses security risks and should be avoided.
+- **eval() poses security risks and should be avoided.**
   - **Example:**
     ```js
         // Unsafe:
@@ -589,8 +589,8 @@ class User {
 
 # 13. **References**
 
-1. **[Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)**  
-      Comprehensive guide with industry best practices for JavaScript.
+1. **[Comprehensive guide with industry best practices for JavaScript.](https://github.com/airbnb/javascript)**  
+     
 
 2. **[Google JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html)**  
    Google's official JavaScript style guide, focusing on clarity, consistency, and simplicity in JavaScript code.
