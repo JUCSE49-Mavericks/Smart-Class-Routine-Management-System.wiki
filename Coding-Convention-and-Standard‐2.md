@@ -592,26 +592,26 @@ class User {
 1. **[Comprehensive guide with industry best practices for JavaScript.](https://github.com/airbnb/javascript)**  
      
 
-2. **[Google JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html)**  
-   Google's official JavaScript style guide, focusing on clarity, consistency, and simplicity in JavaScript code.
+2. **[Official style guide from Google, emphasizing clean, readable code.](https://google.github.io/styleguide/jsguide.html)**  
+  
 
-3. **[MDN Web Docs: JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)**  
-   Comprehensive and up-to-date documentation on JavaScript, maintained by Mozilla.
+3. **[Authoritative JavaScript documentation from Mozilla.](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)**  
+   
 
-4. **[ECMAScript 2022 (ES13)](https://tc39.es/ecma262/)**  
-   The latest edition of the ECMAScript language specification, which standardizes JavaScript.
+4. **[The latest ECMAScript specification outlining JavaScript standards.](https://tc39.es/ecma262/)**  
+  
 
-5. **[JSDoc Documentation](https://jsdoc.app/)**  
-   Official documentation for JSDoc, a popular tool for generating documentation from JavaScript comments.
+5. **[Tool for generating documentation from JavaScript comments.](https://jsdoc.app/)**  
+  
 
-6. **[Node.js Best Practices](https://github.com/goldbergyoni/nodebestpractices)**  
-   A community-driven guide to best practices for Node.js development, including error handling, performance, and code structure.
+6. **[Community-driven guide on best practices for Node.js applications.](Node.js Best Practices)**  
+ 
 
-7. **[JavaScript Info](https://javascript.info/)**  
-   A modern tutorial on JavaScript, covering both fundamental and advanced topics in depth.
+7. **[In-depth tutorial for mastering modern JavaScript.](JavaScript Info)**  
 
-8. **[Prettier](https://prettier.io/docs/en/options.html)**  
-   A code formatting tool that enforces a consistent style across JavaScript codebases.
+
+8. **[Documentation for Prettier, a tool to enforce consistent code formatting.](Prettier Documentation)**  
+   
 
 
 
