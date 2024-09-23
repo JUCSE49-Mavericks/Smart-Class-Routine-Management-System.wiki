@@ -896,7 +896,7 @@ By including a README file, you enhance the documentation with important context
 - **[Getting Started with ESDoc](https://esdoc.org/v0.5/)**
   - A quick start to documenting JavaScript with ESDoc.
 
-- **[Using Namepaths with ESDoc](https://esdoc.org/manual/namepath.html)**
+- **[Using Namepaths with ESDoc](https://esdoc.org/manual/feature.html)**
   - A guide to using namepaths with ESDoc.
 
 - **[Command-line Arguments to ESDoc](https://esdoc.org/manual/command-line.html)**
