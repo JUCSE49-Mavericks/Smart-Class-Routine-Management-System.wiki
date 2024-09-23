@@ -1,4 +1,4 @@
-## Author: 
+## Author: [Umma Sumaiya Jahan](https://github.com/Akila-Nipo/Smart-Class-Routine-Management-System/wiki/Sumaiya-Page)
 
 ---
 
@@ -203,7 +203,7 @@
     ```
 
 ## **4.2 Function Declarations:**
-- **Use traditional function declarations when hoisting is required, and arrow functions for concise syntax.
+- **Use traditional function declarations when hoisting is required, and arrow functions for concise syntax.**
   - **Example:**
     ```js
     // Traditional function
@@ -221,7 +221,7 @@
 # **5. Object and Array Manipulation**
 
 ## **5.1 Destructuring Assignment:**
-- **Use destructuring for more readable code.
+- **Use destructuring for more readable code.**
   - **Example:**
     ```js
      const user = { name: 'Alice', age: 25 };
@@ -233,7 +233,7 @@
     ```
 
 ## **5.2 Spread and Rest Operators:**
-- **Utilize the spread operator for array and object manipulation.
+- **Utilize the spread operator for array and object manipulation.**
   - **Example:**
     ```js
      const updatedUser = { ...user, address: '123 Main St' };
