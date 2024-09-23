@@ -33,7 +33,7 @@ JSDoc comments are written above functions, methods, classes, or any other code 
 
      The example shows how to use the fetchData function to fetch data from an `API` and handle both successful responses and errors.
    <p align="center">
-      <img src="images/JSDoc/nodejs.png" alt="check"  width="450">
+      <img src="images/JSDoc/nodejs.png" alt="check"  width="450" height="450">
    </p>
   
 
@@ -174,7 +174,7 @@ function add(n1, n2) {
 
 - Open the **`Akila.js.html`** file using Live Server to view the documentation.
 
-<p align="center"> <img src="images/JSDoc/generatedDocumentation.png" alt="Creating JavaScript File"/> </p> 
+<p align="center"> <img src="images/JSDoc/generatedDocumentation.png" alt="Creating JavaScript File" width="550"/> </p> 
 
 ---
 ---
