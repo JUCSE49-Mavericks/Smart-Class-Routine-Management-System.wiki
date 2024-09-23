@@ -13,7 +13,8 @@
    var ds, lst, mp;
 
     ```
-  - **Prefer:**  
+- **Prefer:**
+  
     ```js
     var userProfile, menuItems, dictionaryMap;
     ```
