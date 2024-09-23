@@ -424,20 +424,22 @@ class User {
 
 			// Less efficient
          for (let i = 0; i < items.length; i++) {
-        if (items[i] % 2 === 0) {
+         if (items[i] % 2 === 0) {
          console.log(items[i]);
-       }
-       }
+        }
+        }
 
-       // More efficient
-     const isEven = num => num % 2 === 0;
-      for (const item of items) {
+        // More efficient
+        const isEven = num => num % 2 === 0;
+        for (const item of items) {
          if (isEven(item)) {
         console.log(item);
         }
          }
 
- ```
+    ```
+
+
 ## **10.2 Batch DOM Updates:**
 
 - **Reduce reflows by batching DOM manipulations.**
