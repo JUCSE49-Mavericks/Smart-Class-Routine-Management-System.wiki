@@ -370,11 +370,6 @@ class User {
 
 ```
 
----
-
-
----
-
 # **9. Asynchronous Handling Techniques**
 
 ## **9.1 Concurrent Promises:**
@@ -448,7 +443,7 @@ class User {
 - **Reduce reflows by batching DOM manipulations.**
 	- **Example:**
 
-   ``` js
+   ```js
 
 		// Less efficient
          for (const item of items) {
@@ -462,10 +457,10 @@ class User {
             }
           document.body.appendChild(docFragment);
 
-   ```
+ ```
 
 ## **10.3 Consolidated DOM Access:**
-- ** Aggregate DOM reads and writes to enhance speed.**
+- **Aggregate DOM reads and writes to enhance speed.**
   - **Example:**
     ```js
       // Less efficient
