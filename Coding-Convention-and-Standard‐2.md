@@ -439,28 +439,7 @@ class User {
  ```
 
 
-## **10.2 Batch DOM Updates:**
 
-- **Reduce reflows by batching DOM manipulations.**
-	- **Example:**
-
-
-
-   ```js
-
-		// Less efficient
-         for (const item of items) {
-       document.body.appendChild(createElement(item));
-       }
-
-         // More efficient
-        const docFragment = document.createDocumentFragment();
-           for (const item of items) {
-           docFragment.appendChild(createElement(item));
-            }
-          document.body.appendChild(docFragment);
-
- ```
 
 ## **10.3 Consolidated DOM Access:**
 - **Aggregate DOM reads and writes to enhance speed.**
