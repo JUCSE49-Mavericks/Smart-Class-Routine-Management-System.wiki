@@ -604,13 +604,13 @@ class User {
 5. **[Tool for generating documentation from JavaScript comments.](https://jsdoc.app/)**  
   
 
-6. **[Community-driven guide on best practices for Node.js applications.](Node.js Best Practices)**  
+6. **[Community-driven guide on best practices for Node.js applications.](https://github.com/goldbergyoni/nodebestpractices)**  
  
 
-7. **[In-depth tutorial for mastering modern JavaScript.](JavaScript Info)**  
+7. **[In-depth tutorial for mastering modern JavaScript.](https://javascript.info/)**  
 
 
-8. **[Documentation for Prettier, a tool to enforce consistent code formatting.](Prettier Documentation)**  
+8. **[Documentation for Prettier, a tool to enforce consistent code formatting.](https://prettier.io/docs/en/options.html)**  
    
 
 
