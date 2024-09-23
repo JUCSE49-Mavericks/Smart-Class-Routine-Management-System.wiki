@@ -443,6 +443,7 @@ class User {
 - **Reduce reflows by batching DOM manipulations.**
 	- **Example:**
 
+
    ```js
 
 		// Less efficient
