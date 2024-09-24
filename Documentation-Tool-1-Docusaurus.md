@@ -38,7 +38,7 @@ Docusaurus is a static-site generator. It builds a single-page application with 
 
 ### 1. Create a new Docusaurus Project & Navigate into the Project Directory:
 
-  ![](Docusaurus/project.PNG)
+  ![local Installation](images/Docusaurus/project.PNG)
 
 `npx create-docusaurus@latest my-website classic`: This command uses npx to create a new Docusaurus site in a directory named my-website using the **classic** template.
 
