@@ -59,12 +59,8 @@ For example if you choose the classic template and named your site as `my-websit
 
 By default, a browser window will open at <a href="http://localhost:3000">http://localhost:3000/</a>
 
-### 3. Building the project
-  To build the static files for deployment, run
 
-![Run](images/Docusaurus/run.PNG)
-
-### ** Updating your Docusaurus version**
+### **Updating your Docusaurus version**
 
   Manually change the version number in package.json to the desired version. Note that all @docusaurus/-namespaced packages should be using the same version.
  
