@@ -34,14 +34,15 @@ Docusaurus is a static-site generator. It builds a single-page application with 
    This allows you to initialize and use Docusaurus from any directory on your system.
 
 ### **Local  Setup:**
-
-    Alternatively you, can set up Docusaurus for a specific project by following steps:
+   Alternatively you, can set up Docusaurus for a specific project by following steps
 
 ### 1. Create a new Docusaurus Project & Navigate into the Project Directory:
 
   ![local]( images/Docusaurus/local.PNG)
 
 `npx create-docusaurus@latest my-website classic`: This command uses npx to create a new Docusaurus site in a directory named my-website using the **classic** template.
+
+![naviagate](  images/Docusaurus/navigate.PNG)
 
 `cd my-website`: Navigates into the newly created project directory.
 
