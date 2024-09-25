@@ -1,23 +1,23 @@
 ## Author:
 Sadia Hossain(SH)
----
+
+
 ## EsDoc Documentation:
 ![EsDoc Logo](images/EsDoc.png)
----
+
+
 ## Introduction:
 _What is EsDoc?_
 
 EsDoc is a tool used for generating documentation for JavaScript projects, particularly focused on code written in ES6 (ECMAScript 6) and later versions. It automatically extracts comments and metadata from your source code to generate structured, user-friendly documentation. This is helpful for developers working on large projects or libraries, allowing them to easily document APIs, functions, classes, and modules.
----
+
 
 Basic Syntax for Documentation for variable:
 
 EsDoc can document  JavaScript code using JSDoc-style comments. The comments are written above functions, methods, classes, or any other code blocks you want to document. They start with /** and end with */.
----
 
 ![Syntax Image]( images/syntaxEsDoc.png)
 
----
 
 Tags and Types:
 
