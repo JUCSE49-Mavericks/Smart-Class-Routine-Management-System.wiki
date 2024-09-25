@@ -50,13 +50,9 @@ Check if nodejs is properly installed:
 
 ### Configure EsDoc:
 
-**First Create a file named esdoc.json in root of the project:**
+**First Create a file named esdoc.json in root of the project and then modify the file:**
 
 ![configesdoc](  images/esdocconfig.png)
-
-**Then modify the file:**
-
-![Configure](images/configureEsDoc.png)
 
 ---
 
