@@ -35,9 +35,11 @@ _How to install EsDoc:_
 
 ### First nodejs must be installed:
 Click here:
-[https://nodejs.org/en](Nodejs Install)
+[NodejsInstall](https://nodejs.org/en)
+
 
 Check if nodejs is properly installed:
+![Nodejs check](images/nodecommand.png)
 
 
 ### To install EsDoc locally in your project:
@@ -45,8 +47,18 @@ Check if nodejs is properly installed:
 ---
 
 ### Configure EsDoc:
+
+First Create a file named esdoc.json in root of the project:
+![configesdoc](  images/esdocconfig.png)
+
+Then modify the file:
 ![Configure](images/configureEsDoc.png)
+
 ---
+
+### Add script to packacge.json file:
+![package.json]( images/packageesdoc.png)
+
 
 ### Run EsDoc:
 ![Run EsDoc](images/runEsDoc.png)
