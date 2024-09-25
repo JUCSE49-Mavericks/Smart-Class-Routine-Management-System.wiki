@@ -66,12 +66,9 @@ Then modify the file:
 
 
 ### Run EsDoc:
-![Run EsDoc](images/runEsDoc.png)
+![runesdoc]( images/Esdocrun.png)
 ---
 
-### Alternative Plugin For EsDoc:
-![Alter Plugin]( images/alterpluginEsDoc.png)
----
 
 ## Usage:
 
@@ -79,9 +76,9 @@ _ Brief Description For EsDoc:_
 [EsDoc Description](https://esdoc.org/)
 
 
-_View Document:_
+## Generating Document:
 
-![View Document](images/viewdocument.png)
+
 
 
 ## Advantages and Disadvantages:
