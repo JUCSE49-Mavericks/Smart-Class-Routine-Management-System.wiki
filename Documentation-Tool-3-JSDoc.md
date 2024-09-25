@@ -180,7 +180,10 @@ function add(n1, n2) {
 
 # `Why to choose JSDOC?`
 
+---
+
 ## **`JSDoc vs. Docusaurus`**
+
 
 ###  `Dynamic vs. Static Documentation`
 
@@ -202,6 +205,7 @@ function add(n1, n2) {
 
 
 
+
 ### 1) `Community and Support`
 
 - **`JSDoc`**: Strong community support with _**frequent updates**_ and a _**large plugin**_ ecosystem.
@@ -215,8 +219,9 @@ function add(n1, n2) {
 - **`ESDoc`**: Limited plugin support, offers less versatility compared to JSDoc.
 
 ---
-### `Some JSDoc Plugins`
-#### i) `JSDoc Default Plugins`:
+## `Some JSDoc Plugins`
+---
+### i) `JSDoc Default Plugins`:
 
 - **Markdown Support** : Converts JSDoc _comments into Markdown_, making documentation easy to read and share, especially on platforms like _****GitHub.****_
 Click [**jsdoc/plugin-markdown**](https://github.com/jsdoc/jsdoc)
@@ -225,13 +230,13 @@ Click [**jsdoc/plugin-markdown**](https://github.com/jsdoc/jsdoc)
 
 ---
 
-#### ii) `Community Plugins`:
+### ii) `Community Plugins`:
 - **JSDoc-to-Markdown**: - Converts JSDoc comments into **`Markdown files`**, which can be used to generate **`README files`** or other documentation formats. Click [**jsdoc-to-markdown**](https://github.com/jsdoc2md/jsdoc-to-markdown) 
 
 
 ---
 
-#### iii) `Templates`:
+### iii) `Templates`:
 JSDoc provides a range of customizable templates that enhance documentation quality and usability, improving readability and user experience for API documentation.
 
 -  [**JaguarJS**](https://github.com/davidshimjs/jaguarjs-jsdoc)
