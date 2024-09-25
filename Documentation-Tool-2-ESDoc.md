@@ -50,11 +50,11 @@ Check if nodejs is properly installed:
 
 ### Configure EsDoc:
 
-First Create a file named esdoc.json in root of the project:
+**First Create a file named esdoc.json in root of the project:**
 
 ![configesdoc](  images/esdocconfig.png)
 
-Then modify the file:
+**Then modify the file:**
 
 ![Configure](images/configureEsDoc.png)
 
@@ -82,9 +82,13 @@ Then modify the file:
 
 ![runesdoc]( images/Esdocrun.png)
 
-### Output after opening the html file with live server:
+### After running EsDoc a docs named folder will be created:
 
 ![output]( images/outputesdoc.png)
+
+**After opening with live server:**
+
+![index](images/docuEsdoc.png)
 
 ### How much documentation is done:
 
