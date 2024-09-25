@@ -168,8 +168,9 @@ Less Flexibility: While EsDoc’s configuration is simple, it may offer less fle
 ---
 
 # More details:
-[Comparison](https://npm-compare.com/documentation,esdoc,jsdoc,typedoc)
-[Details](https://www.jonathancreamer.com/document-es6-with-esdoc/)
+* [Comparison](https://npm-compare.com/documentation,esdoc,jsdoc,typedoc)
+
+* [details documentation](https://www.jonathancreamer.com/document-es6-with-esdoc/)
 
 
 
