@@ -39,24 +39,29 @@ Click here:
 
 
 Check if nodejs is properly installed:
+
 ![Nodejs check](images/nodecommand.png)
 
 
 ### To install EsDoc locally in your project:
+
 ![Local install](images/localinstall.png)
 ---
 
 ### Configure EsDoc:
 
 First Create a file named esdoc.json in root of the project:
+
 ![configesdoc](  images/esdocconfig.png)
 
 Then modify the file:
+
 ![Configure](images/configureEsDoc.png)
 
 ---
 
 ### Add script to packacge.json file:
+
 ![package.json]( images/packageesdoc.png)
 
 
