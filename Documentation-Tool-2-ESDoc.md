@@ -100,6 +100,30 @@ Check if nodejs is properly installed:
 
 ---
 
+
+## Comparison EsDoc and Jsdoc:
+
+**Output Format:**
+
+jsdoc: Documentation tool that provides customizable templates for generating documentation in various formats.
+esdoc: Documentation tool that supports ES6/ES7 syntax and features, generating documentation in various formats.
+
+**Language Support:**
+
+jsdoc: Widely used for documenting JavaScript projects, supporting JSDoc syntax and conventions.
+esdoc: Specifically designed for ECMAScript (JavaScript) codebases, supporting ES6/ES7 syntax and features.
+
+**Plugin:**
+
+jsdoc: Provides customizable templates and options for tailoring the documentation to specific project requirements.
+esdoc: Offers a rich set of features and plugins for customizing the documentation output.
+
+**Community:**
+
+jsdoc: Well-established within the JavaScript community, with a large user base and extensive documentation resources.
+esdoc: Supported by a community of ECMAScript developers and contributors, with a focus on enhancing JavaScript documentation practices.
+
+---
 ## Advantages and Disadvantages:
 **Advantages:**
 
@@ -115,15 +139,11 @@ Standard Plugin: EsDoc comes with the esdoc-standard-plugin by default, which pr
 
 Code Coverage Reporting: With the esdoc-coverage-plugin, EsDoc can generate code coverage reports, which are useful for understanding the extent of code that is covered by tests.
 
-4. Integration with Modern Tools
-
-Compatibility: EsDoc integrates well with modern development workflows and tools, making it easy to incorporate into continuous integration (CI) pipelines and other automated processes.
-
-5. Documentation for Various JavaScript Features
+4. Documentation for Various JavaScript Features
 
 Detailed Documentation: EsDoc supports detailed documentation for various JavaScript constructs, including classes, methods, functions, and variables. It also handles more complex documentation needs, such as defining types and documenting parameters.
 
-6. Plugin Ecosystem
+5. Plugin Ecosystem
 
 Extensible: EsDoc supports plugins, allowing developers to extend its functionality. This means you can customize the documentation generation process to fit specific needs, such as adding custom formatting or additional metadata.
 
@@ -145,14 +165,11 @@ Documentation Style: Some users may find EsDoc’s default documentation style l
 
 Less Flexibility: While EsDoc’s configuration is simple, it may offer less flexibility compared to JSDoc’s more granular configuration options. This can be a limitation if you require highly specific or complex documentation setups.
 
-5. Compatibility Issues
+---
 
-Tool Integration: EsDoc might have compatibility issues with some modern tools and frameworks. This can be a concern if you are using a less common build system or project setup.
-
-# Compare between EsDoc, JsDoc and Docusaurus:
-
-![Comparison](  images/comparison.png)
-
+# More details:
+[Comparison](https://npm-compare.com/documentation,esdoc,jsdoc,typedoc)
+[Details](https://www.jonathancreamer.com/document-es6-with-esdoc/)
 
 
 
