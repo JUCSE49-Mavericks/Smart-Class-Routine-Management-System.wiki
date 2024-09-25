@@ -34,7 +34,8 @@ Tags and Types:
 _How to install EsDoc:_
 
 ### First nodejs must be installed:
-For nodejs installation click here:[https://nodejs.org/en](Nodejs Install)
+Click here:
+[https://nodejs.org/en](Nodejs Install)
 
 Check if nodejs is properly installed:
 
