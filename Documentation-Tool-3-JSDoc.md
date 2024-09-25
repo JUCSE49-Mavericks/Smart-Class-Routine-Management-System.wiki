@@ -156,9 +156,16 @@ function add(n1, n2) {
 
 ### `Step 3:` `Generate Documentation Using JSDoc`
 
-- Open your terminal and run the following command to generate the documentation:
+-  **`For a Single File`** : Open your terminal and run the following command to generate the documentation:
 
 <p align="center"> <img src="images/JSDoc/jsdocAkilajs.png" alt="Creating JavaScript File"/> </p> 
+
+- **`For All Files in a Directory`**
+
+ 
+  <p align="center">
+      <img src="images/JSDoc/all_files_generation.png" alt="check">
+   </p>
 
 ##
 
