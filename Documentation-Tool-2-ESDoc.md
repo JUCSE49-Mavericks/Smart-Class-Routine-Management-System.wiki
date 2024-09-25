@@ -64,22 +64,37 @@ Then modify the file:
 
 ![package.json]( images/packageesdoc.png)
 
-
-### Run EsDoc:
-![runesdoc]( images/Esdocrun.png)
 ---
 
 
 ## Usage:
 
-_ Brief Description For EsDoc:_
+### _ Brief Description For EsDoc:_
 [EsDoc Description](https://esdoc.org/)
 
 
-## Generating Document:
+### Document a function:
+
+![comment]( images/commentsesdoc.png)
 
 
+### Generate Document:
 
+![runesdoc]( images/Esdocrun.png)
+
+### Output after opening the html file with live server:
+
+![output]( images/outputesdoc.png)
+
+### How much documentation is done:
+
+![percent]( images/percentesdoc.png)
+
+### Summary of documentation:
+
+![summary](images/refesdoc.png)
+
+---
 
 ## Advantages and Disadvantages:
 **Advantages:**
