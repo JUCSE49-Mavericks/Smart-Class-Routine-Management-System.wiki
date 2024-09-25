@@ -4,3 +4,5 @@
 ## 📄 [DB Schema](https://github.com/Akila-Nipo/Smart-Class-Routine-Management-System/blob/3eec912e541b5f441f521f19a9d373f80f960a65/resources/DBSchema_dbviz.pdf)
 ---
 
+## 📄 [DFD](https://github.com/Akila-Nipo/Smart-Class-Routine-Management-System/blob/c40461394dc7e98f8d8d9e4bb3f3c1f7a90d581e/resources/DFD.pdf)
+
