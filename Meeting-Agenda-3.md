@@ -18,7 +18,7 @@
 - Allocate 4/5 members for designing **DFD** of the project.
 
                                          
-![Agenda_3 Picture](images/Meetings/Agenda_3.png)
+![Agenda_3 Picture](images/Meetings/Agenda3.png)
 
 
 
