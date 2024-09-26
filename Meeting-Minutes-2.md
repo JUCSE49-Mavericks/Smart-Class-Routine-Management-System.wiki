@@ -9,7 +9,6 @@
 
 * Coding Standard has been finalized
 
-* Various software architectural patterns have been distributed among the members
 
 
 
