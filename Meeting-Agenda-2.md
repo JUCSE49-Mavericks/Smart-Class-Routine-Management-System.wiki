@@ -11,15 +11,14 @@
 - Everyone should have some primary knowledge on Architectural Design Pattern
 
 
-##General Items
-Allocate 4/5 members for studying various architectural patterns.
-
-
 
 ## Decisions Needed
-- Allocate some of the team members to research on 'Documentation Tool' and 'Coding Standard'.
-- Allocate some members to research and decide on 'Architectural Pattern'.
+- Decision about the Coding Standard that will be used by the team for implementation purposes.
+- Decision about the Documentation Tool that will be followed by the team.
 
+
+## General Items
+- Allocate 4/5 members for studying various architectural patterns.
 
 <img src="images/Meeting_Agenda2.png" alt="smart class routine management system">
 
