@@ -6,19 +6,18 @@
 `Rubayed All Islam` `Tajrimin Mitu`
 
 ## Information Updates/Reminders
-- Update on **Architectural Pattern** from concerned members
-- Everyone should have some primary knowledge on **DFD**
-- Finalizing DB Schema of the project
+- Bring ideas for assigned architectural patterns
+- Break down Data Flow Diagram(DFD) into subsystems
 
 ## Decisions Needed
-- Decision on the Architectural Pattern that best suits the project.
+- Decision on the Architectural Pattern that will be used by the team.
 
 
 ## General Items
-- Allocate 4/5 members for designing **DFD** of the project.
+- Allocate 6 members for selecting final Architectural Design Pattern of the project.
 
                                          
-![Agenda_3 Picture](images/Meetings/Agenda3.png)
+![Agenda_4 Picture](images/Meetings/Agenda3.png)
 
 
 
