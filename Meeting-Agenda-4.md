@@ -17,7 +17,7 @@
 - Allocate 6 members for selecting final Architectural Design Pattern of the project.
 
                                          
-![Agenda_4 Picture](images/Meetings/Agenda4.png)
+![Agenda_4 Picture](images/Meetings/Agenda_4.png)
 
 
 
