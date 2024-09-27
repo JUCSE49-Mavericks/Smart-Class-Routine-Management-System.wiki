@@ -1,6 +1,6 @@
 
 ## Date Time and Platform
-`22 September 2024` `09:30 PM` `Discord`
+`29 September 2024` `09:30 PM` `Discord`
 
 ## Meeting Chair and Note Taker
 `Rubayed All Islam` `Tajrimin Mitu`
