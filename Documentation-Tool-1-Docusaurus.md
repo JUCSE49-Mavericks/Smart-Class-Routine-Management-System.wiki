@@ -240,21 +240,3 @@ Docusaurus has a rich ecosystem of plugins and themes. We can easily extend our 
 | **Learning Curve**               | Simple and beginner-friendly.              | Slightly steeper learning curve (ES6+ features). | Higher learning curve (requires knowledge of React, Markdown, etc.). |
 | **Community Support**            | Large community with extensive support and plugins. | Smaller community compared to JSDoc.      | Large community, especially for project website generation, but less so for code documentation. |
 
-## Why JSDoc is Better than ESDoc and Docusaurus
-
-1. **Wider Adoption and Community Support**: JSDoc is one of the most widely adopted tools for generating JavaScript documentation, ensuring you have access to a large community, extensive documentation, and numerous plugins. The large ecosystem means better support, regular updates, and more tutorials available.
-
-2. **Simplicity and Ease of Use**: JSDoc is easy to use for both beginners and experienced developers. With minimal setup, it can be integrated into any JavaScript project, making it very accessible for developers of all skill levels.
-
-3. **Comprehensive JavaScript Coverage**: While ESDoc has more features for ES6+, JSDoc covers both ES5 and ES6, along with TypeScript support through plugins. This flexibility makes it ideal for a wider range of JavaScript projects, regardless of the version or framework.
-
-4. **Customizability**: JSDoc offers more flexibility in terms of theming, templates, and output customization compared to ESDoc. Developers can easily modify the look and feel of the documentation, ensuring that it fits their project’s branding and style.
-
-5. **Best for Code Documentation**: Unlike Docusaurus, which is more focused on creating static websites for documentation, JSDoc is tailor-made for generating documentation directly from JavaScript code comments. This makes it the go-to tool when you need documentation that is directly linked to your source code.
-
-6. **Integration with Popular Build Tools**: JSDoc can be easily integrated into popular build tools like Gulp, Grunt, and Webpack. This makes it simple to automate the generation of documentation as part of your development workflow, without additional overhead.
-
-In conclusion, **JSDoc** offers a balanced, widely-supported, and easy-to-use solution for JavaScript documentation, making it a better choice for most projects over **ESDoc** and **Docusaurus**.
-
-
-
