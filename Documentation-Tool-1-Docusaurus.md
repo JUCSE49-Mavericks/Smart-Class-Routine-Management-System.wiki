@@ -13,7 +13,7 @@ Docusaurus is a static-site generator. It builds a single-page application with 
 
 ## Getting Started with Docusaurus
 
- ### Prerequisites
+ ### -> Prerequisites
    
   **Node.js Installation and Version Requirements**
   
@@ -28,19 +28,17 @@ Docusaurus is a static-site generator. It builds a single-page application with 
 
 ### **Global Installation:**
    Use the following command to install Docusaurus globally:
-   
-*** Global image****
+  
+![global](images/Docusaurus/global.PNG)
+
    This allows you to initialize and use Docusaurus from any directory on your system.
 
 ### **Local  Setup:**
-    Alternatively you, can set up Docusaurus for a specific project by following steps:
+   Alternatively you, can set up Docusaurus for a specific project by following steps
 
 ### 1. Create a new Docusaurus Project & Navigate into the Project Directory:
 
-   ***create a new docusaurus project image**
-
-
-  ![Project](images/Docusaurus/project.PNG)
+  ![local Installation](images/Docusaurus/project.PNG)
 
 `npx create-docusaurus@latest my-website classic`: This command uses npx to create a new Docusaurus site in a directory named my-website using the **classic** template.
 
@@ -59,12 +57,9 @@ For example if you choose the classic template and named your site as `my-websit
 
 By default, a browser window will open at <a href="http://localhost:3000">http://localhost:3000/</a>
 
-### 3. Building the project
-  To build the static files for deployment, run
 
-![Run](images/Docusaurus/run.PNG)
+### **Updating your Docusaurus version**
 
-###** Updating your Docusaurus version**
   Manually change the version number in package.json to the desired version. Note that all @docusaurus/-namespaced packages should be using the same version.
  
 ![update](images/Docusaurus/update.PNG)
@@ -83,17 +78,19 @@ To check that the update occurred successfully, run:
   Docusaurus is highly customizable, offering a wide range of options to personalize your documentation website.
 
 ### Basic Structure:
+
    A docusaurus project typically consists of three main components:
    1. **Docs -** Where all your markdown-based doumentation files are stored.
    2. **Blog -** A place to write articles or updates, useful for project announcements.
    3. **Pages -** Individual pages like `About`, `Contact` or any other custom content.
 
 ### Creating a New Documentation Page:
+
  To add new content to your Docusaurus site, create markdown files in the `docs/` folder.
 
 For example, adding a new file `my-first-doc.md` in the `docs/` folder will automatically be included in your documentation website:
 
- ***My first documentation page image**
+ ![page]( images/Docusaurus/page.PNG)
 
 ### Versioning Documentation
 One of the powerful features of Docusaurus is versioning, which allows us to maintain multiple versions of our documentation as our project evolves.
@@ -101,7 +98,7 @@ One of the powerful features of Docusaurus is versioning, which allows us to mai
  **Creating a New Version:**
   To create a new version of our documentation, For example to create version 2.0 of our documentation run the following command:
 
-  ***Second Image**
+  ![Version]( images/Docusaurus/versionimage.PNG)
 
 This will create a `version-2.0/` folder in the `docs/` directory, allowing you to maintain separate versions of our documentation.
 
@@ -133,7 +130,7 @@ Docusaurus gives us the ability to declare its configuration in various **equiva
 
  Ensure that our `docusaurus.config,js` file is set up with the correct URL and base URL. Then run the following command to build and deploy our site:
 
- ***Deploy image**
+ ![deploy image](images/Docusaurus/deploy.PNG)
 
 This will build the site and push the `build/` directory to your Github Pages branch.
 
@@ -207,7 +204,7 @@ Docusaurus has a rich ecosystem of plugins and themes. We can easily extend our 
 
 2. **@docusaurus/plugin-pwa-** Turns our Docusaurus site into a Progressive Web App(PWA).
 
-3, **@docusaurus.plugin-sitemap-** Generates a sitemap for better SEO.
+3. **@docusaurus.plugin-sitemap-** Generates a sitemap for better SEO.
 
 ## Comparison with JSdoc & ESdoc
 
@@ -227,4 +224,19 @@ Docusaurus has a rich ecosystem of plugins and themes. We can easily extend our 
 
 * **Pros and Cons:** Docusaurus is feature-rich but complex; JSDoc is simple but limited, while ESDoc enhances JSDoc with modern JS support.
 
+# Comparison Between JSDoc, ESDoc, and Docusaurus Documentation Tools
+
+| Feature                         | JSDoc                                      | ESDoc                                     | Docusaurus                               |
+|----------------------------------|--------------------------------------------|-------------------------------------------|------------------------------------------|
+| **Purpose**                      | Generates documentation from JavaScript comments using the JSDoc syntax. | Similar to JSDoc but with more ES6+ features. | Primarily a static site generator focused on documentation, blog, and custom pages. |
+| **Support for JavaScript**       | Strong support for JS (ES5, ES6), TypeScript support via plugins. | Tailored for ES6+ and supports more advanced ES features. | Does not directly generate documentation from JS code. |
+| **Ease of Setup**                | Easy to set up with npm and minimal configuration. | Easy to set up but requires a more modern codebase (ES6+). | Requires more setup (static site generation) and configuration. |
+| **Popularity**                   | Very popular, widely adopted.              | Gaining traction, but less popular than JSDoc. | Widely used for project websites, less used for code documentation. |
+| **Customization**                | Supports themes, plugins, and templates for customization. | Limited customization compared to JSDoc. | Highly customizable through React components and Markdown. |
+| **Static Site Generation**       | No built-in static site generation.        | No built-in static site generation.       | Excellent static site generation (focuses on full documentation websites). |
+| **Integration with Build Tools** | Can be integrated with various build tools (e.g., Gulp, Grunt, Webpack). | Similar to JSDoc, integration available for modern ES tools. | Requires separate configuration to integrate with build tools. |
+| **Output Style**                 | Produces HTML documentation.               | Similar HTML output as JSDoc, but less customization available. | Creates full websites with docs, versioning, blog, and custom content. |
+| **Focus**                        | Primarily focused on JavaScript code documentation. | Focused on ES6+ codebases, similar to JSDoc but more modern. | Focuses on creating full documentation websites, not directly tied to code comments. |
+| **Learning Curve**               | Simple and beginner-friendly.              | Slightly steeper learning curve (ES6+ features). | Higher learning curve (requires knowledge of React, Markdown, etc.). |
+| **Community Support**            | Large community with extensive support and plugins. | Smaller community compared to JSDoc.      | Large community, especially for project website generation, but less so for code documentation. |
 

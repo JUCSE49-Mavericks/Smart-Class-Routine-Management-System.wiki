@@ -9,7 +9,6 @@
 
 * Coding Standard has been finalized
 
-* Various software architectural patterns have been distributed among the members
 
 
 
@@ -19,7 +18,7 @@
 |-------------------------------|-----------|------------|
 | Software Architectural Pattern-(MVC)    | TS        | 18/09/2024 |
 | Software Architectural Pattern-(MVT)    | TM        | 18/09/2024 |
-| Software Architectural Pattern-(BCE)    | AN        | 18/09/2024 |
+| Software Architectural Pattern-(ECB)    | AN        | 18/09/2024 |
 | Software Architectural Pattern-(CQRS)   | SH        | 18/09/2024 |
 
 ---
