@@ -76,19 +76,21 @@ In this scenario:
 
 ---
 
-## `Entity-Controller-Boundary vs MVC:`
+## `ECB vs MVC:`
 
-- **Model (MVC)** ~ **Entity (Entity-Controller-Boundary)**: Handles data and business logic.
-- **View (MVC)** ~ **Boundary (Entity-Controller-Boundary)**: Manages user interfaces and external interactions.
-- **Controller (MVC)** ~ **Controller (Entity-Controller-Boundary)**: Processes logic and manages input/output interactions.
----
-## `Key Differences:`
-| Pattern | Description                                                                                  |
-|---------|----------------------------------------------------------------------------------------------|
-| MVC     | Common in web development, emphasizing separation of user interface from data logic.          |
-| Entity-Controller-Boundary     | Broader, focusing on system-actor interactions and can be applied to systems without a UI.    |
+| **Aspect**            | **ECB (Entity-Controller-Boundary)**                                            | **MVC (Model-View-Controller)**                                |
+|-----------------------|-----------------------------------------------------------------------------|--------------------------------------------------------------|
+| **Layers**            | **Entity**: Manages core data and database interactions.<br>**Controller**: Contains business logic and coordinates workflows.<br>**Boundary**: Handles user inputs and external interactions. | **Model**: Manages data and logic.<br>**View**: Presents data to the user.<br>**Controller**: Handles user input and business logic. |
+| **Flow (Example)**    | **User Request → Boundary → Control → Entity (fetch data) → Control → Boundary → User** | **User Request → Controller → Model (fetch data) → Controller → View → User** |
+| **Why Extra Steps?**  | Separate layers (Boundary and Control) for better organization and maintainability, even for simple tasks. | Fewer layers; Controller handles both input and logic directly, making interactions quicker. |
+| **Simplicity**        | More detailed, suitable for complex systems needing clear separation.        | More streamlined, easier to implement, ideal for simpler systems. |
+| **Purpose**           | Ensures clear separation of responsibilities, even if it adds steps.         | Combines responsibilities for faster interactions.            |
+| **Connection**        | Boundary communicates with Control, which in turn interacts with Entity, without direct access between Boundary and Entity. | View is directly connected to both Model and Controller, allowing immediate updates and interactions. |
+| **Design Focus**      | Strong encapsulation and reusability of business logic in Control and Entity. | Simplified UI and logic maintainability, with faster direct communication. |
+| **Use Case**          | Best suited for complex applications requiring clear separation of different layers. | Ideal for applications where a quick and straightforward interaction is sufficient. |
 
 ---
+
 ## Conclusion
 
 #### The Entity-Controller-Boundary pattern offers a scalable, maintainable architecture, especially for event-driven and modular systems. It ensures a cleaner codebase and better adaptability, making it ideal for projects with complex workflows or event handling needs.
