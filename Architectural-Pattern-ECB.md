@@ -66,11 +66,13 @@ In this scenario:
 ---
 ## `Benefits of the Entity-Controller-Boundary Pattern`
 
-- **Separation of Concerns**: The pattern separates entities, controllers, and boundaries, making the code easier to maintain and test.
-- **Loose Coupling**: Decouples controllers from external services, enabling easier updates or swaps of components like databases or APIs.
-- **Testability**: The pattern simplifies unit testing by isolating controllers and boundaries.
-- **Scalability**: Supports independent scaling of components, allowing controllers and boundaries to evolve separately.
-- **Modularity**: Components can be developed and deployed independently, improving modularity in large systems.
+| **Benefit**               | **Description**                                                                                               |
+|---------------------------|-------------------------------------------------------------------------------------------------------------|
+| **Separation of Concerns** | The pattern separates entities, controllers, and boundaries, making the code easier to maintain and test.   |
+| **Loose Coupling**        | Decouples controllers from external services, enabling easier updates or swaps of components like databases or APIs. |
+| **Testability**           | The pattern simplifies unit testing by isolating controllers and boundaries.                                |
+| **Scalability**           | Supports independent scaling of components, allowing controllers and boundaries to evolve separately.       |
+| **Modularity**            | Components can be developed and deployed independently, improving modularity in large systems.              |
 
 ---
 
