@@ -1,23 +1,26 @@
 
 ## Date Time and Platform
-`12 September 2024` `11:05` `Discord`
+`15 September 2024` `09:30 PM` `Discord`
 
 ## Meeting Chair and Note Taker
 `Rubayed All Islam` `Akila Nipo`
 
 ## Information Updates/Reminders
-- Documentation Tool(Revision)
+- Update on Documentation Tool and Coding Standard from concerned members
 
-- Coding Standard(Revision)
+- Everyone should have some primary knowledge on Architectural Design Pattern
 
-- Architectural Design Pattern
+
 
 ## Decisions Needed
-- Allocate some of the team members to research on 'Documentation Tool' and 'Coding Standard'.
-- Allocate some members to research and decide on 'Architectural Design Pattern'.
+- Decision about the Coding Standard that will be used by the team for implementation purposes.
+- Decision about the Documentation Tool that will be followed by the team.
 
 
-<img src="images/Agenda_2.png" alt="smart class routine management system">
+## General Items
+- Allocate 4/5 members for studying various architectural patterns.
+
+<img src="images/Meeting_Agenda2.png" alt="smart class routine management system">
 
                                          
 

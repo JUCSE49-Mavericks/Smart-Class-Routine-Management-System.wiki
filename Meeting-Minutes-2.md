@@ -1,23 +1,28 @@
 ## Date, Time and Location
-`12 September` `01:00PM - 02:00AM` `Discord`
+`17 September` `09:45 PM - 10:30 PM` `Discord`
 
 ## Attendees
 `Sadia Hossain(SH)` `Umma Sumaiya Jahan(UJ)` `Tajrimin Mitu(TM)` `Trisha Sarkar(TS)` `Akila Nipo(AN)` `Rubayed All Islam(RAI)`
 
 ## Decisions
-* Project: Smart Class Routine Management System
+* Documentation Tool: JSDoc is finalized for our project
 
-* We will revise our discussions about Documentation Tool and Coding Standard
+* Coding Standard has been finalized
 
-* We will discuss about Architectural Design Pattern
 
 
 
 # Actions
 
-| Action                           | Member(s)      | Deadline   |
-|----------------------------------|----------------|------------|
-| Architectural Design Pattern     |AN, SH, TS ,RAI | 15/09/2024 |
+| ACTION                        | MEMBER(S) | DEADLINE   |
+|-------------------------------|-----------|------------|
+| Software Architectural Pattern-(MVC)    | TS        | 18/09/2024 |
+| Software Architectural Pattern-(MVT)    | TM        | 18/09/2024 |
+| Software Architectural Pattern-(ECB)    | AN        | 18/09/2024 |
+| Software Architectural Pattern-(CQRS)   | SH        | 18/09/2024 |
 
-
+---
+<p align="center">
+  <img src="images/Meetings/Meeting_Minutes_2.png" alt="check">
+</p>
 
