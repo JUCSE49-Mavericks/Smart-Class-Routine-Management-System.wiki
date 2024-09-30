@@ -17,5 +17,5 @@
 | Data Flow Diagram Level-2|SH,UJ,TM,TS,RAI,AN        | 03/10/2024 |
 ---
 <p align="center">
-  ![Meeting Minutes-4](images/minutes-4.png)![Meeting Minutes-4](images/minutes-4.png)
+  <img src="images/Meetings/Meeting_Minutes_4.png" alt="check">
 </p>
