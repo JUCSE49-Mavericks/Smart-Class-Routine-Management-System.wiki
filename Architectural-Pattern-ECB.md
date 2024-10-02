@@ -81,6 +81,7 @@ In this scenario:
 | **Aspect**            | **ECB (Entity-Controller-Boundary)**                                            | **MVC (Model-View-Controller)**                                |
 |-----------------------|-----------------------------------------------------------------------------|--------------------------------------------------------------|
 | **Layers**            | **Entity**: Manages core data and database interactions.<br>**Controller**: Contains business logic and coordinates workflows.<br>**Boundary**: Handles user inputs and external interactions. | **Model**: Manages data and logic.<br>**View**: Presents data to the user.<br>**Controller**: Handles user input and business logic. |
+| **ECB introduces extra overhead**           |    <p align="center"><img src="images/ECB/interaction_BCE.png" alt="check"></p>     |   <p align="center"><img src="images/ECB/interaction_MVC.png" alt="check"></p>         |
 | **Flow (Example)**    |<p align="center"><img src="images/ECB/RequestFlow_ECB.png" alt="check"></p> | <p align="center"><img src="images/ECB/RequestFlow_MVC.png" alt="check"></p> |
 | **Why Extra Steps?**  | Separate layers (Boundary and Control) for better organization and maintainability, even for simple tasks. | Fewer layers; Controller handles both input and logic directly, making interactions quicker. |
 | **Simplicity**        | More detailed, suitable for complex systems needing clear separation.        | More streamlined, easier to implement, ideal for simpler systems. |
