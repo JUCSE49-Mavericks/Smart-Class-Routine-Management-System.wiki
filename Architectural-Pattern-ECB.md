@@ -84,6 +84,7 @@ In this scenario:
 | **ECB introduces extra overhead**           |    <p align="center"><img src="images/ECB/interaction_BCE.png" alt="check"></p>     |   <p align="center"><img src="images/ECB/interaction_MVC.png" alt="check"></p>         |
 | **Flow (Example)**    |<p align="center"><img src="images/ECB/RequestFlow_ECB.png" alt="check"></p> | <p align="center"><img src="images/ECB/RequestFlow_MVC.png" alt="check"></p> |
 | **Why Extra Steps?**  | Separate layers (Boundary and Control) for better organization and maintainability, even for simple tasks. | Fewer layers; Controller handles both input and logic directly, making interactions quicker. |
+| **Request-Response Flow**    |<p align="center"><img src="images/ECB/dataFlow_ECB.png" alt="check"></p> | <p align="center"><img src="images/ECB/dataFlow_MVC.png" alt="check"></p> |
 | **Simplicity**        | More detailed, suitable for complex systems needing clear separation.        | More streamlined, easier to implement, ideal for simpler systems. |
 | **Purpose**           | Ensures clear separation of responsibilities, even if it adds steps.         | Combines responsibilities for faster interactions.            |
 | **Connection**        | Boundary communicates with Control, which in turn interacts with Entity, without direct access between Boundary and Entity. | View is directly connected to both Model and Controller, allowing immediate updates and interactions. |
