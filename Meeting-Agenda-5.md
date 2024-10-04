@@ -1,8 +1,8 @@
 ## Date Time and Platform
-October 09,2024  9:30 PM  Discord
+`October 09,2024`  `9:30 PM`  `Discord`
 
 ## Meeting Chair and Note Taker
-Sadia Hossain Trisha Sarkar
+`Sadia Hossain` `Trisha Sarkar`
 
 ## Information Updates/Reminders
 * Everyone must gather basic knowledge on unit testing tools and integration testing tools. 
