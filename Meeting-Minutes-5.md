@@ -17,5 +17,5 @@
 | Integration Testing Tool | TS,SH,UJ  | 15/10/2024 |
 ---
 <p align="center">
-  <img src="images/Meetings/Meeting_Minutes_5.png" alt="check">
+  <img src="images/Meetings/Meeting_Minutes_5.PNG" alt="check">
 </p>
