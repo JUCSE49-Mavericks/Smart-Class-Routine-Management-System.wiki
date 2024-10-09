@@ -6,3 +6,8 @@
 
 ## 📄 [DFD](https://github.com/Akila-Nipo/Smart-Class-Routine-Management-System/blob/8403c98950aa03b72a4f078b98f8959d7b7cf701/resources/DFD.pdf)
 
+     <span>3. SRS</span>
+      <a href="your-link-here" class="button">
+        <span class="text">Take a Look</span>
+        <span class="now">Now</span>
+      </a>
