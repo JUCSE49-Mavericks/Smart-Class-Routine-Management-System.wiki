@@ -14,6 +14,6 @@
 ## General Items
 * Allocate each member one testing tool to gather information. 
 
- 
+![Agenda-5](images/Agenda_5.png)
 
  
