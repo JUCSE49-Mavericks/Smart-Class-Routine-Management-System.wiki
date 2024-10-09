@@ -5,7 +5,7 @@
 ---
 
 ## 📄 [DFD](https://github.com/Akila-Nipo/Smart-Class-Routine-Management-System/blob/8403c98950aa03b72a4f078b98f8959d7b7cf701/resources/DFD.pdf)
-<div style="background-color: #f0f0f0; padding: 15px; border-radius: 10px; width: 250px;">
+<div style="background-color: #6c3483 ; padding: 15px; border-radius: 10px; width: 250px;">
   <ul style="list-style-type: none; padding: 0;">
     <li style="margin-bottom: 10px;">
       <span style="font-weight: bold; font-size: 18px;">1. Coding Standard</span>
