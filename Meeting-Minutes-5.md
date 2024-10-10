@@ -13,15 +13,15 @@
 
 | ACTION                            | MEMBER(S) | DEADLINE   |
 |---------------------------------|:---------:|:----------:|
-| **Unit Testing Tool** (_Jest_)     |    TM     | 15/10/2024 |
-| **Unit Testing Tool** (_Mocha_)    |    AN     | 15/10/2024 |
+| **Unit Testing Tool** (_Mocha_)     |    AN     | 15/10/2024 |
+| **Unit Testing Tool** (_Jest_)    |    TS     | 15/10/2024 |
 | **Unit Testing Tool** (_Jasmine_)  |   RAI     | 15/10/2024 |
-| **Integration Testing Tool** (_Jest_) |   TS   | 15/10/2024 |
-| **Integration Testing Tool** (_Mocha_)|   SH   | 15/10/2024 |
+| **Integration Testing Tool** (_Mocha_) |   SH   | 15/10/2024 |
+| **Integration Testing Tool** (_Jest_)|   TS   | 15/10/2024 |
 | **Integration Testing Tool** (_Cypress_)|  UJ  | 15/10/2024 |
 
 
 ---
 <p align="center">
-  <img src="images/Meetings/MeetingMinutes5.PNG" alt="check">
+  <img src="images/Meetings/Meeting_Minutes_5.PNG" alt="check">
 </p>
