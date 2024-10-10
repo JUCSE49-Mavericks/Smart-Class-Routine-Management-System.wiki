@@ -23,5 +23,5 @@
 
 ---
 <p align="center">
-  <img src="images/Meetings/Meeting_Minutes_5.PNG" alt="check">
+  <img src=" images/Meetings/Meeting_Minutes_5.PNG.jpg" alt="check">
 </p>
