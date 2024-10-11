@@ -343,7 +343,9 @@ The files under the `spec` and `src` folders are demo files provided by the Jasm
 
 Following is the screenshot of the `SpecRunner.html` file where the reference of different JavaScript files inside `spec` and `src` will be deleted.
 
-*SpecRunner.html File Screenshot*
+
+
+![Specrunner HTML File](images/Jasmine/specrunner_html_file)
 
 
 ## Step 3: Create a JavaScript File
