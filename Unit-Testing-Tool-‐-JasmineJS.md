@@ -1,4 +1,6 @@
-# JasmineJS - Overview
+## Author: <a href="Rubayed-Page" style="text-decoration: none;">Rubayed All Islam (RAI)</a> - 370
+
+# Overview
 
 Jasmine is an open-source JavaScript framework, capable of testing any kind of JavaScript application. Jasmine follows **Behavior Driven Development (BDD)** procedure to ensure that each line of JavaScript statement is properly unit tested. By following BDD procedure, Jasmine provides a small syntax to test the smallest unit of the entire application instead of testing it as a whole.
 
