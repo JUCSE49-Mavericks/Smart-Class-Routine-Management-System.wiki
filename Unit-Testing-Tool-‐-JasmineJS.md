@@ -20,7 +20,8 @@ Jasmine is very easy to implement in any kind of development methodology. All yo
 
 
 
-![jasmine_zip_file_structure.jpg](:/941a08c2a1a346c0b59e984de52a1eab)
+
+![](images/jasmine/jasmine_zip_file_structure.jpg)
 
 
 
