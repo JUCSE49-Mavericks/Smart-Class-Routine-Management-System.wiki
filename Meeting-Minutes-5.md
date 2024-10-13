@@ -14,7 +14,7 @@
 | ACTION                            | MEMBER(S) | DEADLINE   |
 |---------------------------------|:---------:|:----------:|
 | **Unit Testing Tool** (_Mocha_)     |    AN     | 15/10/2024 |
-| **Unit Testing Tool** (_Jest_)    |    TS     | 15/10/2024 |
+| **Unit Testing Tool** (_Jest_)    |    TM     | 15/10/2024 |
 | **Unit Testing Tool** (_Jasmine_)  |   RAI     | 15/10/2024 |
 | **Integration Testing Tool** (_Mocha_) |   SH   | 15/10/2024 |
 | **Integration Testing Tool** (_Jest_)|   TS   | 15/10/2024 |
