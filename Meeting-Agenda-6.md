@@ -13,5 +13,7 @@
 ## General Items
 * Exploring Toggle, a time management tool which will be used for time tracking in our project
 
+![]("meetin_agenda_6.png")
+
 
  
