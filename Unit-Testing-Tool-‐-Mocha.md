@@ -81,7 +81,7 @@ In this step,I've written test cases for the **`fetchCourseData`** function from
 
 🔹  **5.ii) Import necessary libraries in `test/syllabusFilterController.js`**
 <p align="center">
-  <img src="images/Unit Testing Tool/libraryimports.jpg.png" alt="check" style="width: 40px; height: 40px;">
+  <img src="images/Unit Testing Tool/libraryimports.jpg" alt="check" style="width: 40px; height: 40px;">
 </p>
 
 🔹  **5.iii) should return an error if department not found:** This test ensures that the **`fetchCourseData`** function correctly returns an error with the message 'Department not found' when an invalid department name is provided.
@@ -90,9 +90,9 @@ In this step,I've written test cases for the **`fetchCourseData`** function from
 
 🔹  **5.v) should return an error if the exam year does not exist:** This test checks that the **`fetchCourseData`** function responds with the error message 'Exam year not found' when valid department and session parameters are supplied, but the specified exam year does not exist.
 <p style="display: flex; justify-content: space-around;">
-  <img src="images/Unit Testing Tool/test1.jpg" alt="Image 1" style="width: 100px; height: 100px;">
-  <img src="images/Unit Testing Tool/test2.jpg" alt="Image 2" style="width: 100px; height: 100px;">
-  <img src="images/Unit Testing Tool/test3.jpg" alt="Image 3" style="width: 100px; height: 100px;">
+  <img src="images/Unit Testing Tool/test1.jpg" alt="Image 1" style="width: 40px; height: 40px;">
+  <img src="images/Unit Testing Tool/test2.jpg" alt="Image 2" style="width: 40px; height: 40px;">
+  <img src="images/Unit Testing Tool/test3.jpg" alt="Image 3" style="width: 40px; height: 40px;">
 </p>
 
 
