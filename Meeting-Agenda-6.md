@@ -14,6 +14,6 @@
 * Exploring Toggle, a time management tool which will be used for time tracking in our project
 
 
-
+![Agenda-6]("images\meeting_agenda_6.png")
 
  
