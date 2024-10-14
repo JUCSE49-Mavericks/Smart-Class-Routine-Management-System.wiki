@@ -76,12 +76,12 @@ In this step,I've written test cases for the **`fetchCourseData`** function from
 
 🔹 **5.i) `fetchCourseData` method:**
 <p align="center">
-  <img src="images/Unit Testing Tool/fetchcoursedatafunction.jpg" alt="check" tyle="width: 40px; height: 40px;">
+  <img src="images/Unit Testing Tool/fetchcoursedatafunction.jpg" alt="check" style="width: 40px; height: 40px;">
 </p>
 
 🔹  **5.ii) Import necessary libraries in `test/syllabusFilterController.js`**
 <p align="center">
-  <img src="images/Unit Testing Tool/libraryimports.jpg.png" alt="check" tyle="width: 40px; height: 40px;">
+  <img src="images/Unit Testing Tool/libraryimports.jpg.png" alt="check" style="width: 40px; height: 40px;">
 </p>
 
 🔹  **5.iii) should return an error if department not found:** This test ensures that the **`fetchCourseData`** function correctly returns an error with the message 'Department not found' when an invalid department name is provided.
