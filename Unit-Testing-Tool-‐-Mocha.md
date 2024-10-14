@@ -3,8 +3,8 @@
 <p align="center">
   <img src="images/Unit Testing Tool/mocha-logo.png" alt="check">
 </p>
-## `Author`: <a href="Akila-Page" style="text-decoration: none;">Akila Nipo</a>
 
+## `Author`: <a href="Akila-Page" style="text-decoration: none;">Akila Nipo</a>
 
 ## `Overview`
 Mocha is a widely-used JavaScript test framework that runs on Node.js and in the browser. It allows developers to write and execute tests for their applications efficiently, offering a flexible and extensible environment that supports various testing styles and methodologies.
