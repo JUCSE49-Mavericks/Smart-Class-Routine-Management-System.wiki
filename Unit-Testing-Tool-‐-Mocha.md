@@ -117,7 +117,7 @@ In this step,I've written test cases for the **`fetchCourseData`** function from
 
 🔹 **5.i) `fetchCourseData` method:**
 <p align="center">
-  <img src="images/Unit Testing Tool//rsz_fetchcoursedatafunction.jpg" alt="check" style="width: 40px; height: 40px;">
+  <img src="images/Unit Testing Tool//rsz_fetchcoursedatafunction.jpg" alt="check">
 </p>
 
 🔹  **5.ii) Import necessary libraries in `test/syllabusFilterController.js`**
