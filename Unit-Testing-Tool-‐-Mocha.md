@@ -130,9 +130,9 @@ In this step,I've written test cases for the **`fetchCourseData`** function from
 🔹  **5.iv) should return an error if session not found:** This test verifies that the **`fetchCourseData`** function returns the appropriate error message 'Session not found' when a valid department is given but an invalid session is requested.
 
 🔹  **5.v) should return an error if the exam year does not exist:** This test checks that the **`fetchCourseData`** function responds with the error message 'Exam year not found' when valid department and session parameters are supplied, but the specified exam year does not exist.
-<p style="display: flex; justify-content: space-around;">
+<p style="display: flex; justify-content: space-around; flex-wrap: wrap;">
   <img src="images/Unit Testing Tool//rsz_test1.jpg" alt="Image 1">
-<img src="images/Unit Testing Tool//rsz_test1_lighttheme.jpg" alt="Image 1">
+  <img src="images/Unit Testing Tool//rsz_test1_lighttheme.jpg" alt="Image 1">
 
 
   <img src="images/Unit Testing Tool/test2.jpg" alt="Image 2" style="width: 40px; height: 40px;">
