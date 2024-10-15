@@ -122,19 +122,24 @@ In this step,I've written test cases for the **`fetchCourseData`** function from
 
 🔹  **5.ii) Import necessary libraries in `test/syllabusFilterController.js`**
 <p align="center">
-  <img src="images/Unit Testing Tool/libraryimports.jpg" alt="check" style="width: 40px; height: 40px;">
+  <img src="images/Unit Testing Tool/libraryimports.jpg" alt="check">
 </p>
 
 🔹  **5.iii) should return an error if department not found:** This test ensures that the **`fetchCourseData`** function correctly returns an error with the message 'Department not found' when an invalid department name is provided.
+       <p align="center">
+       <img src="images/Unit Testing Tool/rsz_1test1.jpg" alt="Image 1">
+       </p>
 
 🔹  **5.iv) should return an error if session not found:** This test verifies that the **`fetchCourseData`** function returns the appropriate error message 'Session not found' when a valid department is given but an invalid session is requested.
+         <p align="center">
+         <img src="images/Unit Testing Tool/rsz_2test2.jpg" alt="Image 2">
+         </p>
 
 🔹  **5.v) should return an error if the exam year does not exist:** This test checks that the **`fetchCourseData`** function responds with the error message 'Exam year not found' when valid department and session parameters are supplied, but the specified exam year does not exist.
-<p align="center">
-  <img src="images/Unit Testing Tool/rsz_1test1.jpg" alt="Image 1">
-  <img src="images/Unit Testing Tool/rsz_2test2.jpg" alt="Image 2">
-  <img src="images/Unit Testing Tool/rsz_1test3.jpg" alt="Image 3">
-</p>
+       <p align="center">
+  
+     <img src="images/Unit Testing Tool/rsz_1test3.jpg" alt="Image 3">
+     </p>
 
 
 ---
@@ -147,7 +152,7 @@ Execute the following command to run your tests:
 npx mocha .\syllabusFilter.test.js
 ```
 <p align="center">
-  <img src="images/Unit Testing Tool/runtests.jpg" alt="check" style="width: 40px; height: 40px;">
+  <img src="images/Unit Testing Tool/runtests.jpg" alt="check">
 </p>
 
 ---
@@ -155,7 +160,7 @@ npx mocha .\syllabusFilter.test.js
 ## 7️⃣ **Test Output**
 
 <p align="center">
-  <img src="images//Unit Testing Tool/testoutputs.jpg" alt="check" style="width: 40px; height: 40px;">
+  <img src="images//Unit Testing Tool/testoutputs.jpg" alt="check">
 </p>
 
 ---
