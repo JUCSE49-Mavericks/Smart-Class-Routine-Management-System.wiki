@@ -131,7 +131,7 @@ In this step,I've written test cases for the **`fetchCourseData`** function from
 
 🔹  **5.v) should return an error if the exam year does not exist:** This test checks that the **`fetchCourseData`** function responds with the error message 'Exam year not found' when valid department and session parameters are supplied, but the specified exam year does not exist.
 <p style="display: flex; justify-content: space-around;">
-  <img src="images/Unit Testing Tool/test1.jpg" alt="Image 1" style="width: 40px; height: 40px;">
+  <img src="images/Unit Testing Tool//rsz_test1.jpg" alt="Image 1">
   <img src="images/Unit Testing Tool/test2.jpg" alt="Image 2" style="width: 40px; height: 40px;">
   <img src="images/Unit Testing Tool/test3.jpg" alt="Image 3" style="width: 40px; height: 40px;">
 </p>
