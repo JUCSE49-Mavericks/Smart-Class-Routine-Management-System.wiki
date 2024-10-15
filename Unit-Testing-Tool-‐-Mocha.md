@@ -117,7 +117,7 @@ In this step,I've written test cases for the **`fetchCourseData`** function from
 
 🔹 **5.i) `fetchCourseData` method:**
 <p align="center">
-  <img src="images/Unit Testing Tool//rsz_fetchcoursedatafunction.jpg" alt="check">
+  <img src="images/Unit Testing Tool/rsz_1fetchcoursedatafunction.jpg" alt="check">
 </p>
 
 🔹  **5.ii) Import necessary libraries in `test/syllabusFilterController.js`**
@@ -132,8 +132,8 @@ In this step,I've written test cases for the **`fetchCourseData`** function from
 🔹  **5.v) should return an error if the exam year does not exist:** This test checks that the **`fetchCourseData`** function responds with the error message 'Exam year not found' when valid department and session parameters are supplied, but the specified exam year does not exist.
 <p align="center">
   <img src="images/Unit Testing Tool/rsz_test1 (1).jpg" alt="Image 1">
-  <img src="images/Unit Testing Tool/rsz_test2.jpg" alt="Image 2">
-  <img src="images/Unit Testing Tool/rsz_test3.jpg" alt="Image 3">
+  <img src="images/Unit Testing Tool/rsz_1test2.jpg" alt="Image 2">
+  <img src="images/Unit Testing Tool/rsz_1test3.jpg" alt="Image 3">
 </p>
 
 
