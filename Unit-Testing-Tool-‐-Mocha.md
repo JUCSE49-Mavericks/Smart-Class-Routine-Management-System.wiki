@@ -30,7 +30,18 @@ Mocha is a widely-used JavaScript test framework that runs on Node.js and in the
 ---
 ## `Mocha Vs Other Unit Testing Tools`
 
-### 📌Mocha vs. Jest
+   <p align="center">
+    <img src="images/Unit Testing Tool/mocha-logo.png" alt="Image 1" width="400"/>
+    <img src="images/Unit Testing Tool/jest-logo.png" alt="Image 2" width="400"/>
+   </p>
+
+   <p align="center">
+    <img src="images/Unit Testing Tool/cypress-logo.png" alt="Image 1" width="400"/>
+    <img src="images/Unit Testing Tool/jasmine-logo.png" alt="Image 2" width="400"/>
+   </p>
+
+
+### 📌`Mocha vs. Jest`
 
 | **Feature**                           | **Mocha**                                                                                  | **Jest**                                                                |
 |---------------------------------------|--------------------------------------------------------------------------------------------|-------------------------------------------------------------------------|
@@ -45,7 +56,7 @@ Mocha is a widely-used JavaScript test framework that runs on Node.js and in the
 
 ---
 
-### 📌Mocha vs. Cypress
+### 📌`Mocha vs. Cypress`
 
 | **Feature**                         | **Mocha**                                                                                  | **Cypress**                                                   |
 |-------------------------------------|--------------------------------------------------------------------------------------------|---------------------------------------------------------------|
@@ -59,7 +70,7 @@ Mocha is a widely-used JavaScript test framework that runs on Node.js and in the
 | **CI/CD Integration**               | **Integrates with various CI tools, offering greater flexibility through plugins.**          | Seamless integration with popular CI/CD tools like Jenkins, CircleCI, etc. |
 
 ---
-### 📌Mocha vs. Jasmine
+### 📌`Mocha vs. Jasmine`
 
 | **Feature**                         | **Mocha**                                                                                  | **Jasmine**                                                   |
 |-------------------------------------|--------------------------------------------------------------------------------------------|---------------------------------------------------------------|
@@ -72,7 +83,7 @@ Mocha is a widely-used JavaScript test framework that runs on Node.js and in the
 
 ## 📋 `Setting Up Mocha  : A Quick Guide`
 
-### 1️⃣ Prerequisites
+## 1️⃣ Prerequisites
 - **Ensure Node.js is installed** 
 ---
 
@@ -117,7 +128,7 @@ In this step,I've written test cases for the **`fetchCourseData`** function from
 
 🔹 **5.i) `fetchCourseData` method:**
 <p align="center">
-  <img src="images/Unit Testing Tool/rsz_1fetchcoursedatafunction.jpg" alt="check">
+  <img src="images/Unit Testing Tool/fetchcoursedatafunction.jpg" alt="check">
 </p>
 
 🔹  **5.ii) Import necessary libraries in `test/syllabusFilterController.js`**
@@ -127,17 +138,17 @@ In this step,I've written test cases for the **`fetchCourseData`** function from
 
 🔹  **5.iii) should return an error if department not found:** This test ensures that the **`fetchCourseData`** function correctly returns an error with the message 'Department not found' when an invalid department name is provided.
        <p align="center">
-       <img src="images/Unit Testing Tool/rsz_1test1.jpg" alt="Image 1">
+       <img src="images/Unit Testing Tool/test1.jpg" alt="Image 1">
        </p>
 
 🔹  **5.iv) should return an error if session not found:** This test verifies that the **`fetchCourseData`** function returns the appropriate error message 'Session not found' when a valid department is given but an invalid session is requested.
          <p align="center">
-         <img src="images/Unit Testing Tool/rsz_2test2.jpg" alt="Image 2">
+         <img src="images/Unit Testing Tool/test2.jpg" alt="Image 2">
          </p>
 
 🔹  **5.v) should return an error if the exam year does not exist:** This test checks that the **`fetchCourseData`** function responds with the error message 'Exam year not found' when valid department and session parameters are supplied, but the specified exam year does not exist.
        <p align="center">
-      <img src="images/Unit Testing Tool/rsz_1test3.jpg" alt="Image 3">
+      <img src="images/Unit Testing Tool/test3.jpg" alt="Image 3">
        </p>
 
 
