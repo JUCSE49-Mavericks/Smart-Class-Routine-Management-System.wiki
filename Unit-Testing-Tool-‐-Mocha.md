@@ -31,13 +31,13 @@ Mocha is a widely-used JavaScript test framework that runs on Node.js and in the
 ## `Mocha Vs Other Unit Testing Tools`
 
    <p align="center">
-    <img src="images/Unit Testing Tool/mocha-logo.png" alt="Image 1" width="400"/>
-    <img src="images/Unit Testing Tool/jest-logo.png" alt="Image 2" width="400"/>
+    <img src="images/Unit Testing Tool/mocha-logo.png" alt="Image 1" />
+    <img src="images/Unit Testing Tool/jest-logo.png" alt="Image 2" />
    </p>
 
    <p align="center">
-    <img src="images/Unit Testing Tool/cypress-logo.png" alt="Image 1" width="400"/>
-    <img src="images/Unit Testing Tool/jasmine-logo.png" alt="Image 2" width="400"/>
+    <img src="images/Unit Testing Tool/cypress-logo.png" alt="Image 3" />
+    <img src="images/Unit Testing Tool/jasmine-logo.png" alt="Image 4" />
    </p>
 
 
