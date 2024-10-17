@@ -35,7 +35,7 @@ Mocha is a widely-used JavaScript test framework that runs on Node.js and in the
 
    <p align="center">
     <img src="images/Unit Testing Tool/mocha-logo.png" alt="Image 1" />
-    <img src="images/Unit Testing Tool/jest-logo.png" alt="Image 2" />
+    <img src="images/Unit Testing Tool/jest-logo.png" alt="Image 2" width="200"/>
    </p>
 
 | **Feature**                           | **Mocha**                                                                                  | **Jest**                                                                |
@@ -73,7 +73,7 @@ Mocha is a widely-used JavaScript test framework that runs on Node.js and in the
 ### 📌`Mocha vs. Jasmine`
    <p align="center">
     <img src="images/Unit Testing Tool/mocha-logo.png" alt="Image 1" />
-    <img src="images/Unit Testing Tool/jasmine-logo.png" alt="Image 2" />
+    <img src="images/Unit Testing Tool/jasmine-logo.png" alt="Image 2" width="200" />
    </p>
 
 | **Feature**                         | **Mocha**                                                                                  | **Jasmine**                                                   |
