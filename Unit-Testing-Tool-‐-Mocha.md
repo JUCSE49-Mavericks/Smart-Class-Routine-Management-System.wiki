@@ -30,18 +30,13 @@ Mocha is a widely-used JavaScript test framework that runs on Node.js and in the
 ---
 ## `Mocha Vs Other Unit Testing Tools`
 
+
+### 📌`Mocha vs. Jest`
+
    <p align="center">
     <img src="images/Unit Testing Tool/mocha-logo.png" alt="Image 1" />
     <img src="images/Unit Testing Tool/jest-logo.png" alt="Image 2" />
    </p>
-
-   <p align="center">
-    <img src="images/Unit Testing Tool/cypress-logo.png" alt="Image 3" />
-    <img src="images/Unit Testing Tool/jasmine-logo.png" alt="Image 4" />
-   </p>
-
-
-### 📌`Mocha vs. Jest`
 
 | **Feature**                           | **Mocha**                                                                                  | **Jest**                                                                |
 |---------------------------------------|--------------------------------------------------------------------------------------------|-------------------------------------------------------------------------|
@@ -58,6 +53,11 @@ Mocha is a widely-used JavaScript test framework that runs on Node.js and in the
 
 ### 📌`Mocha vs. Cypress`
 
+   <p align="center">
+    <img src="images/Unit Testing Tool/mocha-logo.png" alt="Image 1" />
+    <img src="images/Unit Testing Tool/cypress-logo.png" alt="Image 2" />
+   </p>
+
 | **Feature**                         | **Mocha**                                                                                  | **Cypress**                                                   |
 |-------------------------------------|--------------------------------------------------------------------------------------------|---------------------------------------------------------------|
 | **Focus**                           | **Primarily for unit and integration testing, offering flexibility for various test types.** | Focused on end-to-end testing for web applications.            |
@@ -71,6 +71,10 @@ Mocha is a widely-used JavaScript test framework that runs on Node.js and in the
 
 ---
 ### 📌`Mocha vs. Jasmine`
+   <p align="center">
+    <img src="images/Unit Testing Tool/mocha-logo.png" alt="Image 1" />
+    <img src="images/Unit Testing Tool/jasmine-logo.png" alt="Image 2" />
+   </p>
 
 | **Feature**                         | **Mocha**                                                                                  | **Jasmine**                                                   |
 |-------------------------------------|--------------------------------------------------------------------------------------------|---------------------------------------------------------------|
