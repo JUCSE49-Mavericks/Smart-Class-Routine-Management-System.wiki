@@ -55,7 +55,7 @@ Mocha is a widely-used JavaScript test framework that runs on Node.js and in the
 
    <p align="center">
     <img src="images/Unit Testing Tool/mocha-logo.png" alt="Image 1" />
-    <img src="images/Unit Testing Tool/cypress-logo.png" alt="Image 2" width="250"/>
+    <img src="images/Unit Testing Tool/cypress-logo.png" alt="Image 2" width="300"/>
    </p>
 
 | **Feature**                         | **Mocha**                                                                                  | **Cypress**                                                   |
