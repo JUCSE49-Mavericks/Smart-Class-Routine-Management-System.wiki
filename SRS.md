@@ -667,54 +667,7 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ---
 
-## 9.4 User Story: Recording Teacher Time Preferences via Email Link
-**As a superuser,
-I want to record each teacher’s preferred time ranges for each working day separately via a link sent to their email,
-so that I can collect their availability for scheduling classes efficiently.**
-
-### Confirmation:
-
-**Success -**
-
-1. **Email Invitation Sent:**
-   - The system successfully sends an email to each teacher containing a unique link to input their preferred time ranges for each working day.
-
-2. **Teacher Opens the Link:**
-   - The teacher clicks the link in the email and is directed to a form where they can enter their preferred time ranges (e.g., 9:00 AM - 12:00 PM for Monday)..
-
-3. **Providing Time Ranges for Each Preferred  Day:**
-   - At the end of the semester, the system prompts the teacher to either confirm their previous preferences or modify them. 
-   - The teacher provides or updates their preferred time ranges for each preferred day of the week (e.g., Monday: 9:00 AM - 12:00 PM, Tuesday: 1:00 PM - 3:00 PM).
-
-
-4. **Submitting Preferences:**
-   - The teacher submits their preferences, and the system confirms successful submission.
-   
-
-7. **Superuser Views Preferences:**
-   -The superuser can view and access the stored teacher preferences for scheduling purposes.
-   
-**Failure -**
-
-1. **Email Sending Failure**
-   - Message: "Failed to send the email invitation. Please check the email addresses and try again."
-
-2. **Link Expiration or Invalid Link:**
-   - Message: "The link has expired or is invalid. Please contact the administrator for a new link."
-
-3. **Previous Preferences Not Found::**
-   - Message: "No previous time preferences found. Please input new preferences for each day of the week before submitting"
-
-3. **Teacher Submission Incomplete:**
-   - Message: ""Preferred time ranges are incomplete for one or more days. Please complete the form before submitting.."
-
-4. **Database Saving Failure::**
-   - Message: ""Failed to save the teacher preferences in the database. Please try again."
-
-
----
-
-## 9.5 User Story: Generate Routine
+## 9.4 User Story: Generate Routine
 
 **As a superuser, I want to generate a routine for a department so that the department’s classes can be scheduled efficiently, accounting for teacher preferences, available time slots, and room availability.**
 
@@ -722,8 +675,8 @@ so that I can collect their availability for scheduling classes efficiently.**
 
 **Success -**
 
-1. **Selecting a Department:**
-   The user selects a department from a dropdown menu listing all available departments.
+1. **Retrieving a Department:**
+   - The user retrieves a department from a dropdown menu listing all available departments.
 
 2. **Defining the Number of Slots:**
    - The user inputs the number of daily class slots (e.g., 4 or 5) for the selected department.
@@ -731,7 +684,7 @@ so that I can collect their availability for scheduling classes efficiently.**
 3. **Defining Slot Duration:**
    - The user selects the duration of each class slot for that department from a number of available options.
 
-4. **Selecting Start and End Time of the Day:**
+4. **Retrieving Start and End Time of the Day:**
    - The user specifies the start and end times for the class day of that department (e.g., 9 AM to 5 PM).
 
 5. **Defining the Duration and Time of Lunch Break:**
@@ -741,35 +694,27 @@ so that I can collect their availability for scheduling classes efficiently.**
    - The system retrieves the class count data for each course from a file stored in the database. The file contains information on how many classes each course in the department will have per week (e.g., **theory classes twice a week**, **lab classes once a week**).
 
 7. **Defining the Duration of Specific Classes through Files:**
-   - Super users will upload a file that specifies the duration for each course. The file should include details such as the course name and the required 
-     duration in class slots or total minutes.(e.g., a **lab class that takes up two theory slots**), the super user specifies the number of *regular slots* required .
-     for that course.
+   - Super users will upload a file that specifies the duration for each course. The file should include details such as the course name and the required duration in class slots or total minutes (e.g., a **lab class that takes up two theory slots**). The super user specifies the number of *regular slots* required for that course.
 
-8. **Selecting Number of ‘Regular Classrooms’ Available in the Department:**
-   - The user selects the number of regular classrooms available in the department.
+8. **Retrieving Number of ‘Regular Classrooms’ Available in the Department:**
+   - The number of regular classrooms available in the department is specified via file upload and stored in the database.
 
-9. **Selecting Specialized Classroom Categories and Keeping their Counts:**
-   - The user selects the category of specialized classrooms available in the department (e.g., ‘Circuit Lab’, ‘Computer Lab’).
-     - For each category, an option appears for selecting the name of that category and specifying the number of rooms available in the department for that category.
+9. **Retrieving Specialized Classroom Categories and Keeping their Counts:**
+   - The system retrieves the categories of specialized classrooms available in the department (e.g., ‘Circuit Lab’, ‘Computer Lab’).
+     - For each category, an option appears for retrieving the name of that category and specifying the number of rooms available in the department for that category.
      - *(e.g., In Dept. of CSE, Jahangirnagar University, there are 2 categories of dedicated rooms: Computer Lab (3 rooms), Circuit Lab (1 room))*
 
 10. **Specifying Courses according to Dedicated Rooms:**
-    - The system retrieves the course-room specifications(type of room needed for each course) from the database.
-      - The superuser can also make real time modifications for  the type of room needed for each course  by choosing between **‘regular’** and **‘specialized’** rooms. Specialized rooms are further classified according to the available specialized rooms in the department, such as **circuit labs** for circuit classes and **computer labs** for programming or networking courses.
+    - The system retrieves the course-room specifications (type of room needed for each course) from the database.
+      - The superuser can also make real-time modifications for the type of room needed for each course by choosing between **‘regular’** and **‘specialized’** rooms. Specialized rooms are further classified according to the available specialized rooms in the department, such as **circuit labs** for circuit classes and **computer labs** for programming or networking courses.
 
-11. **Viewing and Applying Teacher Preferences:**
-    - The system displays a list of all teachers in the selected department, along with their **preferred time ranges for each working day**, which were 
-       recorded earlier via **email links**. The preferences will guide the routine generation, ensuring that classes are scheduled based on each 
-       teacher’s availability.
-    
-
-12. **Generating the Routine:**
+11. **Generating the Routine:**
     - The user clicks "Generate Routine." The system processes all the inputs, creates the class schedule, and displays it for review.
 
 **Failure -**
 
-1. **Department Selection Failure:**
-   - Message: "Department selection failed. Please try again."
+1. **Department Retrieval Failure:**
+   - Message: "Department retrieval failed. Please try again."
 
 2. **Number of Slots Not Defined:**
    - Message: "Number of class slots is missing. Please define the number of slots to proceed."
@@ -784,32 +729,30 @@ so that I can collect their availability for scheduling classes efficiently.**
    - Message: "Lunch break time not provided. Please specify when the break will occur."
 
 6. **Class Count Not Specified for Courses:**
-     If the system encounters an issue reading the file or if the data is incomplete, the user will receive the following message:
-   - Message: "Unable to retrieve class counts for courses from the file. Please ensure the file is correctly stored in the database and contains all 
-     necessary data."
+   - Message: "Unable to retrieve class counts for courses from the database. Please ensure the data is correctly stored in the database."
 
 7. **Class Duration for Specific Courses Not Defined:**
-   - Message: "Combined slot duration for a specific course is not provided. Please ensure the file is correctly stored in the database and contains all 
-     necessary data.”
+   - Message: "Combined slot duration for a specific course is not provided. Please ensure the data is correctly stored in the database."
 
-8. **Regular Classroom Count Not Selected:**
-   - Message: "Number of regular classrooms available in the department is not selected."
+8. **Regular Classroom Count Not Retrieved:**
+   - Message: "Unable to retrieve the number of regular classrooms available in the department from the database."
 
-9. **Specialized Classroom Category Not Selected:**
-   - Message: "Category of specialized classroom not selected. Please select the type and number of specialized rooms."
+9. **Specialized Classroom Category Not Retrieved:**
+   - Message: "Unable to retrieve the category of specialized classrooms from the database. Please ensure the data is correctly stored."
 
 10. **Room Type Not Specified for Courses:**
-      If the system encounters issues retrieving the course-room specifications from the database, or if the data is incomplete, the user will receive the following message:
     - Message: "Unable to retrieve course-room specifications from the database. Please ensure the data is correctly stored or updated in the database."
 
 11. **Teacher Preferences Not Recorded:**
- If the preferences file cannot be retrieved from the database, or if preferences are incomplete, the system will notify the user with the message:
-    - Message: "Teacher preferences for time slots or days are incomplete. Please select preferred times and days for each teacher."
+    - Message: "Unable to retrieve teacher preferences for time slots or days from the database. Please ensure the data is correctly stored."
 
 12. **Routine Generation Failure:**
-    - Message: "Failed to generate the routine due to incomplete or conflicting inputs. Please review the inputs and try again."---
+    - Message: "Failed to generate the routine due to incomplete or conflicting inputs. Please review the inputs and try again."
 
-## 9.6 User Story: Filter Syllabus (Teacher)
+
+---
+
+## 9.5 User Story: Filter Syllabus (Teacher)
 
 **As a teacher, I want to fetch the syllabus for the courses I teach so that I can easily access and review the course details, including learning objectives, chapters, and other criteria.**
 
@@ -876,7 +819,7 @@ so that I can collect their availability for scheduling classes efficiently.**
 7. **Download Failure:**
    - Message: "Failed to download the syllabus. Please try again later."---
 
-## 9.7 User Story: Filter Syllabus (Student)
+## 9.6 User Story: Filter Syllabus (Student)
 
 **As a student, I want to view and download the syllabus for my academic year so that I can easily access the course details, learning objectives, and required chapters for all courses in that year.**
 
@@ -939,7 +882,7 @@ so that I can collect their availability for scheduling classes efficiently.**
 7. **Download Failure:**
    - **Message:** "Failed to download the syllabus. Please try again later."---
 
-## 9.8 **Scheduling Class:**
+## 9.7 **Scheduling Class:**
 
 **As a Teacher, I want to schedule my class so that I may be able to confirm, cancel, and reschedule my class.**
 
@@ -988,7 +931,7 @@ so that I can collect their availability for scheduling classes efficiently.**
 
 ---
 
-## 9.9 Assign Course Teacher:
+## 9.8 Assign Course Teacher:
 
 **As a Super User, I want to assign one or more teachers for each of the courses in an exam year so that the courses have assigned teachers.**
 
@@ -1020,7 +963,7 @@ so that I can collect their availability for scheduling classes efficiently.**
 
 ---
 
-## 9.10 User Story: Update Class Representative Information (Administrator)
+## 9.9 User Story: Update Class Representative Information (Administrator)
 
 **As an administrator, I want to update the class representative (CR) information for particular batches so that students and teachers can easily contact their CRs for updates or assistance.**
 
@@ -1078,7 +1021,7 @@ so that I can collect their availability for scheduling classes efficiently.**
 
 ---
 
-## 9.11 User Story: View Class Representative Information (Student and Teacher)
+## 9.10 User Story: View Class Representative Information (Student and Teacher)
 
 **As a student or teacher, I want to view the contact details of the class representative for my batch and courses so that I can easily reach out to them for assistance and updates.**
 
@@ -1128,7 +1071,7 @@ so that I can collect their availability for scheduling classes efficiently.**
 
 ---
 
-## 9.12 User Story: View Academic Calendar
+## 9.11 User Story: View Academic Calendar
 
 **As a user, I want to view the academic calendar so that I can know about different scheduled academic activities.**
 
@@ -1176,7 +1119,7 @@ so that I can collect their availability for scheduling classes efficiently.**
 
 ---
 
-## 9.13 User Story: View Class Routine
+## 9.12 User Story: View Class Routine
 
 **As a user, I want to view the class routine so that I can get the class schedule.**
 
@@ -1242,7 +1185,7 @@ so that I can collect their availability for scheduling classes efficiently.**
 
 ---
 
-## 9.14 User Story: Generate Makeup Class Routine
+## 9.13 User Story: Generate Makeup Class Routine
 
 **As a user, I want to create a Makeup Class Routine so that if enough classes is not performed for any particular course then it can be compensated.**
 
@@ -1307,7 +1250,7 @@ so that I can collect their availability for scheduling classes efficiently.**
 
 ---
 
-## 9.15 User Story: Upload Files
+## 9.14 User Story: Upload Files
 
 **As a Super user, I want to upload files so that I can store various information of departments, students, teachers and faculties.**
 
@@ -1341,7 +1284,7 @@ so that I can collect their availability for scheduling classes efficiently.**
 
 ---
 
-## 9.16 User Story: Approve Rescheduling Class (Exam Committee)
+## 9.15 User Story: Approve Rescheduling Class (Exam Committee)
 
 **As an administrator,** I want to approve or reject class rescheduling requests so that I can manage the class schedule efficiently, and if a scheduling conflict arises, the system automatically proposes an alternative time.
 
@@ -1397,7 +1340,7 @@ so that I can collect their availability for scheduling classes efficiently.**
 ---
 
 
-## 9.17 User Story: View Personalized Dashboard
+## 9.16 User Story: View Personalized Dashboard
 
 **As a teacher/student/staff/superuser,**  
 I want to view a personalized dashboard so that I can easily access the information relevant to my role, such as my daily class schedule, any updates, and notifications related to my responsibilities within the system.
