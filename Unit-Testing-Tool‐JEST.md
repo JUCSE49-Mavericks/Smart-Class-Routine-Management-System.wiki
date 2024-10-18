@@ -1,8 +1,6 @@
 ---
-
-# 🎯 **Jest Unit Testing Tool Documentation**  
-
 ## `Author`: <a href="Mitu-page" style="text-decoration: none;">Jannati Tajrimin Mitu</a>
+# 🎯 **Jest Unit Testing Tool Documentation**  
 
 <img src="images/JEST.png" alt="check">
 
