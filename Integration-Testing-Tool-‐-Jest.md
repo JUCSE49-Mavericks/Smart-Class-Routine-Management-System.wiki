@@ -2,7 +2,7 @@
 
 <p align="center">
   <a>
-    <img src=" Images/jestIntegrationTestingTool/jest.PNG" alt="Jest Icon" />
+    <img src="images/jestIntegrationTestingTool/jest1.PNG" alt="Jest Icon" />
   </a>
 </p>
 
@@ -36,7 +36,7 @@ Integration testing involves combining individual units or components of an appl
 
   <p align="center">
   <a>
-    <img src=" Images/jest1.PNG" alt="Install npm" />
+    <img src=" images/jestIntegrationTestingTool/jest1.PNG" alt="Install npm" />
   </a>
 </p>
 
@@ -48,7 +48,7 @@ Suppose you have an Express server with routes that interact with a database. Yo
 
  <p align="center">
   <a>
-    <img src=" Images/jest4.PNG" alt="Project Structure" />
+    <img src=" images/jestIntegrationTestingTool/jest4.PNG" alt="Project Structure" />
   </a>
 </p>
 
@@ -56,7 +56,7 @@ Suppose you have an Express server with routes that interact with a database. Yo
 
  <p align="center">
   <a>
-    <img src=" Images/jest7.PNG" alt="app.js" />
+    <img src=" images/jestIntegrationTestingTool/jest7.PNG" alt="app.js" />
   </a>
 </p>
 
@@ -64,7 +64,7 @@ Suppose you have an Express server with routes that interact with a database. Yo
 
  <p align="center">
   <a>
-    <img src=" Images/jest8.PNG" alt="routes/users.js" />
+    <img src=" images/jestIntegrationTestingTool/jest8.PNG" alt="routes/users.js" />
   </a>
 </p>
 
@@ -72,7 +72,7 @@ Suppose you have an Express server with routes that interact with a database. Yo
 
  <p align="center">
   <a>
-    <img src=" Images/jest9.PNG" alt="models/user.js" />
+    <img src=" images/jestIntegrationTestingTool/jest9.PNG" alt="models/user.js" />
   </a>
 </p>
 
@@ -80,13 +80,13 @@ Suppose you have an Express server with routes that interact with a database. Yo
 
  <p align="center">
   <a>
-    <img src=" Images/jest10.PNG" alt="integration.test.js-2" />
+    <img src="images/jestIntegrationTestingTool/jest10.PNG" alt="integration.test.js-2" />
   </a>
 </p>
 
  <p align="center">
   <a>
-    <img src=" Images/jest11.PNG" alt="integration.test.js-1" />
+    <img src="images/jestIntegrationTestingTool/jest11.PNG" alt="integration.test.js-1" />
   </a>
 </p>
 
@@ -94,7 +94,7 @@ Suppose you have an Express server with routes that interact with a database. Yo
 
  <p align="center">
   <a>
-    <img src=" Images/jest5.PNG" alt="package.json" />
+    <img src="images/jestIntegrationTestingTool/jest5.PNG" alt="package.json" />
   </a>
 </p>
 
@@ -102,7 +102,7 @@ Suppose you have an Express server with routes that interact with a database. Yo
 
  <p align="center">
   <a>
-    <img src=" Images/jest12.PNG" alt="Run Tests" />
+    <img src="images/jestIntegrationTestingTool/jest12.PNG" alt="Run Tests" />
   </a>
 </p>
 
@@ -110,7 +110,7 @@ Suppose you have an Express server with routes that interact with a database. Yo
 
  <p align="center">
   <a>
-    <img src=" Images/jest13.PNG" alt="Expected Output " />
+    <img src="images/jestIntegrationTestingTool/jest13.PNG" alt="Expected Output " />
   </a>
 </p>
 
