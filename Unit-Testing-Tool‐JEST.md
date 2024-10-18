@@ -2,6 +2,8 @@
 
 # 🎯 **Jest Unit Testing Tool Documentation**  
 
+## `Author`: <a href="Mitu-page" style="text-decoration: none;">Jannati Tajrimin Mitu</a>
+
 <img src="images/JEST.png" alt="check">
 
 ![Jest](https://img.shields.io/badge/Jest-Unit_Testing-red?style=for-the-badge&logo=jest) ![License](https://img.shields.io/github/license/facebook/jest?style=for-the-badge)  
