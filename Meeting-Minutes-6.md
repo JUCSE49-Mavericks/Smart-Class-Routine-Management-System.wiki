@@ -14,7 +14,7 @@
 
 | ACTION                         | MEMBER(S)              | DEADLINE   |
 |--------------------------------|------------------------|------------|
-| Toggl        | SH, UJ, TM, TS, RAI, AN| 23/09/2024 |
+| Toggl        | SH, UJ, TM, TS, RAI, AN| 23/10/2024 |
 | TDD          | SH, UJ, TM, TS, RAI, AN| 23/10/2024 |
 
 ---
