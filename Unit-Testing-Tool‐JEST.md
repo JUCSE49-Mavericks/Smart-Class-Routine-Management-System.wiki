@@ -189,6 +189,35 @@ This will create a `coverage` folder containing metrics like:
 
 ---
 
+<h1 align="center">📊 Jest vs Mocha vs Jasmine: A Comparative Guide</h1>
+
+## Overview  
+This table provides a detailed comparison of Jest, Mocha, and Jasmine across key criteria to help developers understand when Jest is the optimal choice.
+
+---
+
+## Comparison Table: Jest vs Mocha vs Jasmine  
+
+| **Criteria**                | **Jest**                                  | **Mocha**                                  | **Jasmine**                                |
+|-----------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|
+| **Configuration**            | Zero-config, works out-of-the-box.         | Requires setup and configuration.          | Minimal setup, but requires some tweaking. |
+| **Performance**              | Runs tests in parallel by default.         | Single-threaded; slower without tuning.   | No built-in parallel support.              |
+| **Built-in Features**        | Comes with spies, mocks, and assertions.  | Requires additional libraries (e.g., Chai, Sinon). | No built-in mocks, spies must be manually created. |
+| **Community & Ecosystem**    | Highly popular in React/Node.js projects. | Strong community but requires more dependencies. | Smaller community but stable.              |
+| **Asynchronous Code Testing**| Native support for async/await.            | Requires more boilerplate for async code. | Async support available, but with quirks. |
+| **Snapshot Testing**         | Built-in support for snapshot testing.    | No built-in snapshot support.              | No snapshot support.                      |
+| **Code Coverage**            | Code coverage built-in.                   | Requires `nyc` or `istanbul` integration. | No built-in coverage; external tools needed. |
+| **Ease of Use**              | Simplifies testing with integrated tools. | Requires separate libraries for assertions, spies, and mocks. | Basic API, but can feel less modern. |
+| **Use Case Suitability**     | Ideal for React, Node.js, and TypeScript projects. | Best for highly customized testing setups. | Good for legacy systems or simple unit tests. |
+| **Learning Curve**           | Easier for beginners with simple APIs.    | Requires learning multiple tools (e.g., Mocha + Chai + Sinon). | Moderate; fewer dependencies but limited features. |
+
+---
+
+## Summary  
+Jest excels in projects where **simplicity, speed, and built-in features** are essential. It’s especially powerful for React and Node.js applications, thanks to **zero-config support** and **snapshot testing**. While Mocha and Jasmine have their strengths, Jest offers an all-in-one testing solution that reduces the need for extra tools or libraries.
+
+---
+
 ## 🔗 **References**  
 - [Jest Official Documentation](https://jestjs.io/)  
 - [Jest GitHub Repository](https://github.com/facebook/jest)  
