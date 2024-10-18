@@ -6,7 +6,7 @@
   </a>
 </p>
 
-
+## **Author:** **Trisha Sarkar**
 ## What is Jest?
 
 [Jest](https://jestjs.io/) is a delightful JavaScript testing framework maintained by Facebook, designed primarily for React applications but versatile enough to test any JavaScript code. It offers an integrated testing experience with zero configuration required for most projects.
