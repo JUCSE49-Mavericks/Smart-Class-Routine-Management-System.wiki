@@ -1,13 +1,12 @@
 ## Date, Time and Location  
-`22 September` `09:30 PM - 11:00 PM` `Discord`  
+`16 October` `09:30 PM - 11:00 PM` `Discord`  
 
 ## Attendees  
 `Sadia Hossain(SH)` `Umma Sumaiya Jahan(UJ)` `Tajrimin Mitu(TM)` `Trisha Sarkar(TS)` `Akila Nipo(AN)` `Rubayed All Islam(RAI)`  
 
 ## Decisions  
-* DB Schema has been designed & posted in GitHub Wiki.  
-* Work on architectural pattern is in progress.  
-* Team members were assigned the task of designing the DFD of the project.  
+* Unit Testing tool has been selected
+* Integration Testing tool has been selected
 
 ---
 
@@ -15,8 +14,8 @@
 
 | ACTION                         | MEMBER(S)              | DEADLINE   |
 |--------------------------------|------------------------|------------|
-| Data Flow Diagram (DFD)        | SH, UJ, TM, TS, RAI, AN| 24/09/2024 |
-| Additional Task (Add details)  | (Assign members)       | (Set date) |
+| Toggl        | SH, UJ, TM, TS, RAI, AN| 23/09/2024 |
+| TDD          | SH, UJ, TM, TS, RAI, AN| 23/10/2024 |
 
 ---
 
