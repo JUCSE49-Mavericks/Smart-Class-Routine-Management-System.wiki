@@ -21,5 +21,5 @@
 ---
 
 <p align="center">
-  ![](images/Meetings/Meeting_Minutes_6.PNG)
+   <img src="images/Meetings/Meeting_Minutes_6.PNG" alt="check">
 </p>
