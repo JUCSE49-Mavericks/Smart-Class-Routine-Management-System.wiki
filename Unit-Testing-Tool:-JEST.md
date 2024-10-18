@@ -1,52 +1,90 @@
 ---
 
-# **Jest Unit Testing Tool Documentation**
+# 🎯 **Jest Unit Testing Tool Documentation**  
 
-## 📖 Overview  
-Jest is a comprehensive testing framework for JavaScript applications. Known for its simplicity, speed, and flexibility, Jest offers built-in tools for assertions, mocks, and code coverage. It works seamlessly with libraries such as Node.js and React.
-
----
-
-## **Key Features**  
-- **Simple Setup:** No extra configuration needed.  
-- **Mocking Utilities:** Create mocks for functions and modules.  
-- **Snapshot Testing:** Capture UI output and detect unintended changes.  
-- **Asynchronous Support:** Handle promises and async functions effortlessly.  
-- **Performance:** Runs tests in parallel for faster results.  
+![Jest](https://img.shields.io/badge/Jest-Unit_Testing-red?style=for-the-badge&logo=jest) ![License](https://img.shields.io/github/license/facebook/jest?style=for-the-badge)  
 
 ---
 
-## **Installation and Setup**  
-1. Install Jest via npm:
-   ```bash
-   npm install --save-dev jest
-   ```
-2. Add the following script to your `package.json`:
-   ```json
-   "scripts": {
-     "test": "jest"
-   }
-   ```
-3. Run your tests using:
-   ```bash
-   npm test
-   ```
+## 📋 **Overview**  
+
+Jest is an open-source testing framework maintained by Facebook, primarily designed for testing JavaScript applications. It is widely used for **unit, integration, and snapshot testing** in Node.js, React, and other JavaScript projects. Jest requires **zero configuration** and supports small to large applications seamlessly.  
 
 ---
 
-## **Writing Tests with Jest**  
-Create two files:  
+## 📑 **Table of Contents**  
+1. [Key Features](#key-features)  
+2. [Installation and Setup](#installation-and-setup)  
+3. [Writing Tests with Jest](#writing-tests-with-jest)  
+4. [Running Tests](#running-tests)  
+5. [Jest Assertions](#jest-assertions)  
+6. [Mocking in Jest](#mocking-in-jest)  
+7. [Code Coverage](#code-coverage)  
+8. [Best Practices](#best-practices)  
+9. [References](#references)  
 
-**`sum.js`**  
+---
+
+## 🚀 **Key Features**  
+
+| **Feature**                 | **Description**                                  |
+|-----------------------------|--------------------------------------------------|
+| **Zero Configuration**      | Works out of the box without extra setup.        |
+| **Mocking & Spies**          | Mock functions and modules for better isolation. |
+| **Snapshot Testing**         | Track UI changes with snapshots.                |
+| **Asynchronous Testing**     | Supports promises, callbacks, and async/await.  |
+| **Code Coverage Reporting**  | Built-in reports for test coverage.             |
+| **Parallel Test Execution**  | Runs tests in parallel to boost performance.    |
+| **TypeScript Support**       | Works with ES6+ and TypeScript.                 |
+
+---
+
+## ⚙️ **Installation and Setup**  
+
+### **Prerequisites**  
+- **Node.js**: Ensure Node.js and npm are installed.  
+- **JavaScript Project**: Jest works with new or existing projects.  
+
+### **Installing Jest**  
+```bash
+# Using npm
+npm install --save-dev jest
+
+# Using yarn
+yarn add --dev jest
+```
+
+### **Add Jest to package.json**  
+```json
+"scripts": {
+  "test": "jest"
+}
+```
+
+For advanced setups, use `jest.config.js`:  
 ```javascript
+module.exports = {
+  verbose: true,
+  testEnvironment: "node",
+};
+```
+
+---
+
+## ✍️ **Writing Tests with Jest**  
+
+A typical Jest test file has `.test.js` or `.spec.js` extension.  
+
+```javascript
+// sum.js
 function sum(a, b) {
   return a + b;
 }
 module.exports = sum;
 ```
 
-**`sum.test.js`**  
 ```javascript
+// sum.test.js
 const sum = require('./sum');
 
 test('adds 1 + 2 to equal 3', () => {
@@ -54,143 +92,104 @@ test('adds 1 + 2 to equal 3', () => {
 });
 ```
 
-When you run `npm test`, Jest will automatically detect and execute all test files.
+- **`test()`**: Defines a test case.  
+- **`expect()`**: Asserts the expected outcome.  
+- **`.toBe()`**: Strict equality matcher.  
 
 ---
 
-## **Matchers in Jest**  
-Jest provides various matchers for different types of assertions.  
+## 🏃‍♂️ **Running Tests**  
 
-### Basic Matchers  
-```javascript
-test('two plus two is four', () => {
-  expect(2 + 2).toBe(4); // Strict equality
-});
-```
-
-### Matchers for Objects  
-```javascript
-test('object comparison', () => {
-  const obj = { a: 1, b: 2 };
-  expect(obj).toEqual({ a: 1, b: 2 }); // Deep equality
-});
-```
-
-### Handling Exceptions  
-```javascript
-function throwError() {
-  throw new Error('Something went wrong');
-}
-
-test('throws error', () => {
-  expect(() => throwError()).toThrow('Something went wrong');
-});
-```
-
----
-
-## **Testing Asynchronous Code**  
-Jest makes it simple to test async functions using **Promises** and **async/await**.  
-
-### Using Promises  
-```javascript
-test('resolves with data', () => {
-  return expect(Promise.resolve('data')).resolves.toBe('data');
-});
-```
-
-### Using `async/await`  
-```javascript
-async function fetchData() {
-  return 'fetched data';
-}
-
-test('async function returns data', async () => {
-  const data = await fetchData();
-  expect(data).toBe('fetched data');
-});
-```
-
----
-
-## **Setup and Teardown**  
-Use **`beforeEach()`**, **`afterEach()`**, **`beforeAll()`**, and **`afterAll()`** for managing setup and cleanup tasks.
-
-```javascript
-beforeEach(() => {
-  console.log('Runs before each test');
-});
-
-afterEach(() => {
-  console.log('Runs after each test');
-});
-
-test('example test', () => {
-  expect(true).toBe(true);
-});
-```
-
----
-
-## **Mock Functions**  
-Mock functions allow you to monitor function calls and control return values.
-
-### Basic Mock Example  
-```javascript
-const mockFn = jest.fn().mockReturnValue('default');
-
-console.log(mockFn()); // 'default'
-mockFn.mockReturnValueOnce('first call');
-console.log(mockFn()); // 'first call'
-console.log(mockFn()); // 'default'
-```
-
-### Mocking Modules  
-```javascript
-jest.mock('./user');
-const user = require('./user');
-
-user.getName.mockReturnValue('John Doe');
-
-test('mocked function call', () => {
-  expect(user.getName()).toBe('John Doe');
-});
-```
-
----
-
-## **Jest Platform Tools**  
-| **Feature**         | **Description**                                    |
-|---------------------|----------------------------------------------------|
-| **JSDOM**           | Simulates a browser-like environment for front-end testing. |
-| **Snapshot Testing**| Captures component states to detect unexpected changes. |
-| **Watch Mode**      | Automatically re-runs tests on file changes.        |
-| **Coverage Reports**| Displays code coverage for better test insights.    |
-
----
-
-## **Running Tests**  
-
-### Run all tests:  
+Run tests using:  
 ```bash
 npm test
 ```
 
-### Run tests in watch mode:  
+Alternatively, run with Jest CLI:  
 ```bash
-npx jest --watch
+npx jest
 ```
 
-### Generate code coverage report:  
-```bash
-npx jest --coverage
+### **Common Options**  
+- **`--watch`**: Run tests in watch mode.  
+- **`--coverage`**: Generate code coverage reports.  
+- **`--verbose`**: Display detailed test results.  
+
+---
+
+## ✅ **Jest Assertions**  
+
+| **Matcher**          | **Description**                                |
+|----------------------|------------------------------------------------|
+| **`.toBe()`**        | Strict equality comparison.                    |
+| **`.toEqual()`**     | Deep equality for objects or arrays.           |
+| **`.toBeNull()`**    | Checks if a value is `null`.                   |
+| **`.toBeDefined()`** | Verifies if a value is defined.                |
+| **`.toHaveLength()`**| Checks length of arrays or strings.            |
+
+### **Example**  
+```javascript
+test('object assignment', () => {
+  const data = { one: 1 };
+  data['two'] = 2;
+  expect(data).toEqual({ one: 1, two: 2 });
+});
 ```
 
 ---
 
-## **Conclusion**  
-This documentation provides a practical guide to using Jest for unit testing JavaScript applications. With its robust matchers, mocking capabilities, and support for asynchronous testing, Jest ensures your code remains reliable and maintainable over time.
+## 🎭 **Mocking in Jest**  
 
-For further details, visit the [Jest Official Documentation](https://jestjs.io/).
+Mocking helps isolate tests by replacing dependencies with mock functions.  
+
+### **Mocking a Function**  
+```javascript
+const myMock = jest.fn().mockReturnValueOnce(10).mockReturnValueOnce(20);
+
+console.log(myMock()); // 10
+console.log(myMock()); // 20
+```
+
+### **Mocking a Module**  
+```javascript
+jest.mock('./myModule');
+const myModule = require('./myModule');
+
+test('mocked function call', () => {
+  myModule.someFunction.mockReturnValue('mocked value');
+  expect(myModule.someFunction()).toBe('mocked value');
+});
+```
+
+---
+
+## 📊 **Code Coverage**  
+
+Generate code coverage reports with:  
+```bash
+npx jest --coverage
+```
+
+This will create a `coverage` folder containing metrics like:  
+- **Statements Covered**  
+- **Branches Tested**  
+- **Functions Covered**  
+- **Lines Covered**  
+
+---
+
+## 🏆 **Best Practices**  
+1. **Isolate Tests:** Ensure tests run independently.  
+2. **Use Mocking Carefully:** Mock external dependencies only when necessary.  
+3. **Write Descriptive Test Names:** Test names should reflect the purpose clearly.  
+4. **Group Tests:** Use `describe()` to group related tests.  
+5. **Run Tests Frequently:** Use watch mode to catch bugs early.  
+
+---
+
+## 🔗 **References**  
+- [Jest Official Documentation](https://jestjs.io/)  
+- [Jest GitHub Repository](https://github.com/facebook/jest)  
+- [FreeCodeCamp: Testing JavaScript with Jest](https://www.freecodecamp.org/news/how-to-test-javascript-with-jest/)  
 
 ---
