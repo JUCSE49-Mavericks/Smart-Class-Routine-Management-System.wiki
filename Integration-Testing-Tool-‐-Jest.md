@@ -2,7 +2,7 @@
 
 <p align="center">
   <a>
-    <img src=" Images/jest.PNG" alt="Jest Icon" />
+    <img src=" Images/jestIntegrationTestingTool/jest.PNG" alt="Jest Icon" />
   </a>
 </p>
 
