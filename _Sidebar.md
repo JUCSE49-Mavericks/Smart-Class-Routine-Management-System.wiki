@@ -8,4 +8,9 @@
 
 ---
 
+## 📄 [Coding Standard](https://github.com/Akila-Nipo/Smart-Class-Routine-Management-System/blob/main/resources/Coding%20Standard%20Final.pdf)
+
+---
+
 ## 📄 [Unit Testing Tool](https://github.com/Akila-Nipo/Smart-Class-Routine-Management-System/blob/ed0be41482aec4fd3bc6b90a50fef80077afcbfe/resources/Unit%20Testing%20Tool.pdf)
+
