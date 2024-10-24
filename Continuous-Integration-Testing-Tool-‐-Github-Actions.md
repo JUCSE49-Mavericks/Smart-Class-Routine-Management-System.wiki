@@ -35,7 +35,7 @@ Continuous Integration (CI) is a software development practice where code change
   </a>
 </p>
 
-## Install jest for testing
+## Install mocha-chai for testing
 
 <p align="center">
   <a>
