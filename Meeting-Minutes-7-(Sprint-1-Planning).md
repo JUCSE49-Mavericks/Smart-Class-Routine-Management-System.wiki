@@ -173,9 +173,9 @@
 
 ---
 
-<img src="images/Sprints/Sprint1/backlogAction1.jpg" alt="Image 1"/>  
-<img src="images/Sprints/Sprint1/backlogAction2.jpg" alt="Image 2"/>
-<img src="images/Sprints/Sprint1/backlogAction3.jpg" alt="Image 3"/>
+<p align="center"><img src="images/Sprints/Sprint1/backlogAction1.jpg" alt="Image 1"/></p> 
+<p align="center"><img src="images/Sprints/Sprint1/backlogAction2.jpg" alt="Image 2"/></p>
+<p align="center"><img src="images/Sprints/Sprint1/backlogAction3.jpg" alt="Image 3"/></p>
 
 
 
