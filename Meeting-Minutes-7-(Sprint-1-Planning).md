@@ -33,9 +33,7 @@
 ---
 
 # `🚀 Sprint 1 Planning Flow`
-<p align="center">
-  <img src="images/Sprints/sprintImage.png" alt="check">
-</p>
+
 
 ### `🛠️ Decisions for Sprint-1 Planning:`
 
@@ -78,9 +76,7 @@
 
 **🗓️ Deadline:** Nov 2, 2024  
 
-<p align="center">
-<img src="images/Sprints/Sprint1/1.jpg" alt="Image 1"/>
-</p>
+
 ---
 
 #### **`📁 Upload File`**
@@ -104,9 +100,6 @@
 
 **🗓️ Deadline:** Nov 2, 2024  
 
-<p align="center">
-<img src="images/Sprints/Sprint1/2.jpg" alt="Image 1"/>
-</p>
 
 ---
 
@@ -126,9 +119,7 @@
 
 **🗓️ Deadline:** Nov 2, 2024  
 
-<p align="center">
-<img src="images/Sprints/Sprint1/3.jpg" alt="Image 1"/>
-</p>
+
 ---
 
 #### `🛠️ Generate Class Routine`
@@ -146,10 +137,6 @@
 **👤 Assigned to:** Akila Nipo (AN)  
 
 **🗓️ Deadline:** Nov 2, 2024  
-
-<p align="center">
-<img src="images/Sprints/Sprint1/4.jpg" alt="Image 1"/>
-</p>
 
 ---
 
@@ -169,9 +156,6 @@
 
 **🗓️ Deadline:** Nov 2, 2024 
 
-<p align="center">
-<img src="images/Sprints/Sprint5/1.jpg" alt="Image 1"/>
-</p> 
 
 ---
 
@@ -191,10 +175,6 @@
 
 **🗓️ Deadline:** Nov 2, 2024  
 
-
-<p align="center">
-<img src="images/Sprints/Sprint1/5.jpg" alt="Image 1"/>
-</p>
 ---
 
 
