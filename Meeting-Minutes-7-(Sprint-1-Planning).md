@@ -177,13 +177,13 @@
 
 <p>
 <img src="images/Sprints/Sprint1/1.jpg" alt="Image 1"/>
-img src="images/Sprints/Sprint1/2.jpg" alt="Image 1"/>
-img src="images/Sprints/Sprint1/3.jpg" alt="Image 1"/>
+<img src="images/Sprints/Sprint1/2.jpg" alt="Image 1"/>
+<img src="images/Sprints/Sprint1/3.jpg" alt="Image 1"/>
 </p> 
 <p>
 <img src="images/Sprints/Sprint1/4.jpg" alt="Image 1"/>
-img src="images/Sprints/Sprint1/5.jpg" alt="Image 1"/>
-img src="images/Sprints/Sprint1/6.jpg" alt="Image 1"/>
+<img src="images/Sprints/Sprint1/5.jpg" alt="Image 1"/>
+<img src="images/Sprints/Sprint1/6.jpg" alt="Image 1"/>
 </p> 
 
 
