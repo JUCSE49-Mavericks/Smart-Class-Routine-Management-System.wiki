@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="images/Sprints/sprintImage.png" alt="check">
+</p>
+
 ## Date, Time and Location
 `24 October` `09:30 PM - 11:00 PM` `Discord`
 
@@ -169,9 +173,9 @@
 
 ---
 
-<img src="images/Sprints/Sprint1/backlogAction1.jpg" alt="Image 1" width="200"/>  
-<img src="images/Sprints/Sprint1/backlogAction2.jpg" alt="Image 2" width="200"/>
-<img src="images/Sprints/Sprint1/backlogAction3.jpg" alt="Image 3" width="200"/>
+<img src="images/Sprints/Sprint1/backlogAction1.jpg" alt="Image 1"/>  
+<img src="images/Sprints/Sprint1/backlogAction2.jpg" alt="Image 2"/>
+<img src="images/Sprints/Sprint1/backlogAction3.jpg" alt="Image 3"/>
 
 
 
