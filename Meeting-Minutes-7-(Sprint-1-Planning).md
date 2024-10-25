@@ -1,5 +1,5 @@
 ## Date, Time and Location
-`24 November` `09:30 PM - 11:00 PM` `Discord`
+`24 October` `09:30 PM - 11:00 PM` `Discord`
 
 ## Attendees
 `Sadia Hossain(SH)` `Umma Sumaiya Jahan(UJ)` `Tajrimin Mitu(TM)` `Trisha Sarkar(TS)` `Akila Nipo(AN)` `Rubayed All Islam(RAI)`
