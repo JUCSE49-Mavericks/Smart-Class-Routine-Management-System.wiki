@@ -32,12 +32,12 @@
 
 ---
 
-# 🚀 **Sprint 1 Planning Flow**
+# `🚀 Sprint 1 Planning Flow`
 <p align="center">
   <img src="images/Sprints/sprintImage.png" alt="check">
 </p>
 
-### 🛠️ **Decisions for Sprint-1 Planning:**
+### `🛠️ Decisions for Sprint-1 Planning:`
 
 1. **🗂️ Product Backlog and Sprint Backlog**: We have decided to create a Product Backlog and Sprint Backlog in Trello.
 
@@ -55,7 +55,7 @@
 
 ---
 
-### 📋 **Sprint 1 Backlog and General Actions**
+### `📋 Sprint 1 Backlog and General Actions`
 
 
 #### **`👤 View Personalized Dashboard`**
@@ -179,7 +179,7 @@
 
 
 
-### ✅ **Definition of Done (DoD):**
+### `✅ Definition of Done (DoD):`
 
  **✔️** Followed coding standards and guidelines.
 
@@ -193,7 +193,7 @@
 
 ---
 
-### 📅 **Sprint Review/Retrospective:**
+### 📅 `Sprint Review/Retrospective:`
 
 The retrospective meeting is scheduled for **November 2nd** to review the sprint's performance, including successes, areas for improvement, and potential adjustments for the upcoming sprint, in collaboration with the supervisor. 
 
