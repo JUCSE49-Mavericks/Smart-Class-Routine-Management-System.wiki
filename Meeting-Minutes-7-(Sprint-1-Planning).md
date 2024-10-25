@@ -175,9 +175,19 @@
 
 ---
 
-<p align="center"><img src="images/Sprints/Sprint1/backlogAction1.jpg" alt="Image 1"/></p> 
-<p align="center"><img src="images/Sprints/Sprint1/backlogAction2.jpg" alt="Image 2"/></p>
-<p align="center"><img src="images/Sprints/Sprint1/backlogAction3.jpg" alt="Image 3"/></p>
+<p>
+<img src="images/Sprints/Sprint1/1.jpg" alt="Image 1"/>
+img src="images/Sprints/Sprint1/2.jpg" alt="Image 1"/>
+img src="images/Sprints/Sprint1/3.jpg" alt="Image 1"/>
+</p> 
+<p>
+<img src="images/Sprints/Sprint1/4.jpg" alt="Image 1"/>
+img src="images/Sprints/Sprint1/5.jpg" alt="Image 1"/>
+img src="images/Sprints/Sprint1/6.jpg" alt="Image 1"/>
+</p> 
+
+
+
 
 
 
