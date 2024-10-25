@@ -20,8 +20,7 @@
 
 | ACTION                        | MEMBER(S) | DEADLINE   |
 |-------------------------------|-----------|------------|
-| Make Product backlog &
- Sprint-1 backlog               |SH,UJ,TM,TS,RAI,AN        | 25/10/2024 |
+| Make Product backlog & Sprint-1 backlog               |SH,UJ,TM,TS,RAI,AN        | 25/10/2024 |
 ---
 <p align="center">
   <img src="images/Meetings/Meeting_Minutes_7.png" alt="check">
