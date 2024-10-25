@@ -51,12 +51,14 @@
 
 7. **🌳 Branch Naming Convention**: We will create branches for every member in the format **`classRoutine_memberName`**.
 
----
+
 <p align="center"><img src="images/Sprints/Sprint1/decisions.jpg"></p>
+
 ---
 
 ### `📋 Sprint 1 Backlog and General Actions`
 
+---
 
 #### **`👤 View Personalized Dashboard`**
 
