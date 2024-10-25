@@ -176,9 +176,9 @@
 ---
 
 <p>
-<img src="images/Sprints/Sprint1/1.jpg" alt="Image 1"/>
-<img src="images/Sprints/Sprint1/2.jpg" alt="Image 1"/>
-<img src="images/Sprints/Sprint1/3.jpg" alt="Image 1"/>
+<img src="images/Sprints/Sprint1/1.jpg" alt="Image 1" width="30%" style="margin-right: 10px;"/>
+<img src="images/Sprints/Sprint1/2.jpg" alt="Image 1" width="30%" style="margin-right: 10px;"/>
+<img src="images/Sprints/Sprint1/3.jpg" alt="Image 1" width="30%"/>
 </p> 
 <p>
 <img src="images/Sprints/Sprint1/4.jpg" alt="Image 1"/>
