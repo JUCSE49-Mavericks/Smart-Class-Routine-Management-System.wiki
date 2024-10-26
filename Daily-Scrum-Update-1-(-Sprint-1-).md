@@ -8,7 +8,7 @@
 `Jannati Tajrimin Mitu (TM)`  
 
 ### **Frequency & Meeting Length**  
-`Daily, 15 minutes`  
+`Daily`, `15 minutes`  
 
 ---
 
