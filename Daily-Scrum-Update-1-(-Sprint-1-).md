@@ -41,7 +41,7 @@
 - ✅ Pushed frontend work to the remote branch.  
 - ✅ Set up backend routes to receive frontend inputs.  
 - ✅ Wrote initial controller logic for slot timing calculations.  
-- ✅ Added unit tests for `RoutineRoutes`.  
+- ✅ Added unit tests for `routineGeneratorController`.  
 - ✅ Followed coding standards and documented the code.  
 - ⚠️ **Issue**: Unit tests failed; will investigate further.  
 
