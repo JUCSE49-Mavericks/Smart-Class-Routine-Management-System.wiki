@@ -9,13 +9,19 @@
 `Sadia Hossain(SH)` `Umma Sumaiya Jahan(UJ)` `Tajrimin Mitu(TM)` `Trisha Sarkar(TS)` `Akila Nipo(AN)` `Rubayed All Islam(RAI)`
 
 ## Decisions
-* We have decided to create a Product Backlog and Sprint Backlog in Trello.
+* We have decided to create a **Product Backlog** and **Sprint Backlog** in Trello.
+
 * Decided to maintain Toggl for keeping track of sprint in more detail.
-* Decided a time for the SCRUM meeting at 10 pm every day.
+
+* Decided a time for the SCRUM meeting at **10 PM** every day.
+
 * Scrum master TM.
+
 * Scrum Team members SH, UJ, TS, RAI, AN
-* The git commit message format will be << Action >> by << name >>
-* Decided to create branch for every member in the format classRoutine_memberName.
+
+* The git commit message format will be **`<< Action >> by << name >>`**
+
+* Decided to create branch for every member in the format **`classRoutine_memberName.`**
 
 
 
@@ -33,9 +39,7 @@
 ---
 
 # `🚀 Sprint 1 Planning Flow`
-<p align="center">
-  <img src="images/Sprints/sprintImage.png" alt="check">
-</p>
+
 
 ### `🛠️ Decisions for Sprint-1 Planning:`
 
@@ -53,12 +57,14 @@
 
 7. **🌳 Branch Naming Convention**: We will create branches for every member in the format **`classRoutine_memberName`**.
 
----
+
 <p align="center"><img src="images/Sprints/Sprint1/decisions.jpg"></p>
+
 ---
 
 ### `📋 Sprint 1 Backlog and General Actions`
 
+---
 
 #### **`👤 View Personalized Dashboard`**
 
@@ -77,6 +83,7 @@
 **👤 Assigned to:** Jannati Tajrimin Mitu (TM)  
 
 **🗓️ Deadline:** Nov 2, 2024  
+
 
 ---
 
@@ -101,6 +108,7 @@
 
 **🗓️ Deadline:** Nov 2, 2024  
 
+
 ---
 
 #### `📚 Assign Course Teacher`
@@ -118,6 +126,7 @@
 **👤 Assigned to:** Rubayed All Islam (RAI)  
 
 **🗓️ Deadline:** Nov 2, 2024  
+
 
 ---
 
@@ -153,7 +162,8 @@
 
 **👤 Assigned to:** Trisha Sarkar (TS)  
 
-**🗓️ Deadline:** Nov 2, 2024  
+**🗓️ Deadline:** Nov 2, 2024 
+
 
 ---
 
@@ -174,10 +184,6 @@
 **🗓️ Deadline:** Nov 2, 2024  
 
 ---
-
-<p align="center"><img src="images/Sprints/Sprint1/backlogAction1.jpg" alt="Image 1"/></p> 
-<p align="center"><img src="images/Sprints/Sprint1/backlogAction2.jpg" alt="Image 2"/></p>
-<p align="center"><img src="images/Sprints/Sprint1/backlogAction3.jpg" alt="Image 3"/></p>
 
 
 
