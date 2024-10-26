@@ -1,47 +1,59 @@
+---
+
+## 🗓 **Date, Time, and Platform**  
+**26-October-2024** | **10:00 PM** | **Google Meet**  
+
+## 📝 **Editor**  
+**Jannati Tajrimin Mitu (TM)**  
+
+## 🔄 **Frequency & Meeting Length**  
+**Daily** | **15 minutes**  
 
 ---
 
-### **Date Time and Platform**  
-`26-October-2024`, `10:00 PM` `Google Meet`
+## 📊 **Daily Task Progress**  
 
-### **Editor**  
-`Jannati Tajrimin Mitu (TM)`  
-
-### **Frequency & Meeting Length**  
-`Daily`, `15 minutes`  
+### **TM:**  
+- ✅ Created a new branch in the repository.  
+- ✅ Starting feature development.  
 
 ---
 
-### **Daily Task Progress**  
+### **SH:**  
+- ✅ Branch created and cloning completed.  
+- ✅ Ready to begin feature development.  
 
-**TM:**  
-✅Made branch in repository. ✅Will start working on features.  
+---
 
-**SH:**  
-✅Created branch and cloning completed. ✅Will start working on features.  
+### **RAI:**  
+- ✅ Created a branch in the repository.  
+- ✅ Developed a **Page for Exam Year** (Frontend).  
+- ✅ Added functions to fetch data for the Exam Year page (Backend).  
+- ✅ Pushed changes to the branch `ClassRoutine_Rubayed`.  
 
-**RAI:**  
-✅Made branch in repository. ✅Created a Page for Exam Year (Frontend).  
-✅Added proper functions for fetching data for the Page Exam Year (Backend).  
-✅Pushed it to the branch `ClassRoutine_Rubayed`.  
+---
 
-**AN:**  
-✅Set up database tables for processing routines (e.g., Teachers’ Preferences, Room Type Required).  
-✅Added some dummy data to the tables.  
-✅Created branch `classRoutine_AKILA` and pushed it to the GitHub repository.  
-✅Created a front-end React component, `RoutineGenerator`, to process inputs for generating routines.  
-✅Pushed the front-end work to my branch in the remote repository.  
-✅Set up backend routes to receive input from the front end.  
-✅Wrote primary code in the controller to calculate slot timings.  
-✅Added unit tests for `RoutineRoutes`.  
-✅Followed coding standards and documented the code.  
-➡Test cases for unit testing failed; will check.  
+### **AN:**  
+- ✅ Set up database tables for routines (e.g., **Teachers' Preferences, Room Types**).  
+- ✅ Added dummy data to the tables.  
+- ✅ Created a branch `classRoutine_AKILA` and pushed it to GitHub.  
+- ✅ Developed a **RoutineGenerator** React component to process inputs.  
+- ✅ Pushed frontend work to the remote branch.  
+- ✅ Set up backend routes to receive frontend inputs.  
+- ✅ Wrote initial controller logic for slot timing calculations.  
+- ✅ Added unit tests for `RoutineRoutes`.  
+- ✅ Followed coding standards and documented the code.  
+- ⚠️ **Issue**: Unit tests failed; will investigate further.  
 
-**TS:**  
-✅Branch creation and project repository cloning completed.  
-✅Started working on my feature (View Class Routine).  
+---
 
-**UJ:**  
-✅Branch creation and cloning completed. ✅Will start working on features.  
+### **TS:**  
+- ✅ Created branch and cloned the project repository.  
+- ✅ Started working on the **View Class Routine** feature.  
+
+---
+### **UJ:**  
+- ✅ Branch creation and cloning completed.  
+- ✅ Beginning feature development.  
 
 ---
