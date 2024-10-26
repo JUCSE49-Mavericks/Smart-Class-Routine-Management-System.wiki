@@ -9,13 +9,19 @@
 `Sadia Hossain(SH)` `Umma Sumaiya Jahan(UJ)` `Tajrimin Mitu(TM)` `Trisha Sarkar(TS)` `Akila Nipo(AN)` `Rubayed All Islam(RAI)`
 
 ## Decisions
-* We have decided to create a Product Backlog and Sprint Backlog in Trello.
+* We have decided to create a **Product Backlog** and **Sprint Backlog** in Trello.
+
 * Decided to maintain Toggl for keeping track of sprint in more detail.
-* Decided a time for the SCRUM meeting at 10 pm every day.
+
+* Decided a time for the SCRUM meeting at **10 PM** every day.
+
 * Scrum master TM.
+
 * Scrum Team members SH, UJ, TS, RAI, AN
-* The git commit message format will be << Action >> by << name >>
-* Decided to create branch for every member in the format classRoutine_memberName.
+
+* The git commit message format will be **`<< Action >> by << name >>`**
+
+* Decided to create branch for every member in the format **`classRoutine_memberName.`**
 
 
 
