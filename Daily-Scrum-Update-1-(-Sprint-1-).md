@@ -4,16 +4,18 @@
 **26-October-2024** | **10:00 PM** | **Google Meet**  
 
 ## 📝 **Editor**  
-**Jannati Tajrimin Mitu (TM) & Akila Nipo (AN)**  
+Jannati Tajrimin Mitu (TM) 
 
 ## 🔄 **Frequency & Meeting Length**  
 **Daily** | **15 minutes**  
 
 ---
 
-## 📊 **Daily Task Progress**  
+  
 <p align="center"><img src="images/Sprints/Sprint1/scrum1.1.jpg"></p>
 <p align="center"><img src="images/Sprints/Sprint1/scrum1.2.jpg"></p>
+
+## 📊 **Daily Task Progress**
 
 ### **TM:**  
 - ✅ Created a new branch in the repository.  
