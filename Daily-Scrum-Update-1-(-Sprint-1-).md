@@ -1,4 +1,3 @@
-# Daily Scrum Update 1 (Sprint 1)
 
 **Date Time and Platform**  
 `26-October-2024, 10:00 PM, Google Meet`
