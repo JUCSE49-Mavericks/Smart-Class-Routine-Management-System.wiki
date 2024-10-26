@@ -12,6 +12,8 @@
 ---
 
 ## 📊 **Daily Task Progress**  
+<p align="center"><img src="images/Sprints/Sprint1/scrum1.1.jpg"></p>
+<p align="center"><img src="images/Sprints/Sprint1/scrum1.2.jpg"></p>
 
 ### **TM:**  
 - ✅ Created a new branch in the repository.  
@@ -57,3 +59,5 @@
 - ✅ Beginning feature development.  
 
 ---
+<p align="center"><img src="images/Sprints/Sprint1/scrum1.1.jpg"></p>
+<p align="center"><img src="images/Sprints/Sprint1/scrum1.2.jpg"></p>
