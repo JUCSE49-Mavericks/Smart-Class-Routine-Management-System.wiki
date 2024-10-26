@@ -2,13 +2,13 @@
 ---
 
 ### **Date Time and Platform**  
-26-October-2024, 10:00 PM Google Meet  
+`26-October-2024`, `10:00 PM` `Google Meet`
 
 ### **Editor**  
-Jannati Tajrimin Mitu (TM)  
+`Jannati Tajrimin Mitu (TM)`  
 
 ### **Frequency & Meeting Length**  
-Daily, 15 minutes  
+`Daily, 15 minutes`  
 
 ---
 
