@@ -22,7 +22,7 @@ Jannati Tajrimin Mitu (TM)
 - ✅Worked on Teacher’s Dashboard 
 - ✅added Teacher’s Schedule Class on navbar
 - ✅added Teacher’s preferred Classes on navbar
-- ✅pushed it to my branch classRoutine_Tajrimin 
+- ✅pushed it to my branch `classRoutine_Tajrimin` 
 
 ---
 
@@ -49,6 +49,7 @@ Jannati Tajrimin Mitu (TM)
 - ✅ Resolved **unit testing issues** for slot distribution in the Controller.  
 - ✅ Refactored **core logic** for slot calculation based on user input.  
 - ✅ Integrated **relational data** (teachers' preferences, room requirements) in the **Controller** logic.  
+- ✅ Will push to my branch `classRoutine_AKILA` after I complete writing the the logic part of **generating routine** .
 - ✅ Followed coding standards throughout.  
 
 ---
