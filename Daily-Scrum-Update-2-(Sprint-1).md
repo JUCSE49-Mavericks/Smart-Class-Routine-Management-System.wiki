@@ -19,8 +19,10 @@ Jannati Tajrimin Mitu (TM)
 ## 📊 **Daily Task Progress**  
 
 ### **TM:**  
-- ✅ Made a branch in the repository.  
-- ✅ Will start working on features.  
+- ✅Worked on Teacher’s Dashboard 
+- ✅added Teacher’s Schedule Class on navbar
+- ✅added Teacher’s preferred Classes on navbar
+- ✅pushed it to my branch classRoutine_Tajrimin 
 
 ---
 
