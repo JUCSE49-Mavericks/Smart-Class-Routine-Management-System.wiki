@@ -9,8 +9,8 @@ Jannati Tajrimin Mitu (TM)
 
 ---
 
-<p align="center"><img src="images/Sprints/Sprint1/scrum3.1.jpg"></p>  
-<p align="center"><img src="images/Sprints/Sprint1/scrum3.2.jpg"></p>  
+<p align="center"><img src="images/Sprints/Sprint1/scrum3.11.jpg"></p>  
+<p align="center"><img src="images/Sprints/Sprint1/scrum3.12.jpg"></p>  
 
 ---
 
