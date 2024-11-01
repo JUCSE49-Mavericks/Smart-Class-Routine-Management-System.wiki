@@ -44,9 +44,11 @@ Jannati Tajrimin Mitu (TM)
 
 ### **AN:**  
 - ✅ Performed unit testing
-- ✅ Pushed to my branch classRoutine_AKILA
+- ✅Pushed to my branch classRoutine_AKILA
 - ✅ Working on reading test cases of unit testing from a JSON file 
 
+`Problems:`
+- ⚠️ Some test cases did not pass
 ---
 
 ### **TS:**  
