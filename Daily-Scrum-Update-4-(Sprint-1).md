@@ -50,7 +50,7 @@ Jannati Tajrimin Mitu (TM)
 - ✅Pushed to my branch classRoutine_AKILA
 - ✅ Working on reading test cases of unit testing from a JSON file 
 
-**`Problems:`**
+**`Problems Faced:`**
 - ⚠️ Some test cases did not pass
 
 **`Plans for next Scrum:`**
