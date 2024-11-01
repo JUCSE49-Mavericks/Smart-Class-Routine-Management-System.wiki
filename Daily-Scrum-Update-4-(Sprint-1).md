@@ -20,7 +20,8 @@ Jannati Tajrimin Mitu (TM)
 - ✅ generated some taste cases for unit testing
 - ✅ performed unit testing
 
-- challenges: Unit testing didn't give the expected result 
+`challenges:`
+- ✅Unit testing didn't give the expected result 
 
 ---
 
@@ -34,7 +35,7 @@ Jannati Tajrimin Mitu (TM)
 ### **RAI:**  
 - ✅ Installed documentation tool (JSDoc) in the project directory.
 - ✅ Wrote the documentation and generated documents.
-### Problems:
+`Problems:`
 - ✅ Faced problems on unit testing.
 - ✅ Working on unit testing and will complete by tomorrow
 
@@ -57,4 +58,4 @@ Jannati Tajrimin Mitu (TM)
 - ✅ generated some taste cases for unit testing
 - ✅ performed unit testing
 
-### challenges:                                                                                                                                                                                                                        - ✅ Unit testing didn't pass                                                                                                                                                                                        - ✅ faced some bugs 
+`challenges:`                                                                                                                                                                                                                        - ✅ Unit testing didn't pass                                                                                                                                                                                        - ✅ faced some bugs 
