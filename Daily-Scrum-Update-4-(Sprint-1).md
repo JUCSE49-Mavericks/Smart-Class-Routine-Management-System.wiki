@@ -49,6 +49,10 @@ Jannati Tajrimin Mitu (TM)
 
 `Problems:`
 - ⚠️ Some test cases did not pass
+
+`Plans for next Scrum:`
+- 💡Will try to debug my code for which the test cases failed
+- 💡Will try to read test cases of unit testing from a JSON file
 ---
 
 ### **TS:**  
