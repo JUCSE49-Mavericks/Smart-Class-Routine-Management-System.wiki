@@ -59,4 +59,6 @@ Jannati Tajrimin Mitu (TM)
 - ✅ generated some taste cases for unit testing
 - ✅ performed unit testing
 
-`challenges:`                                                                                                                                                                                                                        - ✅ Unit testing didn't pass                                                                                                                                                                                        - ✅ faced some bugs 
+`challenges:`
+- ✅ Unit testing didn't pass
+- ✅ faced some bugs                                                                                                                                                                                                                                                                                                                                                                                          
