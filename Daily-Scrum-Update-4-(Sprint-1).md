@@ -43,14 +43,17 @@ Jannati Tajrimin Mitu (TM)
 ---
 
 ### **AN:**  
+
+**`What I did:`**
+
 - ✅ Performed unit testing
 - ✅Pushed to my branch classRoutine_AKILA
 - ✅ Working on reading test cases of unit testing from a JSON file 
 
-`Problems:`
+**`Problems:`**
 - ⚠️ Some test cases did not pass
 
-`Plans for next Scrum:`
+**`Plans for next Scrum:`**
 - 💡Will try to debug my code for which the test cases failed
 - 💡Will try to read test cases of unit testing from a JSON file
 ---
