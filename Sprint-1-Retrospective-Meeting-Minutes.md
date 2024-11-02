@@ -39,11 +39,7 @@
 
 ---
 
-## TIME TRACKING
 
-<p align="center"><img src="images/Sprints/Sprint1/sprint1.1.jpg"></p> 
-<p align="center"><img src="images/Sprints/Sprint1/sprint1.2.jpg"></p> 
----
 
 ## 📚 What Have We Learnt?
 
@@ -70,4 +66,10 @@ In Sprint 1, we gained valuable insights and practical skills that enhanced our 
 6. **Team Coordination:**
    - Improved overall team coordination by clearly defining roles and responsibilities, enhancing efficiency.
 
+---
+
+## TIME TRACKING
+
+<p align="center"><img src="images/Sprints/Sprint1/sprint1.1.jpg"></p> 
+<p align="center"><img src="images/Sprints/Sprint1/sprint1.2.jpg"></p> 
 ---
