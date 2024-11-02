@@ -2,15 +2,15 @@
 **02-Novermber-2024** | **10:00 PM** | **Google Meet**  
 
 ## 📝 **Editor**  
-Jannati Tajrimin Mitu (TM)  
+Sadia Hossain (SH)  
 
 ## 🔄 **Frequency & Meeting Length**  
 **Daily** | **15 minutes**  
 
 ---
 
-<p align="center"><img src="images/Sprints/Sprint1/scrum_1_4_1.PNG"></p>  
-<p align="center"><img src="images/Sprints/Sprint1/scrum_1_4_2.PNG"></p>  
+<p align="center"><img src="images/Sprints/Sprint1/scrum5.1.jpg"></p>  
+<p align="center"><img src="images/Sprints/Sprint1/scrum5.2.jpg"></p>  
 
 ---
 
