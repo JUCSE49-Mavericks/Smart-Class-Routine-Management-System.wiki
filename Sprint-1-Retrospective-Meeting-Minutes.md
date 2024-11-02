@@ -1,3 +1,4 @@
+<p align="center"><img src="images/Sprints/Sprint1/Retrospective.png"></p> 
 ---
 ## 🗓 **Date, Time, and Platform**  
 **02-Novermber-2024** | **10:30 PM** - **11:15 PM** | **Google Meet**  
