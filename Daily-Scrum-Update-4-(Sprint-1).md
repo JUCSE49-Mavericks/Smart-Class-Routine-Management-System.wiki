@@ -2,7 +2,7 @@
 **01-Novermber-2024** | **10:00 PM** | **Google Meet**  
 
 ## 📝 **Editor**  
-Jannati Tajrimin Mitu (TM)  
+Akila Nipo (AN)  
 
 ## 🔄 **Frequency & Meeting Length**  
 **Daily** | **15 minutes**  
