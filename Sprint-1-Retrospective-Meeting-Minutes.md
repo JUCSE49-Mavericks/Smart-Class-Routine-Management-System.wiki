@@ -46,19 +46,19 @@
 In Sprint 1, we gained valuable insights and practical skills that enhanced our project management and collaboration. Here are the key takeaways:
 
 1. **Effective Use of Project Management Tools:**
-   - Utilized Trello for task organization, improving workflow management.
-   - Employed Discord for real-time communication, aiding discussions and quick decision-making.
-   - GitHub was crucial for version control and collaborative coding.
-   - Used Jira to document and track issues, enhancing task prioritization.
+   - Utilized **Trello** for task organization, improving workflow management.
+   - Employed **Discord** for real-time communication, aiding discussions and quick decision-making.
+   - **GitHub** was crucial for version control and collaborative coding.
+   - Used **Jira** to document and track issues, enhancing task prioritization.
 
 2. **Time Management:**
-   - Implemented Toggl for tracking time spent on activities, improving productivity insights.
+   - Implemented **Toggl** for tracking time spent on activities, improving productivity insights.
 
 3. **Documentation:**
-   - Adopted JSDoc for code documentation, enhancing clarity and accessibility for current and future contributors.
+   - Adopted **JSDoc** for code documentation, enhancing clarity and accessibility for current and future contributors.
 
 4. **Unit Testing:**
-   - Used Mocha for unit testing, ensuring code quality and early identification of issues.
+   - Used **Mocha** for unit testing, ensuring code quality and early identification of issues.
 
 5. **Meeting Management:**
    - Conducted regular meetings for alignment on project goals, fostering better communication.
