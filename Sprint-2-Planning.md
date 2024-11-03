@@ -29,13 +29,13 @@
 ---
 ###  Approve Rescheduling Class
 
-  *  Task:Implement backend for viewing rescheduling requests, Approving/Rejecting Requests and Updating the Class Schedule. add documentation, Apply CICD
+  *  Task:Implement backend for viewing rescheduling requests, Approving/Rejecting Requests and Updating the Class Schedule,add documentation, Apply CICD
 * Assigned to: Jannati Tajrimin Mitu (TM) 
 * Deadline: Nov 09, 2024 
 
 ###  Scheduling Class (Class confirm, cancel, rescheduling)
 
-* Task: Implement in backend to show the previously scheduled class for tomorrow, implementation of confirm, cancel and reschedule classes and their functionality.
+* Task: Implement in backend to show the previously scheduled class for tomorrow, implementation of confirm, cancel and reschedule classes and their functionality, add documentation, apply CI/ CD 
 * Assigned to: Rubayed All Islam (RAI)
 * Deadline: Nov 09, 2024
 
