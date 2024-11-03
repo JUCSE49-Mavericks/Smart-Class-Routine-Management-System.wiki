@@ -22,6 +22,12 @@
 
 ## General Actions
 ---
+###  Approve Rescheduling Class
+###  Scheduling Class (Class confirm, cancel, rescheduling)
+###  Filter Syllabus
+###  View Academic Calendar
+###  Generate Makeup Class Routine
+###  Update Class Representative Information
 
 
 ## Definition of Done (DoD)
