@@ -25,6 +25,7 @@
 ###  Generate Makeup Class Routine
    * As a user, I want to create a Makeup Class Routine so that if enough classes are not performed for any particular course, it can be compensated
 ###  Update Class Representative Information
+* As a administrator, I want to update Current CR's Name, photo, contact Info.(phone number, email address) ,session, ID etc.
 
 
 
@@ -32,11 +33,17 @@
 ---
 ###  Approve Rescheduling Class
 
-    * Task: Implement backend for viewing rescheduling requests, Approving/Rejecting Requests and Updating the Class Schedule. add documentation, Apply CICD
-    * Assigned to: Jannati Tajrimin Mitu (TM) 
-    * Deadline: Nov 09, 2024
+     * Task: Implement backend for viewing rescheduling requests, Approving/Rejecting Requests and Updating the Class Schedule. add documentation, Apply CICD
+*      Assigned to: Jannati Tajrimin Mitu (TM) 
+*      Deadline: Nov 09, 2024
 
 ###  Scheduling Class (Class confirm, cancel, rescheduling)
+
+* Task: Implement in backend to show the previously scheduled class for tomorrow, implementation of confirm, cancel and reschedule classes and their functionality.
+
+* Assigned to: Rubayed All Islam (RAI)
+
+* Deadline: Nov 09, 2024
 ###  Filter Syllabus
 ###  View Academic Calendar
 * Task: Create User Interface for viewing Academic Calendar, fetch required data from database, Apply CI/CD 
@@ -45,7 +52,20 @@
 
 * Deadline: Nov 09, 2024
 ###  Generate Makeup Class Routine
+
+* Task: create UI for generate makeup routine, fetch required data from database, will try to generate dynamic makeup routine, add documentation, Apply CI/CD 
+
+* Assigned to: Sadia Hossain (SH) 
+
+* Deadline: Nov 09, 2024
 ###  Update Class Representative Information
+
+* Task: Implement in backend to show,update and save Class representative Information.
+
+* Assigned to: Umma Sumaiya Jahan (UJ)
+
+* Deadline: Nov 09, 2024
+
 
 ## Definition of Done (DoD)
 ---
