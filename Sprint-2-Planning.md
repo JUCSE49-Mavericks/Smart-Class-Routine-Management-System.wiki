@@ -33,9 +33,11 @@
 ---
 ###  Approve Rescheduling Class
 
-     * Task: Implement backend for viewing rescheduling requests, Approving/Rejecting Requests and Updating the Class Schedule. add documentation, Apply CICD
-*      Assigned to: Jannati Tajrimin Mitu (TM) 
-*      Deadline: Nov 09, 2024
+  *  Task:Implement backend for viewing rescheduling requests, Approving/Rejecting Requests and Updating the Class Schedule. add documentation, Apply CICD
+
+* Assigned to: Jannati Tajrimin Mitu (TM) 
+
+* Deadline: Nov 09, 2024 
 
 ###  Scheduling Class (Class confirm, cancel, rescheduling)
 
