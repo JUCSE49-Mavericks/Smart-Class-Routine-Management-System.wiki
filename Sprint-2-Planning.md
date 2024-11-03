@@ -12,6 +12,12 @@
 
 ## Sprint 2 Backlog
 ---
+###  Approve Rescheduling Class
+###  Scheduling Class (Class confirm, cancel, rescheduling)
+###  Filter Syllabus
+###  View Academic Calendar
+###  Generate Makeup Class Routine
+###  Update Class Representative Information
 
 
 ## General Actions
