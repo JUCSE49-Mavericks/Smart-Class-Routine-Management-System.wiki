@@ -35,7 +35,7 @@
 
 ###  Scheduling Class (Class confirm, cancel, rescheduling)
 
-* Task: Implement in backend to show the previously scheduled class for tomorrow, implementation of confirm, cancel and reschedule classes and their functionality, add documentation, apply CI/ CD 
+* Task: Implement in backend to show the previously scheduled class for tomorrow, implementation of confirm, cancel and reschedule classes and their functionality, add documentation, apply CICD 
 * Assigned to: Rubayed All Islam (RAI)
 * Deadline: Nov 09, 2024
 
@@ -43,13 +43,13 @@
 
 ###  View Academic Calendar
 
-* Task: Create User Interface for viewing Academic Calendar, fetch required data from database, Apply CI/CD 
+* Task: Create User Interface for viewing Academic Calendar, fetch required data from database, Apply CICD 
 * Assigned to: Trisha Sarkar (TS) 
 * Deadline: Nov 09, 2024
 
 ###  Generate Makeup Class Routine
 
-* Task: create UI for generate makeup routine, fetch required data from database, will try to generate dynamic makeup routine, add documentation, Apply CI/CD 
+* Task: create UI for generate makeup routine, fetch required data from database, will try to generate dynamic makeup routine, add documentation, Apply CICD 
 * Assigned to: Sadia Hossain (SH) 
 * Deadline: Nov 09, 2024
 
