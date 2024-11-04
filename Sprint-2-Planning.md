@@ -20,9 +20,40 @@
 4. **Scrum Team Members**: AN, SH, TS, UJ, TM, RAI
 5. **TDD & CI Tools**: Notes on TDD & CI (Continuous Integration) tools will be created.
 
-<p align="center">
-  <img src="images/Sprints/Sprint2/decisions.jpg" alt="Sprint Decisions">
-</p>
+
+---
+
+## User Stories
+
+1. **Approve Rescheduling Class**
+   - **As a** representative of the Exam Committee,
+   - **I want** to approve or reject class rescheduling requests,
+   - **so that** I can manage the class schedule effectively.
+
+2. **Scheduling Class (Class Confirm, Cancel, Rescheduling)**
+   - **As a** teacher,
+   - **I want** to schedule my class with options to confirm, cancel, and reschedule,
+   - **so that** I can manage my teaching responsibilities flexibly.
+
+3. **Filter Syllabus**
+   - **As a** teacher,
+   - **I want** to view the syllabus for my courses, including learning objectives, chapters, and criteria,
+   - **so that** I can prepare effectively for each class.
+
+4. **View Academic Calendar**
+   - **As a** user,
+   - **I want** to view the Academic Calendar,
+   - **so that** I can stay informed about scheduled academic activities.
+
+5. **Generate Makeup Class Routine**
+   - **As a** user,
+   - **I want** to create a Makeup Class Routine,
+   - **so that** any missed classes can be compensated.
+
+6. **Update Class Representative Information**
+   - **As an** administrator,
+   - **I want** to update the current Class Representative’s name, photo, contact info, session, and ID,
+   - **so that** the information remains accurate and up-to-date.
 
 ---
 
