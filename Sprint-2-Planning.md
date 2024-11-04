@@ -17,6 +17,8 @@
    * As a teacher, I want to schedule my class so that I may be able to confirm, cancel, and reschedule my class.
 
 ###  Filter Syllabus
+   * As a teacher, I want to view the syllabus for my courses, including learning objectives, chapters, and criteria.
+
 ###  View Academic Calendar
    * As a user, I want to view the Academic Calendar so that I can know about different scheduled academic activities.
 
@@ -40,6 +42,13 @@
 * Deadline: Nov 09, 2024
 
 ###  Filter Syllabus
+* Task:
+- **UI:** Design an interface to display and filter syllabus content by course,allow to download pdf.
+- **Backend:** Implement functions to retrieve syllabus data based on  filtering options.
+- **Database:** Query syllabus data efficiently.
+- **CI/CD:** Set up pipelines for automated testing and deployment.
+-  Assigned to: Akila Nipo (AN)
+-  Deadline: Nov 09, 2024
 
 ###  View Academic Calendar
 
