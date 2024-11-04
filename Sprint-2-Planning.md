@@ -1,105 +1,108 @@
-# Sprint-2 Planning Flow for Smart Class Routine Management System
+# 🚀 Sprint-2 Planning Flow for Smart Class Routine Management System
 
-<p align="center"><img src="images/Sprints/Sprint2/SPRINT-COVER.jpg"</p>
-
----
-
-## Date, Time, and Location
-`03 November` `10:00 PM - 11:00 PM` `Discord`
-
-## Attendees
- `Akila Nipo (AN)` `Trisha Sarkar (TS)` `Umma Sumaiya Jahan (UJ)` `Jannati Tajrimin Mitu (TM)` `Rubayed All Islam (RAI)`
+<p align="center"><img src="images/Sprints/Sprint2/SPRINT-COVER.jpg" alt="Sprint Cover Image"></p>
 
 ---
 
-## `Decisions for Sprint-2 Planning`
+## 📅 Date, Time, and Location
+- **Date**: `03 November`
+- **Time**: `10:00 PM - 11:00 PM`
+- **Location**: `Discord`
 
-1. **`Sprint 2 Backlog`**: Created a Sprint 2 Backlog on Trello.
-2. **`SCRUM Meeting Time`**: Daily SCRUM meeting scheduled for **10 PM**.
-3. **`Scrum Master`**: SH
-4. **`Scrum Team Members`**: AN, TS, UJ, TM, RAI
-5. **`TDD & CI Tools`**: Notes on TDD & CI (Continuous Integration) tools will be created.
-
-
----
-
-## `User Stories`
-
-1. **`Approve Rescheduling Class`**
-   - **As a** representative of the Exam Committee,
-   - **I want** to approve or reject class rescheduling requests,
-   - **so that** I can manage the class schedule effectively.
-
-2. **`Scheduling Class (Class Confirm, Cancel, Rescheduling`)**
-   - **As a** teacher,
-   - **I want** to schedule my class with options to confirm, cancel, and reschedule,
-   - **so that** I can manage my teaching responsibilities flexibly.
-
-3. **`Filter Syllabus`**
-   - **As a** teacher,
-   - **I want** to view the syllabus for my courses, including learning objectives, chapters, and criteria,
-   - **so that** I can prepare effectively for each class.
-
-4. **`View Academic Calendar`**
-   - **As a** user,
-   - **I want** to view the Academic Calendar,
-   - **so that** I can stay informed about scheduled academic activities.
-
-5. **`Generate Makeup Class Routine`**
-   - **As a** user,
-   - **I want** to create a Makeup Class Routine,
-   - **so that** any missed classes can be compensated.
-
-6. **`Update Class Representative Information`**
-   - **As an** administrator,
-   - **I want** to update the current Class Representative’s name, photo, contact info, session, and ID,
-   - **so that** the information remains accurate and up-to-date.
+## 👥 Attendees
+- Akila Nipo (AN)
+- Trisha Sarkar (TS)
+- Umma Sumaiya Jahan (UJ)
+- Jannati Tajrimin Mitu (TM)
+- Rubayed All Islam (RAI)
 
 ---
 
-### 📋 **`Sprint 2 Backlog and General Actions`**
+## 📝 **Decisions for Sprint-2 Planning**
+
+1. **📋 Sprint 2 Backlog**: Created on Trello.
+2. **⏰ SCRUM Meeting Time**: Daily SCRUM meeting scheduled for **10 PM**.
+3. **👩‍🏫 Scrum Master**: SH
+4. **👥 Scrum Team Members**: AN, TS, UJ, TM, RAI
+5. **🔧 TDD & CI Tools**: Notes on TDD & CI (Continuous Integration) tools will be created.
 
 ---
 
-#### **`Approve Rescheduling Class`**
+## 🎯 **User Stories**
+
+1. **📌 Approve Rescheduling Class**
+   - **Role**: Exam Committee Representative
+   - **Goal**: Approve or reject class rescheduling requests
+   - **Benefit**: Effective management of the class schedule
+
+2. **📌 Scheduling Class (Confirm, Cancel, Reschedule)**
+   - **Role**: Teacher
+   - **Goal**: Schedule classes with options to confirm, cancel, and reschedule
+   - **Benefit**: Flexible management of teaching responsibilities
+
+3. **📌 Filter Syllabus**
+   - **Role**: Teacher
+   - **Goal**: View course syllabus, objectives, chapters, and criteria
+   - **Benefit**: Effective preparation for each class
+
+4. **📌 View Academic Calendar**
+   - **Role**: User
+   - **Goal**: View the Academic Calendar
+   - **Benefit**: Stay informed about academic activities
+
+5. **📌 Generate Makeup Class Routine**
+   - **Role**: User
+   - **Goal**: Create a Makeup Class Routine
+   - **Benefit**: Compensate for missed classes
+
+6. **📌 Update Class Representative Information**
+   - **Role**: Administrator
+   - **Goal**: Update current Class Representative details
+   - **Benefit**: Maintain accurate and up-to-date information
+
+---
+
+### 🗂️ **Sprint 2 Backlog and General Actions**
+
+#### **📌 Approve Rescheduling Class**
 
 - **📝 Task**:
-  - Implement backend for viewing rescheduling requests, approving/rejecting requests, and updating the class schedule.
-  - Add documentation and apply CI/CD.
+  - Implement backend for rescheduling request management.
+  - Include documentation and apply CI/CD.
 
 - **👤 Assigned to**: Jannati Tajrimin Mitu (TM)  
 - **🗓️ Deadline**: Nov 09, 2024  
 
 ---
 
-#### **`Scheduling Class (Class Confirm, Cancel, Rescheduling)`**
+#### **📌 Scheduling Class (Confirm, Cancel, Reschedule)**
 
 - **📝 Task**:
-  - Implement backend functionality for viewing tomorrow’s scheduled classes and allow confirm, cancel, and rescheduling.
-  - Add documentation and apply CI/CD.
+  - Develop backend functionality for confirming, canceling, and rescheduling classes.
+  - Document and apply CI/CD.
 
 - **👤 Assigned to**: Rubayed All Islam (RAI)  
 - **🗓️ Deadline**: Nov 09, 2024  
 
 ---
 
-#### **`Filter Syllabus`**
+#### **📌 Filter Syllabus**
 
 - **📝 Task**:
-  - **UI**: Design an interface for syllabus display and filtering by course, with PDF download option.
-  - **Backend**: Implement syllabus data retrieval based on filter options.
-  - **Database**: Optimize syllabus data queries.
-  - **CI/CD**: Set up automated testing and deployment pipelines.
+  - **UI**: Create a syllabus display with filtering and PDF download.
+  - **Backend**: Implement syllabus data retrieval based on filters.
+  - **Database**: Optimize queries for syllabus data.
+  - **CI/CD**: Set up testing and deployment pipelines.
 
 - **👤 Assigned to**: Akila Nipo (AN)  
 - **🗓️ Deadline**: Nov 09, 2024  
 
 ---
 
-#### **`View Academic Calendar`**
+#### **📌 View Academic Calendar**
 
 - **📝 Task**:
-  - Design UI to display the Academic Calendar and fetch data from the database.
+  - Design a UI for Academic Calendar display and fetch data.
   - Apply CI/CD.
 
 - **👤 Assigned to**: Trisha Sarkar (TS)  
@@ -107,41 +110,40 @@
 
 ---
 
-#### **`Generate Makeup Class Routine`**
+#### **📌 Generate Makeup Class Routine**
 
 - **📝 Task**:
-  - Design UI for creating a makeup class routine.
-  - Fetch necessary data from the database and attempt dynamic makeup routine generation.
-  - Add documentation and apply CI/CD.
+  - Design UI for makeup class routine creation.
+  - Fetch data from the database to dynamically generate routines.
+  - Document and apply CI/CD.
 
 - **👤 Assigned to**: Sadia Hossain (SH)  
 - **🗓️ Deadline**: Nov 09, 2024  
 
 ---
 
-#### **`Update Class Representative Information`**
+#### **📌 Update Class Representative Information**
 
 - **📝 Task**:
-  - Implement backend for displaying, updating, and saving Class Representative information (name, photo, contact info, session, ID, etc.).
+  - Implement backend to manage Class Representative information.
 
 - **👤 Assigned to**: Umma Sumaiya Jahan (UJ)  
 - **🗓️ Deadline**: Nov 09, 2024  
 
 ---
 
-### `✅ Definition of Done (DoD)`
+### ✅ **Definition of Done (DoD)**
 
-- **✔️** Followed coding standards and guidelines.
-- **✔️** CI/CD tests implemented and passed successfully.
-- **✔️** Code reviewed by team members.
-- **✔️** Code pushed to respective branches on GitHub.
-- **✔️** Functionality demonstrated and meets acceptance criteria.
+- **✔️** Adheres to coding standards and guidelines.
+- **✔️** CI/CD tests are implemented and pass successfully.
+- **✔️** Code is reviewed by team members.
+- **✔️** Code is pushed to respective branches on GitHub.
+- **✔️** Functionality is demonstrated and meets acceptance criteria.
 
 ---
 
-### 📅 **`Sprint Review/Retrospective`**
+### 📅 **Sprint Review/Retrospective**
 
-The retrospective meeting is scheduled for **November 12th** to review sprint performance, successes, areas for improvement, and potential adjustments for the upcoming sprint, in collaboration with the supervisor. We will maintain regular communication through daily SCRUM meetings and discussions on Discord to ensure seamless progress and foster collaboration throughout the sprint.
-
+The retrospective meeting is scheduled for **November 12th** to review sprint performance, discuss successes and areas for improvement, and plan adjustments for the next sprint in collaboration with the supervisor. We’ll continue daily SCRUM meetings and discussions on Discord to ensure smooth progress and effective collaboration.
 
 ---
