@@ -6,7 +6,7 @@
 * Decided a time for the SCRUM meeting at 10 AM every day. 
 * Scrum master SH 
 * Scrum Team members AN,SH,TS,UJ,TM,RAI 
-* Need to create notes on CI (Continuous integration) tool 
+* Need to create notes on TDD & CI (Continuous integration) tool 
 
 ## Sprint 2 Backlog
 ---
@@ -61,7 +61,13 @@
 
 
 ## Definition of Done (DoD)
----
+- Followed coding standards and guidelines.
+- CICD tests are implemented and passed successfully.
+- Code is reviewed by team members.
+- Code is pushed into respective branches on GitHub.
+- Functionality is demonstrated and meets acceptance criteria.
 
 ## Sprint Review/Retrospective:
+The retrospective meeting is scheduled for November 12th to review the sprint's performance, including successes, areas for improvement, and potential adjustments for the upcoming sprint, in collaboration with the supervisor. We will ensure regular communication among team members through daily scrum meetings and discussions on Discord. This ensures seamless progress and fosters collaboration throughout the sprint duration.
+
 ---
