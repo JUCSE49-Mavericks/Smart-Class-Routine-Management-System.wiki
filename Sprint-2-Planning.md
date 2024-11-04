@@ -1,6 +1,6 @@
 # Sprint-2 Planning Flow for Smart Class Routine Management System
 
-
+<p align="center"><img src="images/Sprints/Sprint2/SPRINT-COVER.jpg"</p>
 
 ---
 
