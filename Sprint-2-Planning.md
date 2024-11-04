@@ -7,7 +7,7 @@
 ## 📅 Date, Time, and Location
 - **Date**: `03 November`
 - **Time**: `10:00 PM - 11:00 PM`
-- **Location**: `Discord`
+- **Platform**: `Discord`
 
 ## 👥 Attendees
 - Akila Nipo (AN)
