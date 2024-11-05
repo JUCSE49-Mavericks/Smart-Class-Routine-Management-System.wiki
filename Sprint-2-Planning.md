@@ -4,12 +4,12 @@
 
 ---
 
-## 📅 Date, Time, and Location
+## 📅 `Date, Time, and Location`
 - **Date**: `03 November 2024`
 - **Time**: `10:00 PM - 11:00 PM`
 - **Platform**: `Discord`
 
-## 👥 Attendees
+## 👥 `Attendees`
 - Akila Nipo (AN)
 - Trisha Sarkar (TS)
 - Umma Sumaiya Jahan (UJ)
@@ -18,7 +18,7 @@
 
 ---
 
-## 📝 **Decisions for Sprint-2 Planning**
+## 📝 **`Decisions for Sprint-2 Planning`**
 
 1. **📋 Sprint 2 Backlog**: Created on Trello.
 
@@ -32,25 +32,25 @@
 
 ---
 
-## 🎯 **User Stories**
+## 🎯 **`User Stories`**
 
 ---
 
-1. **📌 Approve Rescheduling Class**
+### 1. **📌 `Approve Rescheduling Class`**
    - **As a** representative of the Exam Committee,
    - **I want** to approve or reject class rescheduling requests,
    - **so that** I can manage the class schedule effectively.
 
 ---
 
-2. **📌 Scheduling Class (Confirm, Cancel, Reschedule)**
+### 2. **📌 `Scheduling Class (Confirm, Cancel, Reschedule)`**
    - **As a** teacher,
    - **I want** to schedule my class with options to confirm, cancel, and reschedule,
    - **so that** I can manage my teaching responsibilities flexibly.
 
 ---
 
-3. **📌 Filter Syllabus**
+### 3. **📌 `Filter Syllabus`**
    - **As a** teacher,
    - **I want** to view the syllabus for my courses, including learning objectives, chapters, and criteria,
    - **so that** I can prepare effectively for each class.
@@ -58,32 +58,32 @@
 ---
 
 
-4. **📌 View Academic Calendar**
+### 4. **📌 `View Academic Calendar`**
    - **As a** user,
    - **I want** to view the Academic Calendar,
    - **so that** I can stay informed about scheduled academic activities.
 
 ---
 
-5. **📌 Generate Makeup Class Routine**
+### 5. **📌 `Generate Makeup Class Routine`**
    - **As a** user,
    - **I want** to create a Makeup Class Routine,
    - **so that** any missed classes can be compensated.
 
 ---
 
-6. **📌 Update Class Representative Information**
+### 6. **📌 `Update Class Representative Information`**
    - **As an** administrator,
    - **I want** to update the current Class Representative’s name, photo, contact info, session, and ID,
    - **so that** the information remains accurate and up-to-date.
 
 ---
 
-## 🗂️ **Sprint 2 Backlog and General Actions**
+## 🗂️ **`Sprint 2 Backlog and General Actions`**
 
 ---
 
-### **📌 Approve Rescheduling Class**
+### **📌 `Approve Rescheduling Class`**
 
 - **📝 Task**:
   - Implement backend for rescheduling request management.
@@ -94,7 +94,7 @@
 
 ---
 
-#### **📌 Scheduling Class (Confirm, Cancel, Reschedule)**
+### **📌 `Scheduling Class (Confirm, Cancel, Reschedule)`**
 
 - **📝 Task**:
   - Develop backend functionality for confirming, canceling, and rescheduling classes.
@@ -105,7 +105,7 @@
 
 ---
 
-#### **📌 Filter Syllabus**
+### **📌 `Filter Syllabus`**
 
 - **📝 Task**:
   - **UI**: Create a syllabus display with filtering and PDF download.
@@ -118,7 +118,7 @@
 
 ---
 
-#### **📌 View Academic Calendar**
+### **📌 `View Academic Calendar`**
 
 - **📝 Task**:
   - Design a UI for Academic Calendar display and fetch data.
@@ -129,7 +129,7 @@
 
 ---
 
-#### **📌 Generate Makeup Class Routine**
+### **📌 `Generate Makeup Class Routine`**
 
 - **📝 Task**:
   - Design UI for makeup class routine creation.
@@ -141,7 +141,7 @@
 
 ---
 
-#### **📌 Update Class Representative Information**
+### **📌 `Update Class Representative Information`**
 
 - **📝 Task**:
   - Implement backend to manage Class Representative information.
