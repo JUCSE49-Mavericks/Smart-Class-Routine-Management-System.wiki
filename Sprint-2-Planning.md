@@ -5,7 +5,7 @@
 ---
 
 ## 📅 Date, Time, and Location
-- **Date**: `03 November`
+- **Date**: `03 November 2024`
 - **Time**: `10:00 PM - 11:00 PM`
 - **Platform**: `Discord`
 
@@ -21,29 +21,41 @@
 ## 📝 **Decisions for Sprint-2 Planning**
 
 1. **📋 Sprint 2 Backlog**: Created on Trello.
+
 2. **⏰ SCRUM Meeting Time**: Daily SCRUM meeting scheduled for **10 PM**.
+
 3. **👩‍🏫 Scrum Master**: SH
+
 4. **👥 Scrum Team Members**: AN, TS, UJ, TM, RAI
+
 5. **🔧 TDD & CI Tools**: Notes on TDD & CI (Continuous Integration) tools will be created.
 
 ---
 
 ## 🎯 **User Stories**
 
+---
+
 1. **📌 Approve Rescheduling Class**
    - **As a** representative of the Exam Committee,
    - **I want** to approve or reject class rescheduling requests,
    - **so that** I can manage the class schedule effectively.
+
+---
 
 2. **📌 Scheduling Class (Confirm, Cancel, Reschedule)**
    - **As a** teacher,
    - **I want** to schedule my class with options to confirm, cancel, and reschedule,
    - **so that** I can manage my teaching responsibilities flexibly.
 
+---
+
 3. **📌 Filter Syllabus**
    - **As a** teacher,
    - **I want** to view the syllabus for my courses, including learning objectives, chapters, and criteria,
    - **so that** I can prepare effectively for each class.
+
+---
 
 
 4. **📌 View Academic Calendar**
@@ -51,10 +63,14 @@
    - **I want** to view the Academic Calendar,
    - **so that** I can stay informed about scheduled academic activities.
 
+---
+
 5. **📌 Generate Makeup Class Routine**
    - **As a** user,
    - **I want** to create a Makeup Class Routine,
    - **so that** any missed classes can be compensated.
+
+---
 
 6. **📌 Update Class Representative Information**
    - **As an** administrator,
@@ -63,9 +79,11 @@
 
 ---
 
-### 🗂️ **Sprint 2 Backlog and General Actions**
+## 🗂️ **Sprint 2 Backlog and General Actions**
 
-#### **📌 Approve Rescheduling Class**
+---
+
+### **📌 Approve Rescheduling Class**
 
 - **📝 Task**:
   - Implement backend for rescheduling request management.
@@ -132,8 +150,7 @@
 - **🗓️ Deadline**: Nov 09, 2024  
 
 ---
-
-### ✅ **Definition of Done (DoD)**
+## ✅ **Definition of Done (DoD)**
 
 - **✔️** Adheres to coding standards and guidelines.
 - **✔️** CI/CD tests are implemented and pass successfully.
@@ -143,8 +160,8 @@
 
 ---
 
-### 📅 **Sprint Review/Retrospective**
+## 📅 **Sprint Review/Retrospective**
 
-The retrospective meeting is scheduled for **November 12th** to review sprint performance, discuss successes and areas for improvement, and plan adjustments for the next sprint in collaboration with the supervisor. We’ll continue daily SCRUM meetings and discussions on Discord to ensure smooth progress and effective collaboration.
+The retrospective meeting is scheduled for **November 12th** to review sprint performance, discuss successes and areas for improvement and plan adjustments  with the supervisor. We’ll continue daily SCRUM meetings and discussions on Discord to ensure smooth progress and effective collaboration.
 
 ---
