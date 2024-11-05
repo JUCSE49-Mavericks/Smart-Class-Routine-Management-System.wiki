@@ -53,7 +53,7 @@
 ### 3. **📌 `Filter Syllabus`**
    - **As a** teacher,
    - **I want** to view the syllabus for my courses, including learning objectives, chapters, and criteria,
-   - **so that** I can prepare effectively for each class.
+   - **so that** I can prepare the question for the exam effectively.
 
 ---
 
