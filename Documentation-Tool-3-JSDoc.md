@@ -17,8 +17,6 @@ JSDoc is a documentation generator for JavaScript code.It provides a structured 
 
 # `Why to choose JSDOC?`
 
-**JSDoc** is particularly beneficial for projects that require up-to-date API and code-level documentation, as it automates documentation generation directly from code comments. With its **extensive plugin support** and **strong community**, JSDoc is highly extensible and **keeps documentation in sync with the codebase**, making it a popular choice for JavaScript and TypeScript projects.
-
 ---
 
 ## **`JSDoc vs. Docusaurus`**
@@ -44,7 +42,7 @@ JSDoc is a documentation generator for JavaScript code.It provides a structured 
 
 <p align="center">
   <img src="images/JSDoc/JSDoc_logo2.png" alt="Image 1" width="45%" style="display: inline-block; margin-right: 5%;" />
-  <img src="images/EsDoc.png" alt="Image 2" width="45%" style="display: inline-block;" />
+  <img src="images/EsDoc.png" alt="Image 2" width="25%" style="display: inline-block;" />
 </p>
 
 | Aspect                     | JSDoc                                                 | ESDoc                                                     |
