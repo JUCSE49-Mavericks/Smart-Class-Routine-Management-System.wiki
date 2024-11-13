@@ -93,7 +93,7 @@ The main steps include:
 - **Observation**: Out of **_8 test cases_**, **_all of them failed_** due to missing conditions for fetching syllabus.
 
   <p align="center">
-    <img src="images/TDD/TDDfAILS.jpg" alt="Failed Test Cases" width="55%" />
+    <img src="images/TDD/TDDfAILS.jpg" alt="Failed Test Cases" width="85%" />
   </p>
 
   ***At the time of failure, the function to filter syllabus was:***
@@ -143,7 +143,7 @@ The main steps include:
   </p> 
 
   <p align="center">
-    <img src="images/TDD/TDDpasses.jpg" alt="Failed Test Cases" width="55%" />
+    <img src="images/TDD/TDDpasses.jpg" alt="Failed Test Cases" width="85%" />
   </p> 
 
 ## `📊 Results`
