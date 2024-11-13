@@ -1,4 +1,8 @@
 ## 📄 [SRS](https://github.com/Akila-Nipo/Smart-Class-Routine-Management-System/blob/cd0e68be74d13fafb1d4b8683c1fa999e49050de/resources/SRS.pdf)
+
+<p> <a href="https://github.com/Akila-Nipo/Smart-Class-Routine-Management-System/blob/cd0e68be74d13fafb1d4b8683c1fa999e49050de/resources/SRS.pdf">
+<img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/clickButton.PNG" alt="project logo"> </a> </p>
+
 ---
 
 ## 📄 [DB Schema](https://github.com/Akila-Nipo/Smart-Class-Routine-Management-System/blob/3eec912e541b5f441f521f19a9d373f80f960a65/resources/DBSchema_dbviz.pdf)
