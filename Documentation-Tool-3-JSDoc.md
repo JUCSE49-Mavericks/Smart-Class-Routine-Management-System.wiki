@@ -15,6 +15,47 @@ JSDoc is a documentation generator for JavaScript code.It provides a structured 
 
 ---
 
+# `Why to choose JSDOC?`
+
+**JSDoc** is particularly beneficial for projects that require up-to-date API and code-level documentation, as it automates documentation generation directly from code comments. With its **extensive plugin support** and **strong community**, JSDoc is highly extensible and **keeps documentation in sync with the codebase**, making it a popular choice for JavaScript and TypeScript projects.
+
+---
+
+## **`JSDoc vs. Docusaurus`**
+
+<p align="center">
+  <img src="images/JSDoc/JSDoc_logo2.png" alt="Image 1" width="45%" style="display: inline-block; margin-right: 5%;" />
+  <img src="images/Docusaurus/docusaurus.PNG" alt="Image 2" width="45%" style="display: inline-block;" />
+</p>
+
+
+
+| Aspect                 | JSDoc                                                       | Docusaurus                                             |
+|------------------------|-------------------------------------------------------------|--------------------------------------------------------|
+| **Documentation Type** | **Automated - Dynamic**                                     | Manual - Static                                        |
+| **Ideal Use Case**     | **API and code documentation**                              | Project guides, tutorials, user manuals                |
+| **Updating**           | **Automatically updates with code**                         | Requires manual updates                                |
+
+**Summary:** Choose **JSDoc** for code-level documentation and **Docusaurus** for project-level documentation.
+
+---
+
+## **`JSDoc vs. ESDoc`**
+
+<p align="center">
+  <img src="images/JSDoc/JSDoc_logo2.png" alt="Image 1" width="45%" style="display: inline-block; margin-right: 5%;" />
+  <img src="images/EsDoc.png" alt="Image 2" width="45%" style="display: inline-block;" />
+</p>
+
+| Aspect                     | JSDoc                                                 | ESDoc                                                     |
+|----------------------------|-------------------------------------------------------|-----------------------------------------------------------|
+| **Community Support**      | **Strong, frequent updates**                          | Smaller community, less frequent updates                  |
+| **Plugins & Extensibility**| **Highly extensible with a large ecosystem**          | Limited plugin support, less customizable                 |
+
+**Summary:** **JSDoc** has a larger community and greater extensibility, making it a more versatile choice than **ESDoc**.
+
+---
+
 ## `Basic Syntax`
 JSDoc comments are written above functions, methods, classes, or any other code blocks you want to document. They start with ` /** ` and end with ` */ `.
 
@@ -190,7 +231,6 @@ function add(n1, n2) {
 ---
 
 ## **`JSDoc vs. Docusaurus`**
-
 
 ###  `Dynamic vs. Static Documentation`
 
