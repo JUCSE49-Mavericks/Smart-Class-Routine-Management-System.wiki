@@ -6,11 +6,11 @@
 <p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/b58b4e2aa3c1e2c66c8afdfafe8f6aa79a10d5e6/resources/Coding%20Standard%20Final.pdf">
  <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/clickButtonR.PNG" alt="project logo"> </a> </p>
 
-# 📄 JSDoc Documentation Tool
+## 📄 JSDoc Documentation Tool
 <p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/b58b4e2aa3c1e2c66c8afdfafe8f6aa79a10d5e6/resources/JSDoc.pdf">
  <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/clickButtonR.PNG" alt="project logo"> </a> </p>
 
-# 📄 Continuous Integration – GitHub Actions
+## 📄 Continuous Integration – GitHub Actions
 <p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/b58b4e2aa3c1e2c66c8afdfafe8f6aa79a10d5e6/resources/Continuous%20Integration%20(Github%20Actions).pdf">
  <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/clickButtonR.PNG" alt="project logo"> </a> </p>
 
