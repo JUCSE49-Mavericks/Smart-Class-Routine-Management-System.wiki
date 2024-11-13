@@ -90,7 +90,7 @@
   - Include documentation and apply CI/CD.
 
 - **👤 Assigned to**: Jannati Tajrimin Mitu (TM)  
-- **🗓️ Deadline**: Nov 11, 2024  
+- **🗓️ Deadline**: Nov 15, 2024  
 
 ---
 
@@ -101,7 +101,7 @@
   - Document and apply CI/CD.
 
 - **👤 Assigned to**: Rubayed All Islam (RAI)  
-- **🗓️ Deadline**: Nov 11, 2024  
+- **🗓️ Deadline**: Nov 15, 2024  
 
 ---
 
@@ -114,7 +114,7 @@
   - **CI/CD**: Set up testing and deployment pipelines.
 
 - **👤 Assigned to**: Akila Nipo (AN)  
-- **🗓️ Deadline**: Nov 11, 2024  
+- **🗓️ Deadline**: Nov 15, 2024  
 
 ---
 
@@ -125,7 +125,7 @@
   - Apply CI/CD.
 
 - **👤 Assigned to**: Trisha Sarkar (TS)  
-- **🗓️ Deadline**: Nov 11, 2024  
+- **🗓️ Deadline**: Nov 15, 2024  
 
 ---
 
@@ -137,7 +137,7 @@
   - Document and apply CI/CD.
 
 - **👤 Assigned to**: Sadia Hossain (SH)  
-- **🗓️ Deadline**: Nov 11, 2024  
+- **🗓️ Deadline**: Nov 15, 2024  
 
 ---
 
@@ -147,7 +147,7 @@
   - Implement backend to manage Class Representative information.
 
 - **👤 Assigned to**: Umma Sumaiya Jahan (UJ)  
-- **🗓️ Deadline**: Nov 11, 2024  
+- **🗓️ Deadline**: Nov 15, 2024  
 
 ---
 ## ✅ **Definition of Done (DoD)**
@@ -162,6 +162,6 @@
 
 ## 📅 **Sprint Review/Retrospective**
 
-The retrospective meeting is scheduled for **November 12th** to review sprint performance, discuss successes and areas for improvement and plan adjustments  with the supervisor. We’ll continue daily SCRUM meetings and discussions on Discord to ensure smooth progress and effective collaboration.
+The retrospective meeting is scheduled for **November 15th** to review sprint performance, discuss successes and areas for improvement and plan adjustments  with the supervisor. We’ll continue daily SCRUM meetings and discussions on Discord to ensure smooth progress and effective collaboration.
 
 ---
