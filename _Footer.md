@@ -1,1 +1,1 @@
-<p align="center"><img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/FOOTER.PNG"></p>
+<p><img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/FOOTER.PNG" width="100%"></p>
