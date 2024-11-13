@@ -40,6 +40,11 @@
  <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/clickButtonR.PNG" alt="project logo"> </a> </p>
 
 
+#  Architectural Pattern
+<p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/b7cb798c9e64d5e24b9648b8e7545b1976783dad/resources/MVC.pdf">
+ <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/clickButtonR.PNG" alt="project logo"> </a> </p>
+
+
 #  SRS
 <p> <a href="https://github.com/Akila-Nipo/Smart-Class-Routine-Management-System/blob/cd0e68be74d13fafb1d4b8683c1fa999e49050de/resources/SRS.pdf">
  <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/clickButtonR.PNG" alt="project logo"> </a> </p>
