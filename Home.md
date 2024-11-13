@@ -1,16 +1,65 @@
-# WELCOME TO SMART CLASS ROUTINE MANAGEMENT SYSTEM
+
+# 🎓 Welcome to SMART CLASS ROUTINE MANAGEMENT SYSTEM
+
 
 <p align="center">
-  <img src="images/images.jpeg" alt="smart class routine management system">
+    <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/logo_edited.PNG" alt="project logo">
 </p>
 
 ## TEAM NAME:
 Batch 49, Department of Computer Science & Engineering, Jahangirnagar University, Bangladesh
 
-## TEAM MEMBERS:
-1. <a href="Sadia's-Page" style="text-decoration: none;">Sadia Hossain (SH)</a> - 347
-2. <a href="Sumaiya-Page" style="text-decoration: none;">Umma Sumaiya Jahan (UJ)</a> - 351
-3. <a href="Mitu-Page" style="text-decoration: none;">Jannati Tajrimin Mitu (TM)</a> - 358
-4. <a href="Trisha_page" style="text-decoration: none;">Trisha Sarkar (TS)</a> - 359
-5. <a href="Akila_page" style="text-decoration: none;">Akila Nipo (AN)</a> - 368
-6. <a href="Rubayed-Page" style="text-decoration: none;">Rubayed All Islam (RAI)</a> - 370
+
+## OUR TEAM:
+
+<table>
+<tr>
+<td align="center">
+<a href="https://github.com/Sa-dia">
+<img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/Sadia.jpg" alt="Sadia Hossain" width="120px" height="120px">
+</a>
+<h4><a href="https://github.com/Sa-dia">Sadia Hossain</a></h4>
+<p>Roll: 347</p>
+</td>
+
+<td align="center">
+<a href="https://github.com/Sumaiya351">
+<img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/Umma.jpg" alt="Umma Sumaiya Jahan" width="120px" height="120px">
+</a>
+<h4><a href="https://github.com/Sumaiya351">Umma Sumaiya Jahan</a></h4>
+<p>Roll: 351</p>
+</td>
+
+<td align="center">
+<a href="https://github.com/29mitu">
+<img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/mitu.jpg" alt="Jannati Tajrimin" width="120px" height="120px">
+</a>
+<h4><a href="https://github.com/29mitu">Jannati Tajrimin</a></h4>
+<p>Roll No: 358</p>
+</td>
+
+<td align="center">
+<a href="https://github.com/TrishaSarkar174">
+<img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/Trisha.jpeg" alt="Trisha Sarkar" width="120px" height="120px">
+</a>
+<h4><a href="https://github.com/TrishaSarkar174">Trisha Sarkar</a></h4>
+<p>Roll No: 359</p>
+</td>
+
+<td align="center">
+<a href="https://github.com/Akila-Nipo">
+<img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/Akila_Nipo.jpg" alt="Akila Nipo" width="120px" height="120px">
+</a>
+<h4><a href="https://github.com/Akila-Nipo">Akila Nipo</a></h4>
+<p>Roll No: 368</p>
+</td>
+
+<td align="center">
+<a href="https://github.com/RubayedMunna">
+<img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/Rubayed.jpg" alt="Rubayed All Islam" width="120px" height="120px">
+</a>
+<h4><a href="https://github.com/RubayedMunna">Rubayed All Islam</a></h4>
+<p>Roll No: 370</p>
+</td>
+</tr>
+</table>
