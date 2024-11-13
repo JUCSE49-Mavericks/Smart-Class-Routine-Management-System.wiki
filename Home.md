@@ -1,5 +1,5 @@
 
-# 🎓 Welcome to SMART CLASS ROUTINE MANAGEMENT SYSTEM
+# 🎓 Smart Class Routine Management System
 
 
 <p align="center">
