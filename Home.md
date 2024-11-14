@@ -3,7 +3,7 @@
 
 
 <p align="center">
-    <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/LOGO.png" alt="project logo">
+    <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/logo_edited.PNG" alt="project logo">
 </p>
 
 ## TEAM NAME:
