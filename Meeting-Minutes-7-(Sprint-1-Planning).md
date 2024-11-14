@@ -61,12 +61,12 @@
 
 | 📝 **Actions**                              | 👤 **Assigned To**                | 🗓️ **Deadline**     |
 |--------------------------------------------|-----------------------------------|----------------------|
-| 👤 View Personalized Dashboard             | Jannati Tajrimin Mitu (TM)        | Nov 2, 2024         |
-| 📁 Upload File                             | Sadia Hossain (SH)                | Nov 2, 2024         |
-| 📚 Assign Course Teacher                   | Rubayed All Islam (RAI)           | Nov 2, 2024         |
-| 🛠️ Generate Class Routine                  | Akila Nipo (AN)                   | Nov 2, 2024         |
-| 📅 View Class Routine                      | Trisha Sarkar (TS)                | Nov 2, 2024         |
-| 🔍 View Class Representative Information   | Umma Sumaiya Jahan (UJ)           | Nov 2, 2024         |
+| **1) View Personalized Dashboard**            | Jannati Tajrimin Mitu (TM)        | Nov 2, 2024         |
+| **2) Upload File**                             | Sadia Hossain (SH)                | Nov 2, 2024         |
+| **3) Assign Course Teacher**                   | Rubayed All Islam (RAI)           | Nov 2, 2024         |
+| **4) Generate Class Routine**                  | Akila Nipo (AN)                   | Nov 2, 2024         |
+| **5) View Class Routine**                      | Trisha Sarkar (TS)                | Nov 2, 2024         |
+| **6) View Class Representative Information**   | Umma Sumaiya Jahan (UJ)           | Nov 2, 2024         |
 
 ---
 
