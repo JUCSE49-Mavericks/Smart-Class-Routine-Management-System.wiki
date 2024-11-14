@@ -49,7 +49,7 @@
 
 ### **📌 `Approve Rescheduling Class`**
 
-- **📝 Task**:
+- **📝 Tasks**:
     <br>       ➡️  Implement backend for rescheduling request management.
      <br>       ➡️  Include documentation and apply CI/CD.
 
@@ -60,7 +60,7 @@
 
 ### **📌 `Scheduling Class (Confirm, Cancel, Reschedule)`**
 
-- **📝 Task**:
+- **📝 Tasks**:
   <br>       ➡️  Develop backend functionality for confirming, canceling, and rescheduling classes.
   <br>       ➡️  Document and apply CI/CD.
 
@@ -71,7 +71,7 @@
 
 ### **📌 `Filter Syllabus`**
 
-- **📝 Task**:
+- **📝 Tasks**:
   <br>       ➡️   **UI**: Create a syllabus display with filtering and PDF download.
   <br>       ➡️   **Backend**: Implement syllabus data retrieval based on filters.
   <br>       ➡️   **Database**: Optimize queries for syllabus data.
@@ -84,7 +84,7 @@
 
 ### **📌 `View Academic Calendar`**
 
-- **📝 Task**:
+- **📝 Tasks**:
   <br>       ➡️   Design a UI for Academic Calendar display and fetch data.
   <br>       ➡️   Apply CI/CD.
 
@@ -95,7 +95,7 @@
 
 ### **📌 `Generate Makeup Class Routine`**
 
-- **📝 Task**:
+- **📝 Tasks**:
   <br>       ➡️   Design UI for makeup class routine creation.
   <br>       ➡️   Fetch data from the database to dynamically generate routines.
   <br>       ➡️   Document and apply CI/CD.
@@ -107,7 +107,7 @@
 
 ### **📌 `Update Class Representative Information`**
 
-- **📝 Task**:
+- **📝 Tasks**:
   <br>       ➡️   Implement backend to manage Class Representative information.
 
 - **👤 Assigned to**: Umma Sumaiya Jahan (UJ)  
