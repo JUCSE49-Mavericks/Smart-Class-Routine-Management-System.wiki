@@ -55,11 +55,11 @@ Batch 49, Department of Computer Science & Engineering, Jahangirnagar University
     </td>
   </tr>
   <tr>
-    <td align="center"><p>Roll No: **347**</p></td>
-    <td align="center"><p>Roll No: **351**</p></td>
-    <td align="center"><p>Roll No: **358**</p></td>
-    <td align="center"><p>Roll No: **359**</p></td>
-    <td align="center"><p>Roll No: **368**</p></td>
-    <td align="center"><p>Roll No: **370**</p></td>
+    <td align="center"><p>Roll No: 347</p></td>
+    <td align="center"><p>Roll No: 351</p></td>
+    <td align="center"><p>Roll No: 358</p></td>
+    <td align="center"><p>Roll No: 359</p></td>
+    <td align="center"><p>Roll No: 368</p></td>
+    <td align="center"><p>Roll No: 370</p></td>
   </tr>
 </table>
