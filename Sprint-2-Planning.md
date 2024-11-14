@@ -97,8 +97,8 @@
 ### **📌 `Approve Rescheduling Class`**
 
 - **📝 Task**:
-  - Implement backend for rescheduling request management.
-  - Include documentation and apply CI/CD.
+    <br>       ➡️  Implement backend for rescheduling request management.
+     <br>       ➡️  Include documentation and apply CI/CD.
 
 - **👤 Assigned to**: Jannati Tajrimin Mitu (TM)  
 - **🗓️ Deadline**: Nov 15, 2024  
@@ -108,8 +108,8 @@
 ### **📌 `Scheduling Class (Confirm, Cancel, Reschedule)`**
 
 - **📝 Task**:
-  - Develop backend functionality for confirming, canceling, and rescheduling classes.
-  - Document and apply CI/CD.
+  <br>       ➡️  Develop backend functionality for confirming, canceling, and rescheduling classes.
+  <br>       ➡️  Document and apply CI/CD.
 
 - **👤 Assigned to**: Rubayed All Islam (RAI)  
 - **🗓️ Deadline**: Nov 15, 2024  
@@ -119,10 +119,10 @@
 ### **📌 `Filter Syllabus`**
 
 - **📝 Task**:
-  - **UI**: Create a syllabus display with filtering and PDF download.
-  - **Backend**: Implement syllabus data retrieval based on filters.
-  - **Database**: Optimize queries for syllabus data.
-  - **CI/CD**: Set up testing and deployment pipelines.
+  <br>       ➡️   **UI**: Create a syllabus display with filtering and PDF download.
+  <br>       ➡️   **Backend**: Implement syllabus data retrieval based on filters.
+  <br>       ➡️   **Database**: Optimize queries for syllabus data.
+  <br>       ➡️   **CI/CD**: Set up testing and deployment pipelines.
 
 - **👤 Assigned to**: Akila Nipo (AN)  
 - **🗓️ Deadline**: Nov 15, 2024  
@@ -132,8 +132,8 @@
 ### **📌 `View Academic Calendar`**
 
 - **📝 Task**:
-  - Design a UI for Academic Calendar display and fetch data.
-  - Apply CI/CD.
+  <br>       ➡️   Design a UI for Academic Calendar display and fetch data.
+  <br>       ➡️   Apply CI/CD.
 
 - **👤 Assigned to**: Trisha Sarkar (TS)  
 - **🗓️ Deadline**: Nov 15, 2024  
@@ -143,9 +143,9 @@
 ### **📌 `Generate Makeup Class Routine`**
 
 - **📝 Task**:
-  - Design UI for makeup class routine creation.
-  - Fetch data from the database to dynamically generate routines.
-  - Document and apply CI/CD.
+  <br>       ➡️   Design UI for makeup class routine creation.
+  <br>       ➡️   Fetch data from the database to dynamically generate routines.
+  <br>       ➡️   Document and apply CI/CD.
 
 - **👤 Assigned to**: Sadia Hossain (SH)  
 - **🗓️ Deadline**: Nov 15, 2024  
@@ -155,7 +155,7 @@
 ### **📌 `Update Class Representative Information`**
 
 - **📝 Task**:
-  - Implement backend to manage Class Representative information.
+  <br>       ➡️   Implement backend to manage Class Representative information.
 
 - **👤 Assigned to**: Umma Sumaiya Jahan (UJ)  
 - **🗓️ Deadline**: Nov 15, 2024  
