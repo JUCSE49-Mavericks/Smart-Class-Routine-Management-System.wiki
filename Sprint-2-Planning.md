@@ -10,6 +10,7 @@
 - **Platform**: `Discord`
 
 ## 👥 `Attendees`
+- Sadia Hossain (SH)
 - Akila Nipo (AN)
 - Trisha Sarkar (TS)
 - Umma Sumaiya Jahan (UJ)
