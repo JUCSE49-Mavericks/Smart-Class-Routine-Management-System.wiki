@@ -57,6 +57,18 @@
 
 7. **🌳 Branch Naming Convention**: We will create branches for every member in the format **`classRoutine_memberName`**.
 
+---
+
+| 📝 **Actions**                              | 👤 **Assigned To**                | 🗓️ **Deadline**     |
+|--------------------------------------------|-----------------------------------|----------------------|
+| 👤 View Personalized Dashboard             | Jannati Tajrimin Mitu (TM)        | Nov 2, 2024         |
+| 📁 Upload File                             | Sadia Hossain (SH)                | Nov 2, 2024         |
+| 📚 Assign Course Teacher                   | Rubayed All Islam (RAI)           | Nov 2, 2024         |
+| 🛠️ Generate Class Routine                  | Akila Nipo (AN)                   | Nov 2, 2024         |
+| 📅 View Class Routine                      | Trisha Sarkar (TS)                | Nov 2, 2024         |
+| 🔍 View Class Representative Information   | Umma Sumaiya Jahan (UJ)           | Nov 2, 2024         |
+
+---
 
 <p align="center"><img src="images/Sprints/Sprint1/decisions.jpg"></p>
 
