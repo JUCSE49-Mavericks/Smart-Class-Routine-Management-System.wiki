@@ -16,13 +16,13 @@ Batch 49, Department of Computer Science & Engineering, Jahangirnagar University
 ## OUR TEAM:
 
 <table>
-<tr>
+
 <td align="center">
 <a href="https://github.com/Sa-dia">
-<img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/Sadia.jpg" alt="Sadia Hossain" width="120px" height="120px">
+<img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/Sadia.jpg" alt="Akila Nipo" width="120px" height="120px">
 </a>
 <h4><a href="https://github.com/Sa-dia">Sadia Hossain</a></h4>
-<p> <Roll: 347</p>
+<p>Roll No: 347</p>
 </td>
 
 <td align="center">
