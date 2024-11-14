@@ -7,7 +7,7 @@
  <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/clickButtonBrown.PNG" alt="project logo"> </a> </p>
 
 ##  JSDoc Documentation Tool
-<p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/b58b4e2aa3c1e2c66c8afdfafe8f6aa79a10d5e6/resources/JSDoc.pdf">
+<p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/JSDoc%20Documentation%20Tool.pdf">
  <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/clickButtonBrown.PNG" alt="project logo"> </a> </p>
 
 #  CI – GitHub Actions
@@ -15,7 +15,7 @@
  <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/clickButtonBrown.PNG" alt="project logo"> </a> </p>
 
 #  TDD
-<p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/b58b4e2aa3c1e2c66c8afdfafe8f6aa79a10d5e6/resources/TDD.pdf">
+<p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/TDD%20Report.pdf">
  <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/clickButtonBrown.PNG" alt="project logo"> </a> </p>
 
 
