@@ -22,7 +22,7 @@ Batch 49, Department of Computer Science & Engineering, Jahangirnagar University
 <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/Sadia.jpg" alt="Sadia Hossain" width="120px" height="120px">
 </a>
 <h4><a href="https://github.com/Sa-dia">Sadia Hossain</a></h4>
-<br><p>Roll: 347</p>
+<p>Roll: 347</p>
 </td>
 
 <td align="center">
@@ -35,7 +35,7 @@ Batch 49, Department of Computer Science & Engineering, Jahangirnagar University
 
 <td align="center">
 <a href="https://github.com/29mitu">
-<img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/mitu.jpg" alt="Jannati Tajrimin" width="120px" height="120px">
+<br><img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/mitu.jpg" alt="Jannati Tajrimin" width="120px" height="120px">
 </a>
 <h4><a href="https://github.com/29mitu">Jannati Tajrimin Mitu</a></h4>
 <p>Roll No: 358</p>
@@ -59,7 +59,7 @@ Batch 49, Department of Computer Science & Engineering, Jahangirnagar University
 
 <td align="center">
 <a href="https://github.com/RubayedMunna">
-<img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/Rubayed.jpg" alt="Rubayed All Islam" width="120px" height="120px">
+<br><img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/Rubayed.jpg" alt="Rubayed All Islam" width="120px" height="120px">
 </a>
 <h4><a href="https://github.com/RubayedMunna">Rubayed All Islam</a></h4>
 <p>Roll No: 370</p>
