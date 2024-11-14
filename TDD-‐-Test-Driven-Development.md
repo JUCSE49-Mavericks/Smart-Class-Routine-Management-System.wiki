@@ -189,6 +189,4 @@ npx nyc report --reporter=text
 
 # **Test Suite Documentation: Smart Class Routine Management System**
 
-🌟 [**Test Cases for Sprint-2**](https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-L
-
-PlSystem/wiki/Sprint-2-%E2%80%90-Test-Cases) 
+🌟 [**Test Cases for Sprint-2**](https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/wiki/Sprint-2-%E2%80%90-Test-Cases) 
