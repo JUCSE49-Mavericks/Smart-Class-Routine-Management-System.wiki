@@ -22,7 +22,7 @@ Batch 49, Department of Computer Science & Engineering, Jahangirnagar University
 <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/Sadia.jpg" alt="Sadia Hossain" width="120px" height="120px">
 </a>
 <h4><a href="https://github.com/Sa-dia">Sadia Hossain</a></h4>
-<p><br>Roll: 347</p>
+<p><Roll: 347</p>
 </td>
 
 <td align="center">
