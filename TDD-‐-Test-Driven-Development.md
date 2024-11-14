@@ -184,3 +184,9 @@ npx nyc report --reporter=text
 ---
 
 ### 📈 **Total Coverage**: 93.24%
+
+---
+
+# **Test Suite Documentation: Smart Class Routine Management System**
+
+🌟 [**Test Cases for Sprint-2**](https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/wiki/Test-Cases-%E2%80%90-Sprint-2) 
