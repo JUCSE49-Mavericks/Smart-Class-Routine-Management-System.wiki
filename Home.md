@@ -26,8 +26,8 @@ Batch 49, Department of Computer Science & Engineering, Jahangirnagar University
 </td>
 
 <td align="center">
-<br><a href="https://github.com/Sumaiya351">
-<img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/Umma.jpg" alt="Umma Sumaiya Jahan" width="120px" height="120px">
+<a href="https://github.com/Sumaiya351">
+<br><img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/Umma.jpg" alt="Umma Sumaiya Jahan" width="120px" height="120px">
 </a>
 <h4><a href="https://github.com/Sumaiya351">Umma Sumaiya Jahan</a></h4>
 <p>Roll: 351</p>
