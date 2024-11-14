@@ -42,7 +42,7 @@
 
 #  Architectural Pattern
 <p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/b7cb798c9e64d5e24b9648b8e7545b1976783dad/resources/MVC.pdf">
- <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/clickButtonBrown.PNG alt="project logo"> </a> </p>
+ <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/clickButtonBrown.PNG" alt="project logo"> </a> </p>
 
 
 #  SRS
