@@ -31,6 +31,16 @@
 5. **🔧 TDD & CI Tools**: Notes on TDD & CI (Continuous Integration) tools will be created.
 
 ---
+| 📝 **Actions**                        | 👤 **Assigned To**                | 🗓️ **Deadline**     |
+|--------------------------------------|-----------------------------------|----------------------|
+| **1)** **Approve Rescheduling Class**        | Jannati Tajrimin Mitu **(TM)**        | Nov 15, 2024        |
+| **2)** **Scheduling Class (Confirm, Cancel, Reschedule)** | Rubayed All Islam **(RAI)**      | Nov 15, 2024        |
+| **3)** **Filter Syllabus**                   | Akila Nipo **(AN)**                  | Nov 15, 2024        |
+| **4)** **View Academic Calendar**           | Trisha Sarkar **(TS)**                | Nov 15, 2024        |
+| **5)** **Generate Makeup Class Routine**     | Sadia Hossain **(SH)**                | Nov 15, 2024        |
+| **6)** **Update Class Representative Information** | Umma Sumaiya Jahan **(UJ)**       | Nov 15, 2024        |
+
+---
 
 ## 🎯 **`User Stories`**
 
