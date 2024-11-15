@@ -1284,55 +1284,48 @@ As a user, I want to log in to the Smart Class Routine Management System (SCRMS)
 
 ---
 
-9.15 | Approve Rescheduling Class (Exam Committee):
-As a representative of the Exam Committee, I want to approve
-or reject class rescheduling requests so that I can manage the
-class schedule.
+## 9.15 User Story: Approve Rescheduling Class (Exam Committee)
 
-**Confirmation:**
+**As an administrator,** I want to approve or reject class rescheduling requests so that I can manage the class schedule.
 
-**Success -**
+### **Confirmation:**
 
-i. **Accessing Rescheduling Requests:**  
-Upon logging in, the administrator can access the rescheduling
-requests from the navigation menu under "Class Rescheduling."
+ **Success -**
 
-ii. **Viewing Pending Requests:**  
-The system displays a list of pending rescheduling requests. Each request includes details
-such as the original class time, requested new time, reason for
-rescheduling.
+1. **Accessing Rescheduling Requests:**
+   - Upon logging in, the administrator can access the rescheduling requests from the navigation menu under "Class Rescheduling."
 
-iii. **Evaluating and Approving/Rejecting Requests:**  
-The administrator reviews the new time proposed by the teacher. The administrator then decides to approve or reject
-the request by clicking the "Approve" or "Reject" button.
+2. **Viewing Pending Requests:**
+   - The system displays a list of pending rescheduling requests. Each request includes details such as the original class time, requested new time, reason for rescheduling etc.
 
-iv. **Notification of Decision:**  
-Once a decision is made, the system automatically notifies the requester (e.g., the teacher or student)
-of the approval or rejection of their rescheduling request, including the new adjusted class time if applicable.
+3. **Evaluating and Approving/Rejecting Requests:**
+   - The administrator reviews the requested time proposed by the system. The administrator then decides to approve or reject the request by clicking the "Approve" or "Reject" button.
 
-v. **Updating the Class Schedule:**  
-If approved, the class schedule is updated with the new time. The updated schedule is reflected
-in the system, and the changes are communicated to all relevant parties (e.g., students, teachers).
+4. **Notification of Decision:**
+   - Once a decision is made, the system automatically notifies the requester (e.g., the teacher or student) of the approval or rejection of their rescheduling request, including the automatically adjusted class time if applicable.
 
-**Failure -**
+5. **Updating the Class Schedule:**
+   - If approved, the class schedule is updated with the new time. The updated schedule is reflected in the system, and the changes are communicated to all relevant parties (e.g., students, teachers).
 
-i. **Access Failure:**  
-Message: "Unable to access rescheduling requests. Please try again later."
+ **Failure -**
 
-ii. **Request Retrieval Error:**  
-Message: "Failed to retrieve pending rescheduling requests. Please log in again or contact the system administrator."
+1. **Access Failure:**
+   - **Message:** "Unable to access rescheduling requests. Please try again later."
 
-iii. **Request Detail Display Issue:**  
-Message: "Unable to display the details of the rescheduling request. Please try again later."
+2. **Request Retrieval Error:**
+   - **Message:** "Failed to retrieve pending rescheduling requests. Please log in again or contact the system administrator."
 
-iv. **Approval/Reject Failure:**  
-Message: "Unable to process the approval or rejection of the request. Please try again later."
+3. **Request Detail Display Issue:**
+   - **Message:** "Unable to display the details of the rescheduling request. Please try again later."
 
-v. **Notification Failure:**  
-Message: "Failed to notify the requester of the decision. Please check the notification system and try again."
+4. **Approval/Reject Failure:**
+   - **Message:** "Unable to process the approval or rejection of the request. Please try again later."
 
-vi. **Schedule Update Failure:**  
-Message: "Unable to update the class schedule with the new time. Please contact the system administrator."
+5. **Notification Failure:**
+   - **Message:** "Failed to notify the requester of the decision. Please check the notification system and try again."
+
+6. **Schedule Update Failure:**
+   - **Message:** "Unable to update the class schedule with the new time. Please contact the system administrator."
 
 
 ---
