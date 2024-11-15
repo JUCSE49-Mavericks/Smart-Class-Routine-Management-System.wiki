@@ -26,3 +26,16 @@ The **Filter Syllabus** module enables users to retrieve course details based on
 | **TC_006**       | **Verify** that an error is returned when **additional data fetch fails** | **Department**: Computer Science & Engineering <br><br> **Session**: 2019-2020 <br><br> **Exam Year**: 2024 <br><br> **Course**: Data Structures | **Error**: Failed to fetch chapters | **Error**: Failed to fetch chapters | **Passed** |
 | **TC_007**       | **Verify** that multiple **chapters, objectives, and books are handled correctly** | **Department**: Computer Science & Engineering <br><br> **Session**: 2019-2020 <br><br> **Exam Year**: 2024 <br><br> **Course**: Algorithms <br><br> | **Course ID**: 5 <br><br> **Course Code**: CSE 102 <br><br> **Course Title**: Algorithms <br><br> **Chapters**: ["Sorting", "Searching", "Graphs"] <br><br> **Objectives**: ["Design algorithms", "Analyze complexity"] <br><br> **Prerequisites**: ["Data Structures"] <br><br> **Recommended Books**: [{"Book Title": "Introduction to Algorithms by Cormen"}, {"Book Title": "Algorithms by Sedgewick"}] <br><br> **Student Learning Outcomes**: ["Advanced Problem Solving", "Efficiency in Coding"] | **Course ID**: 5 <br><br> **Course Code**: CSE 102 <br><br> **Course Title**: Algorithms <br><br> **Chapters**: ["Sorting", "Searching", "Graphs"] <br><br> **Objectives**: ["Design algorithms", "Analyze complexity"] <br><br> **Prerequisites**: ["Data Structures"] <br><br> **Recommended Books**: [{"Book Title": "Introduction to Algorithms by Cormen"}, {"Book Title": "Algorithms by Sedgewick"}] <br><br> **Student Learning Outcomes**: ["Advanced Problem Solving", "Efficiency in Coding"] | **Passed** 
 | **TC_008**       | **Verify** that empty **responses are returned for optional fields** | **Department**: Computer Science & Engineering <br><br> **Session**: 2019-2020 <br><br> **Exam Year**: 2024 <br><br> **Course**: Operating Systems <br><br> | **Course ID**: 6 <br><br> **Course Code**: CSE 201 <br><br> **Course Title**: Operating Systems <br><br> **Chapters**: ["Forking"] <br><br> **Objectives**: ["Analyze complexity"] <br><br> **Prerequisites**: [] <br><br> **Recommended Books**: [] <br><br> **Student Learning Outcomes**: ["Efficiency in Linux"] | **Course ID**: 6 <br><br> **Course Code**: CSE 201 <br><br> **Course Title**: Operating Systems <br><br> **Chapters**: ["Forking"] <br><br> **Objectives**: ["Analyze complexity"] <br><br> **Prerequisites**: [] <br><br> **Recommended Books**: [] <br><br> **Student Learning Outcomes**: ["Efficiency in Linux"] | **Passed** |
+
+<p align="center">
+<img src="images\TDD\TestCases\2.1.jpg">
+</p>
+<p align="center">
+<img src="images\TDD\TestCases\2.2.jpg">
+</p>
+<p align="center">
+<img src="images\TDD\TestCases\2.3.jpg">
+</p>
+<p align="center">
+<img src="images\TDD\TestCases\2.4.jpg">
+</p>
