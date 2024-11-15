@@ -7,7 +7,7 @@
 </p>
 
 
-The **Smart Class Routine Management System (SCRMS)** is designed to revolutionize the scheduling process by automating the creation, management, and communication of class schedules.  SCRMS eliminates the manual, time-consuming tasks associated with timetable generation and ensures seamless coordination for institutions and stakeholders alike.
+The **Smart Class Routine Management System (SCRMS)** is designed to automate the scheduling process, management and communication of class schedules.  SCRMS eliminates the manual, time-consuming tasks associated with timetable generation and ensures seamless coordination for institutions and stakeholders alike.
 
 From handling teacher allocations to avoiding scheduling conflicts, the system provides an optimized solution that benefits both administrators and users. Its dynamic and automated approach to routine management ensures precision, saves time, and fosters collaboration across departments.
 
