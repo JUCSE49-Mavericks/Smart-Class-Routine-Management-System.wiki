@@ -1,11 +1,24 @@
 # **Test Suite Documentation: Smart Class Routine Management System**
 
+
+
+## Table of Contents
+1. [Project Overview](#project-overview)
+
+2. [Test Suite: Filter Syllabus](#test-suite-filter-syllabus)
+   - [Test Case Details](#test-case-details)
+   - [Test Cases](#test-cases)
+3. [Test Suite: Schedule Class](#test-suite-schedule-class)
+   - [Cancel Scheduled Class Test Cases](#1-cancel-scheduled-class-test-cases)
+   - [Confirm Scheduled Class Test Cases](#2-confirm-scheduled-class-test-cases)
+   - [Fetch Time Slots Test Cases](#3-fetch-time-slots-test-cases)
+   - [Fetch Scheduled Classes Test Cases](#4-fetch-scheduled-classes-test-cases)
+   - [Reschedule Class Test Cases](#5-reschedule-class-test-cases)
+
+---
 ### **Project Name**: Smart Class Routine Management System  
 **Project Overview**:  
 The **Smart Class Routine Management System** is designed to help academic institutions efficiently manage and filter the syllabus data for various courses. It provides a user-friendly interface for faculty members and students to search and view course-related details like **course ID**, **course code**, **title**, **chapters**, and **learning outcomes**.
-
-### **Modules**:
-- **Filter Syllabus**: Allows users to search and filter the syllabus based on department, session, exam year, and course.
 
 ---
 
