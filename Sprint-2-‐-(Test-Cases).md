@@ -42,3 +42,84 @@ The **Smart Class Routine Management System** is designed to help academic insti
 <p align="center">
 <img src="images\TDD\TestCases\2.4.jpg">
 </p>
+
+
+
+### **Modules**:
+- **Schedule Syllabus**: Allows teachers to confirm, cancel and reschedule the previously scheduled classes.
+
+---
+
+## **Test Suite: Schedule Class**
+
+### **Test Case Details**
+
+- **Module Name**: Schedule Class
+- **Test Cases Designed By**: ***__Rubayed All Islam__***
+
+
+---
+
+### 1. Cancel Scheduled Class Test Cases
+
+| **Test Case**                    | **Description**                                             | **Input**                       | **Database Response**               | **Expected Status** | **Expected Message**                |
+|----------------------------------|-------------------------------------------------------------|--------------------------------|------------------------------------|---------------------|------------------------------------|
+| Cancel Scheduled Class (Success) | Should cancel the class successfully                        | `scheduled_class_id`: 1        | `affectedRows`: 1                  | 200                 | Class canceled successfully         |
+| Cancel Class Not Found           | Should return 404 if class not found or already canceled    | `scheduled_class_id`: 2        | `affectedRows`: 0                  | 404                 | No class found to confirm           |
+| Cancel Class DB Error            | Should return 500 on database error                         | `scheduled_class_id`: 3        | `dbError`: Database error          | 500                 | Failed to cancel class              |
+
+---
+
+### 2. Confirm Scheduled Class Test Cases
+
+| **Test Case**                    | **Description**                                             | **Input**                       | **Database Response**               | **Expected Status** | **Expected Message**                |
+|----------------------------------|-------------------------------------------------------------|--------------------------------|------------------------------------|---------------------|------------------------------------|
+| Confirm Scheduled Class (Success)| Should confirm the class successfully                       | `scheduled_class_id`: 1        | `affectedRows`: 1                  | 200                 | Class confirmed successfully        |
+| Confirm Class Not Found          | Should return 404 if class not found or already confirmed   | `scheduled_class_id`: 2        | `affectedRows`: 0                  | 404                 | No class found to confirm           |
+| Confirm Class DB Error           | Should return 500 on database error                         | `scheduled_class_id`: 3        | `dbError`: Database connection error | 500                 | Failed to confirm class             |
+
+---
+
+### 3. Fetch Time Slots Test Cases
+
+| **Test Case**                  | **Description**                                      | **Database Response**                                                          | **Expected Status** | **Expected Response**                                             |
+|--------------------------------|------------------------------------------------------|-------------------------------------------------------------------------------|---------------------|------------------------------------------------------------------|
+| Fetch All Time Slots           | Should fetch all time slots successfully             | `[{"timeslot_id": 1, "start_time": "09:00", "end_time": "10:00"}, {"timeslot_id": 2, "start_time": "10:00", "end_time": "11:00"}]` | 200                 | Same as dbResponse                                                |
+| No Time Slots Found            | Should return 404 if no time slots found             | `[]`                                                                          | 404                 | No time slot found                                                |
+| Fetch Time Slots DB Error      | Should return 500 on database error                  | `dbError`: Database connection error                                          | 500                 | Failed to fetch time slots                                        |
+
+---
+
+### 4. Fetch Scheduled Classes Test Cases
+
+| **Test Case**                  | **Description**                                      | **Teacher ID**     | **Expected Result**                                                         |
+|--------------------------------|------------------------------------------------------|---------------------|----------------------------------------------------------------------------|
+| Fetch Scheduled Classes        | Should fetch scheduled classes successfully          | `teacherId`: 1     | `[{"scheduled_class_id": 1, "class_date": "2024-11-10", "status": "Confirmed", "course_code": "CS101", "course_title": "Introduction to Computer Science", "startTime": "09:00:00", "endTime": "10:30:00", "Room_no": "A101"}]` |
+| No Classes Found               | Should return an empty array if no classes found     | `teacherId`: 999   | `[]`                                                                        |
+
+| **Test Case**                  | **Description**                                      | **Initial Status**  | **Expected Affected Rows** |
+|--------------------------------|------------------------------------------------------|----------------------|----------------------------|
+| Update Status to Conducted     | Should update class status to "Conducted" if ended   | `initialStatus`: Confirmed | 3                          |
+| No Class Matches Condition     | Should not update if no class matches the condition  | `initialStatus`: Conducted | 0                          |
+
+---
+
+### 5. Reschedule Class Test Cases
+
+| **Test Case**                  | **Description**                                      | **Input**                                | **Expected Response**                            |
+|--------------------------------|------------------------------------------------------|------------------------------------------|--------------------------------------------------|
+| Valid Reschedule               | Should reschedule the class successfully             | `scheduled_class_id`: 1, `new_date`: "2024-11-15", `new_time_slot_id`: 2 | Status: 200, Message: Class rescheduled successfully |
+| No Class Found                 | Should return 404 if no class found                  | `scheduled_class_id`: 999, `new_date`: "2024-11-20", `new_time_slot_id`: 3 | Status: 404, Message: No class found to confirm   |
+| Reschedule DB Error            | Should return 500 on database error                  | `scheduled_class_id`: 2, `new_date`: "2024-11-10", `new_time_slot_id`: 1 | Status: 500, Message: Failed to reschedule class  |
+
+---
+
+### 6. Set Class Not Confirmed Test Cases
+
+| **Test Case**                  | **Description**                                      | **Input**                      | **Database Response**               | **Expected Status** | **Expected Message**                |
+|--------------------------------|------------------------------------------------------|--------------------------------|------------------------------------|---------------------|------------------------------------|
+| Set Class Not Confirmed (Success) | Should set class status to "Scheduled" successfully | `scheduled_class_id`: 1        | `affectedRows`: 1                  | 200                 | Class status set to Scheduled       |
+| Set Class Not Found            | Should return 404 if no class found to update        | `scheduled_class_id`: 2        | `affectedRows`: 0                  | 404                 | No class found to confirm           |
+| Set Class DB Error             | Should return 500 on database error                  | `scheduled_class_id`: 3        | `dbError`: Database error          | 500                 | Failed to set class as not confirmed|
+
+---
