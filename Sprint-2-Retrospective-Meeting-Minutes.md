@@ -29,7 +29,7 @@
 - **[What went well?](https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/wiki/Sprint-2-Retrospective-Meeting-Minutes#-evaluation-and-analysis)**
 - **[What went wrong?](https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/wiki/Sprint-2-Retrospective-Meeting-Minutes#-evaluation-and-analysis)**
 - **[How can we improve?](https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/wiki/Sprint-2-Retrospective-Meeting-Minutes#-evaluation-and-analysis)**
-- **[What have we learnt?](#project-tools)**
+- **[What have we learnt?](#what-have-we-learnt)**
 - **[Project Tools](#project-tools)**
 - **[Development Practices](#development-practices)**
 - **[Timely Conduct of Meetings](#timely-conduct-of-meetings)**
@@ -53,9 +53,9 @@
 
 ---
 
-## [What have we learnt ?](#what-have-we-learnt)
+## [➡️ What have we learnt ?](#what-have-we-learnt)
 
-### [Project Tools](#project-tools)
+### [➡️ Project Tools](#project-tools)
 
 | **Tool**                                           | **Details**                                                                                                                                                                                                                                                                                        |
 |-----------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -68,7 +68,7 @@
 
 ---
 
-### [Development Practices](#development-practices)
+### [➡️ Development Practices](#development-practices)
 
 | **Practice**                                      | **Details**                                                                                                                                                                                                                                                                                        |
 |--------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -79,7 +79,7 @@
 |  **Collaborative Coding**                        | <br> ✅ Used **GitHub** for version control, branching, and team-based code review.<br><br>✅ Used **Git Bash** for seamless CLI interactions with GitHub, streamlining code pushes, merges, and pulls.    <br><br>                                                                                             |
 
 ---
-## [Timely Conduct of Meetings](#timely-conduct-of-meetings)
+## [➡️ Timely Conduct of Meetings](#timely-conduct-of-meetings)
 
 | **Practice**               | **Details**                                                                                                                                                                               |
 |----------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -88,7 +88,7 @@
 
 ---
 
-## Time Tracked Using `TOOGL`
+## ➡️ Time Tracked Using `TOOGL`
 
 <p align="center"><img src="images/Sprints/Sprint2/timeTracking1.jpg"></p> 
 <p align="center"><img src="images/Sprints/Sprint2/timeTracking2.jpg"></p> 
@@ -99,4 +99,4 @@ Sprint 2 has been successfully completed with significant progress in both **dev
 
 In terms of **project tools**, we used **Trello** for **task management**, **Discord** for **real-time communication**, and **Toggl** for **time-tracking**. **GitHub** facilitated version control and collaboration, while **Jira** was employed for **issue tracking**, helping us to stay on top of tasks and progress.
 
-Overall, Sprint 2 was productive, with smooth collaboration and process improvement, setting a solid foundation for the next sprint cycle.
+Overall, Sprint 2 was productive, with smooth collaboration, setting a solid foundation for further sprint cycles.
