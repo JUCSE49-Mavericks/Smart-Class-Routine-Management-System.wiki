@@ -37,7 +37,7 @@
 
 #  DB Schema
 <p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/b58b4e2aa3c1e2c66c8afdfafe8f6aa79a10d5e6/resources/DBSchema_dbviz.pdf">
- <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/resizedBrownCreamButton.PNGG" alt="project logo"> </a> </p>
+ <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/resizedBrownCreamButton.PNG" alt="project logo"> </a> </p>
 
 
 #  Architectural Pattern
