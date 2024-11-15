@@ -28,7 +28,7 @@ The **Filter Syllabus** module enables users to retrieve course details based on
 | **TC_008**       | **Verify** that empty **responses are returned for optional fields** | **Department**: Computer Science & Engineering <br><br> **Session**: 2019-2020 <br><br> **Exam Year**: 2024 <br><br> **Course**: Operating Systems <br><br> | **Course ID**: 6 <br><br> **Course Code**: CSE 201 <br><br> **Course Title**: Operating Systems <br><br> **Chapters**: ["Forking"] <br><br> **Objectives**: ["Analyze complexity"] <br><br> **Prerequisites**: [] <br><br> **Recommended Books**: [] <br><br> **Student Learning Outcomes**: ["Efficiency in Linux"] | **Course ID**: 6 <br><br> **Course Code**: CSE 201 <br><br> **Course Title**: Operating Systems <br><br> **Chapters**: ["Forking"] <br><br> **Objectives**: ["Analyze complexity"] <br><br> **Prerequisites**: [] <br><br> **Recommended Books**: [] <br><br> **Student Learning Outcomes**: ["Efficiency in Linux"] | **Passed** |
 
 <p align="center">
-<img src="images\TDD\TestCases\2.1.jpg" width="150%">
+<img src="images\TDD\TestCases\2.1.jpg">
 </p>
 <p align="center">
 <img src="images\TDD\TestCases\2.2.jpg">
