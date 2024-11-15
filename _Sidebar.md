@@ -10,12 +10,17 @@
 <p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/JSDoc%20Documentation%20Tool.pdf">
  <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/resizedBrownCreamButton.PNG" alt="project logo"> </a> </p>
 
+#  TDD
+<p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/TDD%20Report.pdf">
+ <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/resizedBrownCreamButton.PNG" alt="project logo"> </a> </p>
+
 #  CI – GitHub Actions
 <p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/b58b4e2aa3c1e2c66c8afdfafe8f6aa79a10d5e6/resources/Continuous%20Integration%20(Github%20Actions).pdf">
  <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/resizedBrownCreamButton.PNG" alt="project logo"> </a> </p>
 
-#  TDD
-<p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/TDD%20Report.pdf">
+
+#  Architectural Pattern- MVC
+<p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/b7cb798c9e64d5e24b9648b8e7545b1976783dad/resources/MVC.pdf">
  <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/resizedBrownCreamButton.PNG" alt="project logo"> </a> </p>
 
 
@@ -37,11 +42,6 @@
 
 #  DB Schema
 <p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/b58b4e2aa3c1e2c66c8afdfafe8f6aa79a10d5e6/resources/DBSchema_dbviz.pdf">
- <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/resizedBrownCreamButton.PNG" alt="project logo"> </a> </p>
-
-
-#  Architectural Pattern
-<p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/b7cb798c9e64d5e24b9648b8e7545b1976783dad/resources/MVC.pdf">
  <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/resizedBrownCreamButton.PNG" alt="project logo"> </a> </p>
 
 
