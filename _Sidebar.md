@@ -1,6 +1,6 @@
 #  Mocha – Unit Testing Tool
 <p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/b58b4e2aa3c1e2c66c8afdfafe8f6aa79a10d5e6/resources/Unit%20Testing%20Tool.pdf">
- <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/clickButtonBrown.PNG" alt="project logo"> </a> </p>
+ <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/resizedBrownButton.PNG" alt="project logo"> </a> </p>
 
 #  Coding Standard
 <p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/b58b4e2aa3c1e2c66c8afdfafe8f6aa79a10d5e6/resources/Coding%20Standard%20Final.pdf">
@@ -8,7 +8,7 @@
 
 ##  JSDoc Documentation Tool
 <p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/JSDoc%20Documentation%20Tool.pdf">
- <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/clickButtonBrown.PNG" alt="project logo"> </a> </p>
+ <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/resizedBrownCreamButton.PNG" alt="project logo"> </a> </p>
 
 #  CI – GitHub Actions
 <p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/b58b4e2aa3c1e2c66c8afdfafe8f6aa79a10d5e6/resources/Continuous%20Integration%20(Github%20Actions).pdf">
