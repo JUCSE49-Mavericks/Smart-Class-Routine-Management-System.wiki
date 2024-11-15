@@ -40,4 +40,13 @@
 
 ---
 
+### Test Case 4: Assigned Course Teacher Test Cases
+| **Description**                           | **Request Body**                                       | **DB Responses**                                 | **Expected Status** | **Expected Message**                              |
+|-------------------------------------------|--------------------------------------------------------|-------------------------------------------------|---------------------|--------------------------------------------------|
+| Update teacher for an existing course     | `{ "assigned_course_teacher_id": 1, "teacher_id": 2 }` | `[{"assigned_course_teacher_id": 1}], { "affectedRows": 1 }` | 200                 | "Teacher updated for existing course"             |
+| Insert new course-teacher assignment      | `{ "assigned_course_teacher_id": 1, "teacher_id": 3 }` | `[], { "affectedRows": 1 }`                     | 200                 | "New course-teacher assignment added"            |
+| Should return 500 on database error       | `{ "assigned_course_teacher_id": 1, "teacher_id": 2 }` | `null`                                          | 500                 | "Database error while assigning course to teacher"|
+
+---
+
 Each test case ensures that the system meets the functional requirements and provides a structured approach to validate routine generation, course distribution, and slot management.
