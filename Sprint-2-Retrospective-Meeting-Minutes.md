@@ -25,19 +25,21 @@
 ---
 
 
-## 📝 [Sprint 2 Evaluation Questions](https://github.com/Akila-Nipo/scrms-backend/wiki/test#-evaluation-and-analysis)
-- **[What went well?](https://github.com/Akila-Nipo/scrms-backend/wiki/test#-evaluation-and-analysis)**
-- **[What went wrong?](https://github.com/Akila-Nipo/scrms-backend/wiki/test#-evaluation-and-analysis)**
-- **[How can we improve?](https://github.com/Akila-Nipo/scrms-backend/wiki/test#-evaluation-and-analysis)**
+## 📝 [Sprint 2 Evaluation Questions](https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/wiki/Sprint-2-Retrospective-Meeting-Minutes#-evaluation-and-analysis)
+- **[What went well?](https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/wiki/Sprint-2-Retrospective-Meeting-Minutes#-evaluation-and-analysis)**
+- **[What went wrong?](https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/wiki/Sprint-2-Retrospective-Meeting-Minutes#-evaluation-and-analysis)**
+- **[How can we improve?](https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/wiki/Sprint-2-Retrospective-Meeting-Minutes#-evaluation-and-analysis)**
 - **[What have we learnt?](#project-tools)**
 - **[Project Tools](#project-tools)**
 - **[Development Practices](#development-practices)**
+- **[Timely Conduct of Meetings](#timely-conduct-of-meetings)**
+
 
 ---
 
 ## 📊 [Evaluation and Analysis](#evaluation-analysis)
 
- # **Project Review Summary**
+
 
 | **WHAT WENT WELL** | **WHAT WENT WRONG** | **HOW TO IMPROVE** |
 |---------------------|---------------------|---------------------|
@@ -77,7 +79,7 @@
 |  **Collaborative Coding**                        | <br> ✅ Used **GitHub** for version control, branching, and team-based code review.<br><br>✅ Used **Git Bash** for seamless CLI interactions with GitHub, streamlining code pushes, merges, and pulls.    <br><br>                                                                                             |
 
 ---
-### Timely Conduct of Meetings
+## [Timely Conduct of Meetings](#timely-conduct-of-meetings)
 
 | **Practice**               | **Details**                                                                                                                                                                               |
 |----------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -86,7 +88,7 @@
 
 ---
 
-#Time Tracked Using `TOOGL`
+## Time Tracked Using `TOOGL`
 
 <p align="center"><img src="images/Sprints/Sprint2/timeTracking1.jpg"></p> 
 <p align="center"><img src="images/Sprints/Sprint2/timeTracking2.jpg"></p> 
