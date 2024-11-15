@@ -27,11 +27,17 @@
 
 ## 📝 [Sprint 2 Evaluation Questions](https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/wiki/Sprint-2-Retrospective-Meeting-Minutes#-evaluation-and-analysis)
 - **[What went well?](https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/wiki/Sprint-2-Retrospective-Meeting-Minutes#-evaluation-and-analysis)**
+
 - **[What went wrong?](https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/wiki/Sprint-2-Retrospective-Meeting-Minutes#-evaluation-and-analysis)**
+
 - **[How can we improve?](https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/wiki/Sprint-2-Retrospective-Meeting-Minutes#-evaluation-and-analysis)**
+
 - **[What have we learnt?](#what-have-we-learnt)**
+
 - **[Project Tools](#project-tools)**
+
 - **[Development Practices](#development-practices)**
+
 - **[Timely Conduct of Meetings](#timely-conduct-of-meetings)**
 
 
