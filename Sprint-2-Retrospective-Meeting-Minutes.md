@@ -1,0 +1,100 @@
+<p align="center"><img src="images/Sprints/Sprint2/sprint-retrospectives.png"></p> 
+
+
+---
+
+
+## 🗓 **Date, Time, and Platform**  
+**15-Novermber-2024** | **10:30 PM** - **11:15 PM** | **Google Meet**  
+
+
+---
+
+
+## 📝 **Meeting Chair & Note Taker**  
+`Akila Nipo (AN)`  
+
+
+---
+
+
+## 🔄Attendees  
+`Sadia Hossain(SH)` `Umma Sumaiya Jahan(UJ)` `Tajrimin Mitu(TM)` `Trisha Sarkar(TS)`  `Rubayed All Islam(RAI)` 
+
+
+---
+
+
+## 📝 [Sprint 2 Evaluation Questions](https://github.com/Akila-Nipo/scrms-backend/wiki/test#-evaluation-and-analysis)
+- **[What went well?](https://github.com/Akila-Nipo/scrms-backend/wiki/test#-evaluation-and-analysis)**
+- **[What went wrong?](https://github.com/Akila-Nipo/scrms-backend/wiki/test#-evaluation-and-analysis)**
+- **[How can we improve?](https://github.com/Akila-Nipo/scrms-backend/wiki/test#-evaluation-and-analysis)**
+- **[What have we learnt?](#project-tools)**
+- **[Project Tools](#project-tools)**
+- **[Development Practices](#development-practices)**
+
+---
+
+## 📊 [Evaluation and Analysis](#evaluation-analysis)
+
+ # **Project Review Summary**
+
+| **WHAT WENT WELL** | **WHAT WENT WRONG** | **HOW TO IMPROVE** |
+|---------------------|---------------------|---------------------|
+| <br><br>**1) Schedule Class (Cancel, Confirm, Reschedule):**<br><br> ✅**The implementation of the Schedule Class feature** was successfully completed according to the test cases defined for *Test-Driven Development (TDD)*.<br><br> ✅**The models, controllers, and views** were implemented with thorough documentation, adhering to coding standards.<br><br> ✅Additionally, the **Continuous Integration (CI)** pipeline was successfully set up using a `ci.yml` file. | ⚠️Test cases encountered *timeout errors* when run on GitHub Actions.<br><br> ⚠️The issue stemmed from GitHub Actions attempting to access **MySQL** during continuous integration, which caused the tests to fail. | 🔄The test files need to be revised and optimized to prevent issues during **continuous integration (CI)**, ensuring that **MySQL** access does not cause timeouts or failures. |
+| <br><br>**2) Approve Rescheduling Request:**<br><br> ✅Implementation completed successfully with **proper UI**, documentation, and coding standards.<br><br>  ✅The **CI pipeline** was successfully established using a `ci.yml` file. | ⚠️Test cases showed *errors* while doing CI/CD on GitHub Actions. | 🔄Update test cases, review logs, fix the issues, and rerun the process to ensure *stability*. |
+| <br><br>**3) Filter Syllabus:**<br><br> ✅Successfully implemented the **Filter Syllabus** feature, including a well-designed UI and an additional syllabus download option.<br><br> ✅Handled **database queries** effectively with **smooth backend logic**.<br><br> ✅Followed **_Test-Driven Development (TDD)_** with all test cases passing successfully.<br><br> ✅Set up a **CI pipeline** in `ci.yml` file using GitHub Actions, which ran smoothly and **_successfully_** deployed the feature.<br><br> ✅Followed **coding standards** and documented the code thoroughly. | ⚠️A few minor *UI adjustments* were needed after the initial implementation. | 🔄Ensure **UI designs** are fully finalized before development to minimize post-development adjustments.<br><br> 🔄Expand **test coverage** by adding more test cases to handle *large datasets*. |
+| <br><br>**4) View Academic Calendar:**<br><br> ✅Feature implementation completed successfully with proper documentation, adhering to **coding standards**.<br><br> ✅The **CI pipeline** was successfully established using a `ci.yml` file. | ⚠️Test cases showed *timeout errors* when run on GitHub Actions. | 🔄 Update test files to ensure the necessary code statements exist to resolve *timeout errors*. |
+| <br><br>**5) Generate Makeup Class Routine:**<br><br> ✅**Documentation** and **coding standards** were maintained properly.<br><br> ✅Routine was generated according to *preferred time, day, room, and class needs* for a particular course.<br><br> ✅The **CI pipeline** was successfully established using a `ci.yml` file.<br><br> ✅Added more **test cases**, which passed successfully. | ⚠️**UI** could not generate the routine format as expected. | 🔄Update the **UI code**.<br><br> 🔄Add more **test cases** to the CI pipeline for handling *large datasets*. |
+| <br><br>**6) Update Class Representative Information:**<br><br> ✅The implementation was successfully completed following the test cases defined using *TDD*.<br><br> ✅The **models, controllers, and views** were implemented with comprehensive documentation, adhering to **coding standards**.<br><br> ✅The **Continuous Integration (CI)** pipeline was set up successfully using a `ci.yml` file. | ⚠️Test cases failed when executed with **Mocha**, resulting in errors during the CI process on GitHub Actions. | 🔄Review and optimize test files, **models**, and **controller functions** to ensure test cases pass successfully, avoiding issues during CI and improving *reliability*. |
+
+
+---
+
+## [What have we learnt ?](#what-have-we-learnt)
+
+### [Project Tools](#project-tools)
+
+| **Tool**                                           | **Details**                                                                                                                                                                                                                                                                                        |
+|-----------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|  **Trello**                                        | <br> ✅  Managed tasks, prioritized work, and tracked progress **visually**.<br><br>✅  Improved team organization, offering a **shared view** of task statuses and deadlines. <br><br>                                                                                                               |
+|  **Discord**                                       | <br> ✅  Enabled **real-time communication**, making it easy to discuss and resolve issues instantly.<br><br>✅  Facilitated **quick updates** and announcements, keeping the team in sync.<br><br>                                                                                                    |
+|  **Toggl**                                         | <br>✅  Used for **time-tracking** to log work hours and manage productivity.<br><br>✅  Allowed for monitoring **time spent** on tasks, promoting efficient **time management**. <br><br>                                                                                                            |
+|  **GitHub**                                        | <br> ✅  Served as the primary platform for **version control**, **code collaboration**, and **code review**.<br><br>✅  Centralized all coding activities, ensuring every team member had access to the **latest code**. <br><br>                                                                    |
+|  **Git Bash**                                      | <br> ✅  Supported smooth **command-line operations**, streamlining code management tasks.<br><br>✅  Simplified **branching**, **merging**, and other **Git processes**. <br><br>                                                                                                                  |
+|  **Jira**                                          | <br> ✅  Used **_Jira_** for **issue tracking**.<br><br>                                                   |
+
+---
+
+### [Development Practices](#development-practices)
+
+| **Practice**                                      | **Details**                                                                                                                                                                                                                                                                                        |
+|--------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|  **Test-Driven Development (TDD)**               | <br> ✅ Followed **TDD** practices by writing tests before implementing functionality.<br><br>✅ Improved code quality and ensured modular design, reducing bugs and enhancing maintainability.<br><br>                                                                             |
+|  **Continuous Integration (CI) with GitHub Actions** | <br> ✅ Implemented **GitHub Actions** for CI/CD workflows, automating tests and builds on each code push.<br><br>                                                                                                                                        |
+|  **Documentation Generation**                    | <br> ✅ Used **JSDoc** for automated documentation, making the codebase more accessible. <br><br>                                                                                                                                                                          |
+|  **Followed Coding Standards**                   | <br> ✅ The team followed coding standards strictly, ensuring consistent formatting, naming conventions, and code structure across the entire codebase.<br><br>✅ **Improved Readability and Maintainability**: Standards improved readability, easing onboarding and code maintenance. |<br><br>
+|  **Collaborative Coding**                        | <br> ✅ Used **GitHub** for version control, branching, and team-based code review.<br><br>✅ Used **Git Bash** for seamless CLI interactions with GitHub, streamlining code pushes, merges, and pulls.    <br><br>                                                                                             |
+
+---
+### Timely Conduct of Meetings
+
+| **Practice**               | **Details**                                                                                                                                                                               |
+|----------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Regular Meetings**        | <br> ✅ Held consistent **team meetings** to review progress, discuss challenges, and set priorities.<br><br>✅ Meetings provided a platform for **feedback**, updates, and realignment of **project goals**.                                                                                                                                       |
+| **Coordination and Accountability** | <br> ✅ Promoted **responsibility** and awareness, with each member understanding their **role** and contributions.<br><br>✅ Fostered a culture of **accountability**, ensuring all tasks and deadlines were clear and adhered to.                                                                                                    |
+
+---
+
+#Time Tracked Using `TOOGL`
+
+<p align="center"><img src="images/Sprints/Sprint2/timeTracking1.jpg"></p> 
+<p align="center"><img src="images/Sprints/Sprint2/timeTracking2.jpg"></p> 
+
+### Conclusion
+
+Sprint 2 has been successfully completed with significant progress in both **development practices** and **tool integrations**. We followed **Test-Driven Development (TDD)**, ensuring high **code quality** and maintainability. The implementation of **Continuous Integration (CI)** with **GitHub Actions** automated the testing and build process, improving efficiency. We also adhered to **coding standards** strictly, maintaining **consistent code formatting**, **naming conventions**, and **modular design**.
+
+In terms of **project tools**, we used **Trello** for **task management**, **Discord** for **real-time communication**, and **Toggl** for **time-tracking**. **GitHub** facilitated version control and collaboration, while **Jira** was employed for **issue tracking**, helping us to stay on top of tasks and progress.
+
+Overall, Sprint 2 was productive, with smooth collaboration and process improvement, setting a solid foundation for the next sprint cycle.
