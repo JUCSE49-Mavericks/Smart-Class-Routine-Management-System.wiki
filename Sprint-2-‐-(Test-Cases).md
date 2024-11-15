@@ -7,15 +7,6 @@
 
 2. [Test Suite: Filter Syllabus](#test-suite-filter-syllabus)
    
-   - [Course data is fetched successfully](#tc_001)
-   - [Error is returned when the department is not found](#tc_002)
-   - [Error is returned when the session is not found](#tc_003)
-   - [Error is returned when the exam year is invalid](#tc_004)
-   - [Error is returned when the course is not found](#tc_005)
-   - [Error is returned when additional data fetch fails](#tc_006)
-   - [Multiple chapters, objectives, and books are fetched correctly](#tc_007)
-   - [Empty responses are returned for optional fields](#tc_008)
-   -
    
 3. [Test Suite: Schedule Class](#test-suite-schedule-class)
    - [Cancel Scheduled Class Test Cases](#1-cancel-scheduled-class-test-cases)
@@ -39,59 +30,19 @@ The **Smart Class Routine Management System** is designed to help academic insti
 - **Test Cases Designed By**: ***__Akila Nipo__***
 
 
-## TC_001: Verify that course data is fetched successfully
-| **Test Input** | **Expected Result** | **Actual Result** | **Status** |
-|----------------|----------------------|--------------------|------------|
-| **Department**: Computer Science & Engineering <br> **Session**: 2019-2020 <br> **Exam Year**: 2024 <br> **Course**: Data Structures | **Course ID**: 4 <br> **Course Code**: CSE 101 <br> **Course Title**: Data Structures <br> **Chapters**: ["Introduction"] <br> **Objectives**: ["Understand Algorithms"] <br> **Prerequisites**: ["Basic Programming"] <br> **Recommended Books**: [{"Book Title": "Data Structures by Knuth"}] <br> **Student Learning Outcomes**: ["Problem Solving"] | **Course ID**: 4 <br> **Course Code**: CSE 101 <br> **Course Title**: Data Structures <br> **Chapters**: ["Introduction"] <br> **Objectives**: ["Understand Algorithms"] <br> **Prerequisites**: ["Basic Programming"] <br> **Recommended Books**: [{"Book Title": "Data Structures by Knuth"}] <br> **Student Learning Outcomes**: ["Problem Solving"] | **Passed** |
-
 ---
 
-## TC_002: Verify that an error is returned when the department is not found
-| **Test Input** | **Expected Result** | **Actual Result** | **Status** |
-|----------------|----------------------|--------------------|------------|
-| **Department**: Cpmter Science and Engineering <br> **Session**: 2019-2020 <br> **Exam Year**: 2024 <br> **Course**: Data Structures | **Error**: Department not found | **Error**: Department not found | **Passed** |
+| **Test Case ID** | **Test Objective**                                      | **Test Input**                                                           | **Expected Result**                                                              | **Actual Result**                                                                | **Status** |
+|------------------|---------------------------------------------------------|-------------------------------------------------------------------------|----------------------------------------------------------------------------------|----------------------------------------------------------------------------------|------------|
+| **TC_001**       | **Verify** that **course data is fetched** successfully    | **Department**: Computer Science & Engineering <br><br> **Session**: 2019-2020 <br><br> **Exam Year**: 2024 <br><br> **Course**: Data Structures | **Course ID**: 4 <br><br> **Course Code**: CSE 101 <br><br> **Course Title**: Data Structures <br><br> **Chapters**: ["Introduction"] <br><br> **Objectives**: ["Understand Algorithms"] <br><br> **Prerequisites**: ["Basic Programming"] <br><br> **Recommended Books**: [{"Book Title": "Data Structures by Knuth"}] <br><br> **Student Learning Outcomes**: ["Problem Solving"] | **Course ID**: 4 <br><br> **Course Code**: CSE 101 <br><br> **Course Title**: Data Structures <br><br> **Chapters**: ["Introduction"] <br><br> **Objectives**: ["Understand Algorithms"] <br><br> **Prerequisites**: ["Basic Programming"] <br><br> **Recommended Books**: [{"Book Title": "Data Structures by Knuth"}] <br><br> **Student Learning Outcomes**: ["Problem Solving"] | **Passed** |
+| **TC_002**       | **Verify** that an error is returned when the **department is not found** | **Department**: Cpmter Science and Engineering <br><br> **Session**: 2019-2020 <br><br> **Exam Year**: 2024 <br><br> **Course**: Data Structures | **Error**: Department not found | **Error**: Department not found | **Passed** |
+| **TC_003**       | **Verify** that an error is returned **when the session is not found** | **Department**: Computer Science & Engineering <br><br> **Session**: 20190-2020 <br><br> **Exam Year**: 2024 <br><br> **Course**: Data Structures | **Error**: Session not found | **Error**: Session not found | **Passed** |
+| **TC_004**       | **Verify** that an error is returned when **the exam year is invalid** | **Department**: Computer Science & Engineering <br><br> **Session**: 2019-2020 <br><br> **Exam Year**: 20240 <br><br> **Course**: Data Structures | **Error**: Exam year not found | **Error**: Exam year not found | **Passed** |
+| **TC_005**       | **Verify** that an error is returned when **the course is not found** | **Department**: Computer Science <br><br> **Session**: 2019-2020 <br><br> **Exam Year**: 2024 <br><br> **Course**: Dat Strcture | **Error**: Course not found | **Error**: Course not found | **Passed** |
+| **TC_006**       | **Verify** that an error is returned when **additional data fetch fails** | **Department**: Computer Science & Engineering <br><br> **Session**: 2019-2020 <br><br> **Exam Year**: 2024 <br><br> **Course**: Data Structures | **Error**: Failed to fetch chapters | **Error**: Failed to fetch chapters | **Passed** |
+| **TC_007**       | **Verify** that multiple **chapters, objectives, and books are handled correctly** | **Department**: Computer Science & Engineering <br><br> **Session**: 2019-2020 <br><br> **Exam Year**: 2024 <br><br> **Course**: Algorithms <br><br> | **Course ID**: 5 <br><br> **Course Code**: CSE 102 <br><br> **Course Title**: Algorithms <br><br> **Chapters**: ["Sorting", "Searching", "Graphs"] <br><br> **Objectives**: ["Design algorithms", "Analyze complexity"] <br><br> **Prerequisites**: ["Data Structures"] <br><br> **Recommended Books**: [{"Book Title": "Introduction to Algorithms by Cormen"}, {"Book Title": "Algorithms by Sedgewick"}] <br><br> **Student Learning Outcomes**: ["Advanced Problem Solving", "Efficiency in Coding"] | **Course ID**: 5 <br><br> **Course Code**: CSE 102 <br><br> **Course Title**: Algorithms <br><br> **Chapters**: ["Sorting", "Searching", "Graphs"] <br><br> **Objectives**: ["Design algorithms", "Analyze complexity"] <br><br> **Prerequisites**: ["Data Structures"] <br><br> **Recommended Books**: [{"Book Title": "Introduction to Algorithms by Cormen"}, {"Book Title": "Algorithms by Sedgewick"}] <br><br> **Student Learning Outcomes**: ["Advanced Problem Solving", "Efficiency in Coding"] | **Passed** 
+| **TC_008**       | **Verify** that empty **responses are returned for optional fields** | **Department**: Computer Science & Engineering <br><br> **Session**: 2019-2020 <br><br> **Exam Year**: 2024 <br><br> **Course**: Operating Systems <br><br> | **Course ID**: 6 <br><br> **Course Code**: CSE 201 <br><br> **Course Title**: Operating Systems <br><br> **Chapters**: ["Forking"] <br><br> **Objectives**: ["Analyze complexity"] <br><br> **Prerequisites**: [] <br><br> **Recommended Books**: [] <br><br> **Student Learning Outcomes**: ["Efficiency in Linux"] | **Course ID**: 6 <br><br> **Course Code**: CSE 201 <br><br> **Course Title**: Operating Systems <br><br> **Chapters**: ["Forking"] <br><br> **Objectives**: ["Analyze complexity"] <br><br> **Prerequisites**: [] <br><br> **Recommended Books**: [] <br><br> **Student Learning Outcomes**: ["Efficiency in Linux"] | **Passed** |
 
----
-
-## TC_003: Verify that an error is returned when the session is not found
-| **Test Input** | **Expected Result** | **Actual Result** | **Status** |
-|----------------|----------------------|--------------------|------------|
-| **Department**: Computer Science & Engineering <br> **Session**: 20190-2020 <br> **Exam Year**: 2024 <br> **Course**: Data Structures | **Error**: Session not found | **Error**: Session not found | **Passed** |
-
----
-
-## TC_004: Verify that an error is returned when the exam year is invalid
-| **Test Input** | **Expected Result** | **Actual Result** | **Status** |
-|----------------|----------------------|--------------------|------------|
-| **Department**: Computer Science & Engineering <br> **Session**: 2019-2020 <br> **Exam Year**: 20240 <br> **Course**: Data Structures | **Error**: Exam year not found | **Error**: Exam year not found | **Passed** |
-
----
-
-## TC_005: Verify that an error is returned when the course is not found
-| **Test Input** | **Expected Result** | **Actual Result** | **Status** |
-|----------------|----------------------|--------------------|------------|
-| **Department**: Computer Science <br> **Session**: 2019-2020 <br> **Exam Year**: 2024 <br> **Course**: Dat Strcture | **Error**: Course not found | **Error**: Course not found | **Passed** |
-
----
-
-## TC_006: Verify that an error is returned when additional data fetch fails
-| **Test Input** | **Expected Result** | **Actual Result** | **Status** |
-|----------------|----------------------|--------------------|------------|
-| **Department**: Computer Science & Engineering <br> **Session**: 2019-2020 <br> **Exam Year**: 2024 <br> **Course**: Data Structures | **Error**: Failed to fetch chapters | **Error**: Failed to fetch chapters | **Passed** |
-
----
-
-## TC_007: Verify that multiple chapters, objectives, and books are handled correctly
-| **Test Input** | **Expected Result** | **Actual Result** | **Status** |
-|----------------|----------------------|--------------------|------------|
-| **Department**: Computer Science & Engineering <br> **Session**: 2019-2020 <br> **Exam Year**: 2024 <br> **Course**: Algorithms | **Course ID**: 5 <br> **Course Code**: CSE 102 <br> **Course Title**: Algorithms <br> **Chapters**: ["Sorting", "Searching", "Graphs"] <br> **Objectives**: ["Design algorithms", "Analyze complexity"] <br> **Prerequisites**: ["Data Structures"] <br> **Recommended Books**: [{"Book Title": "Introduction to Algorithms by Cormen"}, {"Book Title": "Algorithms by Sedgewick"}] <br> **Student Learning Outcomes**: ["Advanced Problem Solving", "Efficiency in Coding"] | **Course ID**: 5 <br> **Course Code**: CSE 102 <br> **Course Title**: Algorithms <br> **Chapters**: ["Sorting", "Searching", "Graphs"] <br> **Objectives**: ["Design algorithms", "Analyze complexity"] <br> **Prerequisites**: ["Data Structures"] <br> **Recommended Books**: [{"Book Title": "Introduction to Algorithms by Cormen"}, {"Book Title": "Algorithms by Sedgewick"}] <br> **Student Learning Outcomes**: ["Advanced Problem Solving", "Efficiency in Coding"] | **Passed** |
-
----
-
-## TC_008: Verify that empty responses are returned for optional fields
-| **Test Input** | **Expected Result** | **Actual Result** | **Status** |
-|----------------|----------------------|--------------------|------------|
-| **Department**: Computer Science & Engineering <br> **Session**: 2019-2020 <br> **Exam Year**: 2024 <br> **Course**: Operating Systems | **Course ID**: 6 <br> **Course Code**: CSE 201 <br> **Course Title**: Operating Systems <br> **Chapters**: ["Forking"] <br> **Objectives**: ["Analyze complexity"] <br> **Prerequisites**: [] <br> **Recommended Books**: [] <br> **Student Learning Outcomes**: ["Efficiency in Linux"] | **Course ID**: 6 <br> **Course Code**: CSE 201 <br> **Course Title**: Operating Systems <br> **Chapters**: ["Forking"] <br> **Objectives**: ["Analyze complexity"] <br> **Prerequisites**: [] <br> **Recommended Books**: [] <br> **Student Learning Outcomes**: ["Efficiency in Linux"] | **Passed** |
 
 ---
 <p align="center">
