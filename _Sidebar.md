@@ -1,10 +1,10 @@
 #  Mocha – Unit Testing Tool
 <p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/b58b4e2aa3c1e2c66c8afdfafe8f6aa79a10d5e6/resources/Unit%20Testing%20Tool.pdf">
- <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/resizedBrownButton.PNG" alt="project logo"> </a> </p>
+ <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/resizedBrownCreamButton.PNG" alt="project logo"> </a> </p>
 
 #  Coding Standard
 <p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/b58b4e2aa3c1e2c66c8afdfafe8f6aa79a10d5e6/resources/Coding%20Standard%20Final.pdf">
- <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/clickButtonBrown.PNG" alt="project logo"> </a> </p>
+ <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/resizedBrownCreamButton.PNG" alt="project logo"> </a> </p>
 
 ##  JSDoc Documentation Tool
 <p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/JSDoc%20Documentation%20Tool.pdf">
@@ -12,42 +12,42 @@
 
 #  CI – GitHub Actions
 <p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/b58b4e2aa3c1e2c66c8afdfafe8f6aa79a10d5e6/resources/Continuous%20Integration%20(Github%20Actions).pdf">
- <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/clickButtonBrown.PNG" alt="project logo"> </a> </p>
+ <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/resizedBrownCreamButton.PNG" alt="project logo"> </a> </p>
 
 #  TDD
 <p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/TDD%20Report.pdf">
- <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/clickButtonBrown.PNG" alt="project logo"> </a> </p>
+ <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/resizedBrownCreamButton.PNG" alt="project logo"> </a> </p>
 
 
 #  Sprint 1 Planning
 <p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/b58b4e2aa3c1e2c66c8afdfafe8f6aa79a10d5e6/resources/Sprint-1-Planning.pdf">
- <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/clickButtonBrown.PNG" alt="project logo"> </a> </p>
+ <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/resizedBrownCreamButton.PNG" alt="project logo"> </a> </p>
 
 #  Sprint 1 Retrospective
 <p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/b58b4e2aa3c1e2c66c8afdfafe8f6aa79a10d5e6/resources/retr-final.pdf">
- <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/clickButtonBrown.PNG" alt="project logo"> </a> </p>
+ <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/resizedBrownCreamButton.PNG" alt="project logo"> </a> </p>
 
 #  Sprint 2 Planning
 <p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/b58b4e2aa3c1e2c66c8afdfafe8f6aa79a10d5e6/resources/Sprint-2-Planning.pdf">
- <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/clickButtonBrown.PNG" alt="project logo"> </a> </p>
+ <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/resizedBrownCreamButton.PNG" alt="project logo"> </a> </p>
 
 #  DFD
 <p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/b58b4e2aa3c1e2c66c8afdfafe8f6aa79a10d5e6/resources/DFD.pdf">
- <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/clickButtonBrown.PNG" alt="project logo"> </a> </p>
+ <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/resizedBrownCreamButton.PNG" alt="project logo"> </a> </p>
 
 #  DB Schema
 <p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/b58b4e2aa3c1e2c66c8afdfafe8f6aa79a10d5e6/resources/DBSchema_dbviz.pdf">
- <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/clickButtonBrown.PNG" alt="project logo"> </a> </p>
+ <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/resizedBrownCreamButton.PNGG" alt="project logo"> </a> </p>
 
 
 #  Architectural Pattern
 <p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/b7cb798c9e64d5e24b9648b8e7545b1976783dad/resources/MVC.pdf">
- <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/clickButtonBrown.PNG" alt="project logo"> </a> </p>
+ <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/resizedBrownCreamButton.PNG" alt="project logo"> </a> </p>
 
 
 #  SRS
 <p> <a href="https://github.com/Akila-Nipo/Smart-Class-Routine-Management-System/blob/cd0e68be74d13fafb1d4b8683c1fa999e49050de/resources/SRS.pdf">
- <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/clickButtonBrown.PNG" alt="project logo"> </a> </p>
+ <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/resizedBrownCreamButton.PNG" alt="project logo"> </a> </p>
 
 
 
