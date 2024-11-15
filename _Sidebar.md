@@ -29,7 +29,7 @@
  <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/resizedBrownCreamButton.PNG" alt="project logo"> </a> </p>
 
 
-### Sprint 1 Retrospective Meeting Minutes
+## Sprint 1 Retrospective Meeting Minutes
 <p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/b58b4e2aa3c1e2c66c8afdfafe8f6aa79a10d5e6/resources/retr-final.pdf">
  <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/resizedBrownCreamButton.PNG" alt="project logo"> </a> </p>
 
@@ -39,7 +39,7 @@
 
 
 
-### Sprint 2 Retrospective Meeting Minutes
+## Sprint 2 Retrospective Meeting Minutes
 <p> <a href="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/Sprint%20Restrospective-2.pdf">
  <img src="https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/blob/main/resources/resizedBrownCreamButton.PNG" alt="project logo"> </a> </p>
 
