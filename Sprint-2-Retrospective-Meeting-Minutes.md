@@ -47,7 +47,7 @@
 
 
 
-| **WHAT WENT WELL** | **WHAT WENT WRONG** | **HOW TO IMPROVE** |  **IMPROVEMENTS FROM <br> SPRINT-1**  |
+| **WHAT WENT WELL** | **WHAT WENT WRONG** | **HOW TO IMPROVE** |  <br> <br> **IMPROVEMENTS FROM <br> SPRINT-1**  |
 |---------------------|---------------------|---------------------|--------------------------------------|
 | <br><br>**1) Schedule Class (Cancel, Confirm, Reschedule):**<br><br> ✅**The implementation of the Schedule Class feature** was successfully completed according to the test cases defined for *Test-Driven Development (TDD)*.<br><br> ✅**The models, controllers, and views** were implemented with thorough documentation, adhering to coding standards.<br><br> ✅Additionally, the **Continuous Integration (CI)** pipeline was successfully set up using a `ci.yml` file. | ⚠️Test cases encountered *timeout errors* when run on GitHub Actions.<br><br> ⚠️The issue stemmed from GitHub Actions attempting to access **MySQL** during continuous integration, which caused the tests to fail. | 🔄The test files need to be revised and optimized to prevent issues during **continuous integration (CI)**, ensuring that **MySQL** access does not cause timeouts or failures. |
 | <br><br>**2) Approve Rescheduling Request:**<br><br> ✅Implementation completed successfully with **proper UI**, documentation, and coding standards.<br><br>  ✅The **CI pipeline** was successfully established using a `ci.yml` file. | ⚠️Test cases showed *errors* while doing CI/CD on GitHub Actions. | 🔄Update test cases, review logs, fix the issues, and rerun the process to ensure *stability*. |
