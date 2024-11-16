@@ -34,15 +34,15 @@
 
 - **[Improvements from SPRINT-1](https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/wiki/Sprint-2-Retrospective-Meeting-Minutes#-evaluation-and-analysis)**
 
-- **[What have we learnt?](#what-have-we-learnt)**
+- **[What have we learnt?](https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/wiki/Sprint-2-Retrospective-Meeting-Minutes#%EF%B8%8F-what-have-we-learnt-)**
 
-- **[Project Tools](#project-tools)**
+- **[Project Tools](https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/wiki/Sprint-2-Retrospective-Meeting-Minutes#%EF%B8%8F-project-tools)**
 
-- **[Development Practices](#development-practices)**
+- **[Development Practices](https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/wiki/Sprint-2-Retrospective-Meeting-Minutes#%EF%B8%8F-development-practices)**
 
-- **[Timely Conduct of Meetings](#timely-conduct-of-meetings)**
+- **[Timely Conduct of Meetings](https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/wiki/Sprint-2-Retrospective-Meeting-Minutes#%EF%B8%8F-timely-conduct-of-meetings)**
 
-- **[Time Tracking Using TOOGL](#time-tracking-using-toggl)**
+- **[Time Tracking Using TOOGL](https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/wiki/Sprint-2-Retrospective-Meeting-Minutes#%EF%B8%8F-time-tracking-using-toogl)**
 
 - **[TDD](https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/wiki/TDD-%E2%80%90-Test-Driven-Development)**
 
