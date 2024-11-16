@@ -42,7 +42,7 @@
 
 - **[Timely Conduct of Meetings](#timely-conduct-of-meetings)**
 
-- **[Time Tracking Using `TOOGL`](#time-tracking-using-toggl)**
+- **[Time Tracking Using TOOGL](#time-tracking-using-toggl)**
 
 - **[TDD](https://github.com/JUCSE49-Mavericks/Smart-Class-Routine-Management-System/wiki/TDD-%E2%80%90-Test-Driven-Development)**
 
@@ -110,7 +110,7 @@
 
 ---
 
-## [➡️ Time Tracking Using `TOOGL`](#time-tracking-using-toggl)
+## [➡️ Time Tracking Using TOOGL](#time-tracking-using-toggl)
 
 <p align="center"><img src="images/Sprints/Sprint2/timeTracking1.jpg"></p> 
 <p align="center"><img src="images/Sprints/Sprint2/timeTracking2.jpg"></p> 
