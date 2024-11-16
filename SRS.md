@@ -67,6 +67,97 @@ Savar, Dhaka, Bangladesh
 </div>
 
 
+# Table Of Contents:
+
+- [1. Introduction](#1-introduction)
+  - [1.2 Intended Audience](#12-intended-audience)
+  - [1.3 Intended Use](#13-intended-use)
+  - [1.4 Product Scope](#14-product-scope)
+
+
+- [2. OVERALL DESCRIPTION](#2-overall-description)
+  - [2.1 User Classes and Characteristics](#21-user-classes-and-characteristics)
+    - [2.1.1 Superusers](#211-superusers)
+    - [2.1.2 Teachers](#212-teachers)
+    - [2.1.3 Students](#213-students)
+    - [2.1.4 Exam Committee Members](#214-exam-committee-members)
+    - [2.1.5 Staff](#215-staff)
+  
+  - [2.2 User Needs](#22-user-needs)
+    - [2.2.1 Teachers](#221-teachers)
+    - [2.2.2 Students](#222-students)
+    - [2.2.3 Staff](#223-staff)
+    - [2.2.4 Exam Committee](#224-exam-committee)
+    - [2.2.5 System Admins](#225-system-admins)
+
+
+- [3. Operating Environment](#3-operating-environment)
+  - [3.1 Hardware Platform](#31-hardware-platform)
+  - [3.2 Operating System and Versions](#32-operating-system-and-versions)
+  - [3.3 Software Components and Applications](#33-software-components-and-applications)
+  - [3.4 Database Compatibility](#34-database-compatibility)
+  - [3.5 Interoperability](#35-interoperability)
+  - [3.6 Network Requirements](#36-network-requirements)
+  - [3.7 Security Considerations](#37-security-considerations)
+
+
+- [4. Constraints](#4-constraints)
+  - [4.1 Technical Constraints](#41-technical-constraints)
+  - [4.2 Performance Constraints](#42-performance-constraints)
+  - [4.3 Time Constraints](#43-time-constraints)
+  - [4.4 Budget Constraints](#44-budget-constraints)
+  - [4.5 Regulatory and Compliance Constraints](#45-regulatory-and-compliance-constraints)
+  - [4.6 Resource Constraints](#46-resource-constraints)
+  - [4.7 User Experience Constraints](#47-user-experience-constraints)
+
+
+- [5. Assumptions](#5-assumptions)
+
+
+- [6. Risk Definitions](#6-risk-definitions)
+
+
+- [7. Functional Requirements](#7-functional-requirements)
+
+
+- [8. Non-Functional Requirements](#8-non-functional-requirements)
+
+
+- [9. User Story](#9-user-story)
+  
+  - [9.1 User Story: SuperUser Registration](#91-user-story-superuser-registration)
+  
+  - [9.2 User Story: User Login](#92-user-story-user-login)
+
+  - [9.3 User Story: Forget Password](#93-user-story-forget-password)
+
+  - [9.4 User Story: Generate Routine](#94-user-story-generate-routine)
+
+  - [9.5 User Story: Filter Syllabus (Teacher)](#95-user-story-filter-syllabus-teacher)
+
+  - [9.6 User Story: Filter Syllabus (Student)](#96-user-story-filter-syllabus-student)
+
+  - [9.7 Scheduling Class](#97-scheduling-class)
+
+  - [9.8 Assign Course Teacher](#98-assign-course-teacher)
+
+  - [9.9 User Story: Update Class Representative Information (Administrator)](#99-user-story-update-class-representative-information-administrator)
+
+  - [9.10 User Story: View Class Representative Information (Student and Teacher)](#910-user-story-view-class-representative-information-student-and-teacher)
+
+  - [9.11 User Story: View Academic Calendar](#911-user-story-view-academic-calendar)
+
+  - [9.12 User Story: View Class Routine](#912-user-story-view-class-routine)
+
+  - [9.13 User Story: Generate Makeup Class Routine](#913-user-story-generate-makeup-class-routine)
+
+  - [9.14 User Story: Upload Files](#914-user-story-upload-files)
+
+  - [9.15 User Story: Approve Rescheduling Class (Exam Committee)](#915-user-story-approve-rescheduling-class-exam-committee)
+
+  - [9.16 User Story: View Personalized Dashboard](#916-user-story-view-personalized-dashboard)
+
+---
 
 # 1. Introduction
 
