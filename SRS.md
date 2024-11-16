@@ -119,6 +119,34 @@ Savar, Dhaka, Bangladesh
 
 - [7. Functional Requirements](#7-functional-requirements)
 
+  - [7.1 User Login](#71-user-login)
+
+  - [7.2 Personalized Dashboard](#72-personalized-dashboard)
+
+  - [7.3 Generating Routine](#73-generating-routine)
+
+  - [7.4 Generating Makeup Routine](#74-generating-makeup-routine)
+
+  - [7.5 View Academic Calendar](#75-view-academic-calendar)
+
+  - [7.6 Assign Course Teacher](#76-assign-course-teacher)
+
+  - [7.7 Schedule Class](#77-schedule-class)
+
+  - [7.8 Filter Syllabus](#78-filter-syllabus)
+
+  - [7.9 Upload File](#79-upload-file)
+
+  - [7.10 Request for Rescheduling Class Timing](#710-request-for-rescheduling-class-timing)
+
+  - [7.11 View Class Routine](#711-view-class-routine)
+
+  - [7.12 Approve Rescheduling Class](#712-approve-rescheduling-class)
+
+  - [7.13 View Class Representative Information](#713-view-class-representative-information)
+
+  - [7.14 Update Class Representative Information](#714-update-class-representative-information)
+
 
 - [8. Non-Functional Requirements](#8-non-functional-requirements)
 
@@ -427,57 +455,52 @@ The functional requirements of the project include:
 ### 7.2. **Personalized Dashboard**
 - The system should provide a personalized dashboard for each user (teachers, students, staff, and Superuser) upon login.
 
-### 7.3. **Recording Teacher Time Preferences via Email Link**
-- The system should allow the superuser to send a unique email link to each teacher, enabling them to input their preferred time ranges for each preferred working day. Upon clicking the link, teachers will be directed to a form where they can enter their time preferences for each day of the week.
-- At the end of each semester, the system will prompt teachers to either follow their previously submitted time preferences or modify them. 
 
-
-
-### 7.4. **Generating Routine**
+### 7.3. **Generating Routine**
 - The system should allow the superuser to generate a class routine for a department. This routine must take into account teacher preferences, time slots, and room availability. It should allow flexible scheduling and provide options for both theory and lab classes, considering the number of classes per week and the specific room types required.
 
 
-### 7.5. **Generating Makeup Routine**
+### 7.4. **Generating Makeup Routine**
 - This feature should generate a makeup class routine (out of the normal class schedule) based on the number of classes (if the number of classes is below the threshold) for each particular course.
 
 
-### 7.6. **View Academic Calendar**
+### 7.5. **View Academic Calendar**
 - This feature provides different view formats (by week, month, or only vacations, etc.) of the academic calendar.
 
 
-### 7.7. **Assign Course Teacher**
+### 7.6. **Assign Course Teacher**
 - This feature enables a SuperUser (SU) to assign teachers to courses for a specific exam year within a particular session using either a CSV file upload or a manual interface. The SU can upload a CSV file containing course and teacher assignments. The system will validate the file for correct format and data consistency, processing it to update course assignments accordingly. Alternatively, the SU can manually assign teachers through an interface. By selecting a course and pressing the "Assign Teacher" button, a list of available teachers is displayed. The SU can then select one or more teachers and save the assignment, updating the course records. Additionally, the SU can update existing teacher assignments for each course, adding or removing teachers as needed. The system will validate all assignments and notify teachers about their new or updated assignments, while the SU receives confirmation of the changes.
 
 
-### 7.8. **Schedule Class**
+### 7.7. **Schedule Class**
 - This feature allows teachers to manage their class schedules by confirming, canceling, or requesting rescheduling of classes. Teachers can view their current schedule and choose to confirm or cancel a class with a single action, providing a reason for cancellation if needed. If rescheduling is required, teachers can propose new time slots from available options. These rescheduling requests are sent for approval to the Exam Committee of the exam year of that particular session, and teachers are notified of the status of their requests. The system will update the class schedule accordingly and handle any scheduling conflicts that arise, ensuring that all affected students and stakeholders are informed of the changes.
 
 
-### 7.9. **Filter Syllabus**
+### 7.8. **Filter Syllabus**
 - Teachers and students should be able to filter and view the syllabus for one or more courses based on the specific courses they teach or their academic year.
 
 
-### 7.10. **Upload File**
+### 7.9. **Upload File**
 - This feature should allow uploading different formats of files (CSV, XML, PDF, etc.) for storing information about teachers, students, staff, and system administrators.
 
 
-### 7.11. **Request for Rescheduling Class Timing**
+### 7.10. **Request for Rescheduling Class Timing**
 - The system should provide a feature that allows teachers to submit a request for rescheduling a class, providing the reason and preferred alternative timings.
 
 
-### 7.12. **View Class Routine**
+### 7.11. **View Class Routine**
 - This feature enables students, teachers, and staff to get notified about the dynamic class routine.
 
 
-### 7.13. **Approve Rescheduling Class**
+### 7.12. **Approve Rescheduling Class**
 - The system should notify the admin whenever a reschedule request is received. The admin should be able to access the details of the request, review the reason for rescheduling, and make an informed decision.
 
 
-### 7.14. **View Class Representative Information**
+### 7.13. **View Class Representative Information**
 - This feature includes displaying detailed information about the class representative such as name, photo, contact details, and assigned batch. This feature should allow users to easily access the representative's information as needed.
 
 
-### 7.15. **Update Class Representative Information**
+### 7.14. **Update Class Representative Information**
 - This system allows the administrator to modify the details of the class representative such as name, contact information, and assigned batch. This feature should ensure that any changes are saved and reflected accurately in the system.
 
 ---
